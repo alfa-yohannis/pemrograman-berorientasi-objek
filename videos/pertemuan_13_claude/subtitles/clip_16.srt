@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:04,838
+Mari kita lihat berbagai contoh penggunaan pola Observer dalam dunia nyata.
+
+2
+00:00:04,788 --> 00:00:14,210
+Pola ini sangat umum digunakan untuk memberikan notifikasi otomatis ketika status suatu objek berubah, cocok untuk sistem dinamis yang ingin tetap terpisah secara logika.
+
+3
+00:00:14,210 --> 00:00:23,052
+Pertama, dalam antarmuka pengguna atau UI, view secara langsung memperbarui dirinya saat model berubah, sesuai dengan pola MVC.
+
+4
+00:00:23,052 --> 00:00:30,210
+Kedua, dalam event handling, tombol memberitahu listener-nya, yang sangat umum di Swing dan AWT.
+
+5
+00:00:30,210 --> 00:00:39,960
+Ketiga, dalam sinkronisasi antar komponen, perubahan pada satu elemen otomatis memperbarui elemen lain, misalnya pada grafik yang terhubung dengan data.
+
+6
+00:00:39,960 --> 00:00:47,605
+Keempat, dalam sistem notifikasi seperti media sosial atau berita yang memberitahu pengguna ketika topik tertentu diperbarui.
+
+7
+00:00:47,605 --> 00:00:54,723
+Kelima, dalam sistem monitoring, modul log atau pemberian peringatan akan aktif saat status layanan berubah.
+
+8
+00:00:54,723 --> 00:01:02,131
+Dan keenam, dalam data feed, misalnya harga saham yang dikirim secara real-time kepada para observer yang terdaftar.
+

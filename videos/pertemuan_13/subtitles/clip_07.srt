@@ -1,0 +1,20 @@
+1
+00:00:00,000 --> 00:00:05,959
+Kelebihan Interpreter adalah strukturnya eksplisit dan mudah diperluas untuk bahasa kecil.
+
+2
+00:00:05,959 --> 00:00:11,720
+Setiap jenis ekspresi punya kelas sendiri, sehingga logika evaluasi terpisah dari data.
+
+3
+00:00:11,720 --> 00:00:14,567
+Kekurangannya muncul saat grammar membesar.
+
+4
+00:00:14,567 --> 00:00:22,579
+Jumlah kelas dapat bertambah cepat, debugging ekspresi yang dalam menjadi sulit, dan optimasi menyeluruh tidak sederhana.
+
+5
+00:00:22,579 --> 00:00:27,744
+Karena itu, gunakan Interpreter untuk evaluator kecil dan grammar yang stabil.
+

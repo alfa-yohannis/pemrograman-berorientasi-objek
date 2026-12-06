@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,667
+Terakhir untuk pola Observer, kita lihat sisi klien atau Main.
+
+2
+00:00:04,617 --> 00:00:11,419
+Di sini kita membuat satu instance WeatherStation dan satu instance CurrentConditionsDisplay sebagai observer.
+
+3
+00:00:11,419 --> 00:00:18,353
+Lalu kita panggil station titik registerObserver dengan display sebagai parameter untuk mendaftarkan observer tersebut.
+
+4
+00:00:18,353 --> 00:00:31,328
+Setelah itu, ketika kita memanggil setMeasurements dengan nilai dua puluh enam koma lima derajat, enam puluh lima persen kelembaban, dan seribu dua belas hektopascal, observer display akan otomatis menerima pembaruan tersebut.
+
+5
+00:00:31,328 --> 00:00:38,315
+Inilah esensi pola Observer, di mana subscriber otomatis mendapat data baru tanpa harus mengecek secara berkala.
+

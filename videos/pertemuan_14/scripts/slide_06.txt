@@ -1,0 +1,1 @@
+Contoh penggunaan Mediator banyak ditemukan pada sistem yang memiliki komponen saling memengaruhi. Pada form dinamis, pilihan tertentu dapat menampilkan kolom tambahan. Pada dialog GUI, tombol dan input dapat dikoordinasikan oleh mediator. Prinsip yang sama juga muncul pada chat room, avionik, game, dan smart home, yaitu memusatkan logika komunikasi agar komponen tetap modular.

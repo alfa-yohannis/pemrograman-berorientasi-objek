@@ -1,0 +1,1 @@
+Selamat datang pada pertemuan tentang behavioral patterns bagian pertama dalam mata kuliah Pemrograman Berorientasi Objek. Pada sesi ini kita membahas cara objek saling berinteraksi, berbagi tanggung jawab, dan mengubah perilaku tanpa membuat kode utama menjadi kaku. Fokus kita ada pada empat pola: Interpreter, Observer, Strategy, dan Command.

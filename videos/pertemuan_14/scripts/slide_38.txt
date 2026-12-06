@@ -1,0 +1,1 @@
+Struktur Template Method terdiri dari kelas abstrak yang menentukan urutan proses dan subclass yang mengisi langkah-langkah detail. Kelas abstrak biasanya menyediakan metode template yang tidak diubah oleh subclass, sementara beberapa langkah dibuat abstrak atau hook agar dapat disesuaikan.

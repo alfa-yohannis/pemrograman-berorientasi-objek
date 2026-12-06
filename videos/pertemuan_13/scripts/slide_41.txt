@@ -1,0 +1,1 @@
+TurnOffCommand bekerja dengan prinsip yang sama, tetapi aksi yang dipanggil adalah light.turnOff. Kelas ini juga menyimpan referensi ke Light. Karena TurnOnCommand dan TurnOffCommand sama-sama mengikuti antarmuka Command, keduanya dapat dipasang secara bergantian pada invoker yang sama.

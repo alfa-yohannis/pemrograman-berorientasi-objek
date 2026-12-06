@@ -1,0 +1,20 @@
+1
+00:00:00,000 --> 00:00:03,480
+Pada client, objek Light dibuat terlebih dahulu.
+
+2
+00:00:03,480 --> 00:00:07,613
+Lalu dibuat command untuk menyalakan dan mematikan lampu.
+
+3
+00:00:07,613 --> 00:00:12,616
+RemoteControl menerima command on, tombol ditekan, dan lampu menyala.
+
+4
+00:00:12,616 --> 00:00:18,199
+Setelah itu command diganti menjadi off, tombol ditekan lagi, dan lampu mati.
+
+5
+00:00:18,199 --> 00:00:24,072
+Perubahan perilaku terjadi dengan mengganti objek command, bukan mengubah remote.
+

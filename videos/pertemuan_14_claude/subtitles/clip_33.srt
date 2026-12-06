@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,339
+Pada sisi klien, kelas Main bertugas membentuk rantai.
+
+2
+00:00:04,289 --> 00:00:08,906
+Tiga handler dibuat yaitu tech, billing, dan general.
+
+3
+00:00:08,906 --> 00:00:14,289
+Lalu tech.setNext dipasang ke billing, dan billing.setNext dipasang ke general.
+
+4
+00:00:14,289 --> 00:00:18,552
+Permintaan kemudian dikirim ke handler pertama, yaitu tech.
+
+5
+00:00:18,552 --> 00:00:23,117
+Saat menerima permintaan Billing, tech akan meneruskannya ke billing.
+
+6
+00:00:23,117 --> 00:00:26,485
+Permintaan Technical ditangani langsung oleh tech.
+
+7
+00:00:26,485 --> 00:00:30,919
+Sedangkan Feedback yang tidak dikenali akan diteruskan hingga ke general.
+

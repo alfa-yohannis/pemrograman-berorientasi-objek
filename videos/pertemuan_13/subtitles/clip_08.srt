@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:05,835
+Pada struktur Interpreter, client membangun pohon ekspresi dari objek-objek expression.
+
+2
+00:00:05,835 --> 00:00:12,207
+Terminal expression mewakili bagian yang tidak perlu dipecah lagi, seperti angka atau variabel.
+
+3
+00:00:12,207 --> 00:00:18,914
+Non terminal expression menggabungkan beberapa expression lain, misalnya operasi tambah atau kurang.
+
+4
+00:00:18,914 --> 00:00:24,816
+Ketika interpret dipanggil, evaluasi berjalan rekursif dari node atas menuju node bawah.
+

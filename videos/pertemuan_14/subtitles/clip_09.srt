@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:04,879
+Kode pertama mendefinisikan antarmuka DialogMediator dengan metode notify.
+
+2
+00:00:04,879 --> 00:00:09,956
+Metode ini menjadi jalur komunikasi ketika sebuah komponen mengirimkan event.
+
+3
+00:00:09,956 --> 00:00:14,967
+Kelas abstrak Component menyimpan referensi ke mediator melalui konstruktor.
+
+4
+00:00:14,967 --> 00:00:23,472
+Artinya, setiap komponen cukup mengenal mediator, bukan komponen lain, sehingga hubungan langsung antar komponen dapat dihindari.
+

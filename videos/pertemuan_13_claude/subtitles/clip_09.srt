@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,338
+Sekarang kita mulai melihat implementasi konkretnya dalam Java.
+
+2
+00:00:04,288 --> 00:00:08,789
+Pertama-tama, kita definisikan antarmuka Expression.
+
+3
+00:00:08,789 --> 00:00:14,327
+Antarmuka ini merupakan kontrak umum untuk semua jenis ekspresi yang dapat dievaluasi.
+
+4
+00:00:14,327 --> 00:00:20,157
+Hanya ada satu metode di sini, yaitu interpret, yang mengembalikan nilai bilangan bulat.
+
+5
+00:00:20,157 --> 00:00:26,459
+Setiap kelas yang mengimplementasikan antarmuka ini wajib mendefinisikan logika interpretasinya sendiri.
+

@@ -1,0 +1,1 @@
+TextBox dan Button sama-sama mewarisi Component. Saat teks diubah, TextBox menyimpan nilai baru lalu memanggil mediator dengan event textChanged. Saat tombol diklik, Button mengirim event click ke mediator. Kedua kelas ini tidak berisi logika tentang apa yang harus dilakukan komponen lain; semua keputusan diserahkan kepada mediator.

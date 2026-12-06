@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,088
+Beberapa contoh penerapan pola State sangat umum kita temui.
+
+2
+00:00:04,038 --> 00:00:11,631
+Pada mesin penjual otomatis, status Idle, HasMoney, dan Dispensing menentukan respons terhadap input.
+
+3
+00:00:11,631 --> 00:00:18,513
+Pada workflow dokumen, kita memiliki transisi dari Draft ke Submitted, lalu ke Approved atau Rejected.
+
+4
+00:00:18,513 --> 00:00:25,394
+Pada karakter game, status seperti Idle, Attacking, dan Dead menentukan aksi dan animasi.
+
+5
+00:00:25,394 --> 00:00:31,657
+Pada jaringan, status Connecting, Connected, dan Reconnecting mengatur kejadian.
+
+6
+00:00:31,657 --> 00:00:38,513
+Pada mesin ATM, status NoCard, HasCard, dan Authenticated membatasi aksi pengguna.
+
+7
+00:00:38,513 --> 00:00:46,328
+Sedangkan pada formulir antarmuka, status Empty, Complete, dan Submitted mengatur validasi dan navigasi.
+

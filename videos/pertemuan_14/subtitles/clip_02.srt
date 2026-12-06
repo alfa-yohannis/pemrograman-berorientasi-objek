@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:03,244
+Pembahasan akan bergerak melalui empat pola utama.
+
+2
+00:00:03,244 --> 00:00:11,808
+Kita mulai dari pola perilaku lanjutan sebagai konteks, lalu masuk ke Mediator, State, Chain of Responsibility, dan Template Method.
+
+3
+00:00:11,808 --> 00:00:20,112
+Urutan ini membantu melihat bagaimana setiap pola menyelesaikan bentuk masalah interaksi dan pengendalian perilaku yang berbeda.
+

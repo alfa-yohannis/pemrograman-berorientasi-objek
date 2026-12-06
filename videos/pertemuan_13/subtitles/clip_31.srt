@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:02,248
+Checkout berperan sebagai context.
+
+2
+00:00:02,248 --> 00:00:07,869
+Ia menerima DiscountStrategy melalui constructor dan menyimpannya sebagai dependency.
+
+3
+00:00:07,869 --> 00:00:13,491
+Ketika getFinalAmount dipanggil, Checkout mendelegasikan perhitungan kepada strategi.
+
+4
+00:00:13,491 --> 00:00:21,360
+Ini membuat Checkout fokus pada proses checkout, sementara variasi rumus diskon berada di kelas strategi masing-masing.
+

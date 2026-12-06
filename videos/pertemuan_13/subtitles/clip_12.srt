@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:05,442
+SubtractExpression memiliki pola yang sama dengan AddExpression, tetapi operasi akhirnya adalah pengurangan.
+
+2
+00:00:05,442 --> 00:00:10,935
+Ia menyimpan expression kiri dan kanan, mengevaluasi keduanya, lalu mengurangi hasil kiri dengan hasil kanan.
+
+3
+00:00:10,935 --> 00:00:16,680
+Dengan cara ini, operasi baru dapat ditambahkan sebagai kelas baru tanpa mengubah kelas expression yang sudah ada.
+

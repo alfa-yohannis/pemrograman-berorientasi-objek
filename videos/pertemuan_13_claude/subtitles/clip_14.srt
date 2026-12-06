@@ -1,0 +1,4 @@
+1
+00:00:00,100 --> 00:00:06,352
+Setelah memahami pola Interpreter, kita lanjutkan ke pola berikutnya, yaitu pola Observer.
+

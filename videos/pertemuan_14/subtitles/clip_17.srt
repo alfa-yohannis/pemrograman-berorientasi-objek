@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:04,376
+Untuk memahami struktur State, kita akan memakai contoh mesin tiket.
+
+2
+00:00:04,376 --> 00:00:09,718
+Mesin ini memiliki beberapa status dan setiap aksi akan diteruskan ke status aktif.
+
+3
+00:00:09,718 --> 00:00:18,792
+Dengan contoh ini, kita dapat melihat bagaimana context tidak menangani semua keputusan sendiri, melainkan mendelegasikannya ke objek status.
+

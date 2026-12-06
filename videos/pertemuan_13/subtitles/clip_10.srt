@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:03,471
+NumberExpression adalah contoh terminal expression.
+
+2
+00:00:03,471 --> 00:00:10,412
+Kelas ini menyimpan sebuah angka, lalu langsung mengembalikan angka tersebut saat interpret dipanggil.
+
+3
+00:00:10,412 --> 00:00:13,679
+Tidak ada sub ekspresi yang perlu dihitung lagi.
+
+4
+00:00:13,679 --> 00:00:20,688
+Dalam pohon ekspresi, objek seperti ini biasanya menjadi daun, yaitu bagian paling dasar dari evaluasi.
+

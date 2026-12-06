@@ -1,0 +1,28 @@
+1
+00:00:00,000 --> 00:00:06,034
+Pola desain perilaku menekankan komunikasi antar objek dan pembagian tanggung jawab.
+
+2
+00:00:06,034 --> 00:00:13,648
+Tujuannya bukan sekadar membuat kelas, tetapi membuat kerja sama antar kelas lebih jelas dan mudah diubah.
+
+3
+00:00:13,648 --> 00:00:16,522
+Interpreter menangani evaluasi ekspresi.
+
+4
+00:00:16,522 --> 00:00:19,395
+Observer menangani penyebaran perubahan.
+
+5
+00:00:19,395 --> 00:00:22,053
+Strategy menangani variasi algoritma.
+
+6
+00:00:22,053 --> 00:00:24,711
+Command menangani aksi sebagai objek.
+
+7
+00:00:24,711 --> 00:00:31,032
+Keempatnya membantu menjaga sistem tetap modular, fleksibel, dan lebih mudah dipelihara.
+

@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:06,326
+Sekarang kita masuk ke implementasi konkret pola Command, dengan contoh klasik berupa remote control lampu.
+
+2
+00:00:06,276 --> 00:00:10,472
+Pertama-tama, kita definisikan antarmuka Command.
+
+3
+00:00:10,472 --> 00:00:15,867
+Antarmuka ini sangat sederhana, hanya memiliki satu metode yaitu execute.
+
+4
+00:00:15,867 --> 00:00:24,381
+Antarmuka Command mendefinisikan kontrak umum untuk semua perintah yang dapat dieksekusi, terlepas dari apa yang sebenarnya dilakukan perintah tersebut.
+

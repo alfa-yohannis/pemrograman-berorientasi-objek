@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,548
+Selanjutnya kita lihat kelas konteks, yaitu TicketMachine.
+
+2
+00:00:04,498 --> 00:00:11,592
+Kelas ini menyimpan referensi ke seluruh objek status, lalu menentukan status saat ini melalui atribut currentState.
+
+3
+00:00:11,592 --> 00:00:15,946
+Method setState memungkinkan perpindahan status secara dinamis.
+
+4
+00:00:15,946 --> 00:00:26,486
+Method insertMoney, selectDestination, dan printTicket di sini tidak berisi logika kondisional, melainkan hanya mendelegasikan aksi ke objek status yang sedang aktif.
+
+5
+00:00:26,486 --> 00:00:29,064
+Inilah inti dari pola State.
+

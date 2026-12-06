@@ -1,0 +1,8 @@
+1
+00:00:00,100 --> 00:00:05,167
+Selamat datang di sesi pembelajaran mata kuliah Pemrograman Berorientasi Objek.
+
+2
+00:00:05,117 --> 00:00:12,223
+Pada pertemuan ini kita akan membahas kelanjutan dari pola desain perilaku, yaitu Behavioral Patterns bagian kedua.
+

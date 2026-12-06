@@ -1,0 +1,1 @@
+Light adalah receiver. Kelas ini berisi aksi nyata yang ingin dikendalikan, yaitu turnOn dan turnOff. Saat turnOn dipanggil, lampu dinyalakan. Saat turnOff dipanggil, lampu dimatikan. Receiver tidak perlu tahu siapa yang memicu aksi tersebut, karena hubungan dengan invoker akan diatur oleh command.

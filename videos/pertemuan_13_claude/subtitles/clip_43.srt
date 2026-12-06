@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,811
+Terakhir untuk pola Command, kita lihat sisi klien yang merangkai semuanya.
+
+2
+00:00:04,761 --> 00:00:13,065
+Pada kelas Main, kita pertama-tama membuat objek Light, lalu kita bungkus dengan dua perintah, TurnOnCommand dan TurnOffCommand.
+
+3
+00:00:13,065 --> 00:00:16,143
+Kita buat juga sebuah RemoteControl.
+
+4
+00:00:16,143 --> 00:00:22,460
+Selanjutnya, kita panggil setCommand dengan perintah on, lalu pressButton untuk menyalakan lampu.
+
+5
+00:00:22,460 --> 00:00:27,828
+Kemudian kita ganti perintahnya dengan off, dan pressButton lagi untuk mematikannya.
+
+6
+00:00:27,828 --> 00:00:37,078
+Inilah cara klien mengatur hubungan antara Invoker, Command, dan Receiver, lalu mengeksekusi perintah secara fleksibel melalui RemoteControl.
+
+7
+00:00:37,078 --> 00:00:42,077
+Kita bisa menambah perintah baru tanpa mengubah kode RemoteControl maupun Light.
+

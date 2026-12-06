@@ -1,0 +1,36 @@
+1
+00:00:00,100 --> 00:00:04,469
+Mari kita lihat lebih dalam contoh-contoh penggunaan pola Strategy.
+
+2
+00:00:04,419 --> 00:00:11,684
+Pola ini digunakan saat ada beberapa cara untuk menyelesaikan sebuah tugas, dan pemilihan caranya bersifat dinamis.
+
+3
+00:00:11,684 --> 00:00:19,552
+Dengan memisahkan algoritma ke dalam kelas-kelas tersendiri, sistem menjadi modular, fleksibel, dan mudah diuji.
+
+4
+00:00:19,552 --> 00:00:25,827
+Pola ini sangat cocok untuk sistem yang sering berubah karena mudah diperluas tanpa perlu modifikasi kode lama.
+
+5
+00:00:25,827 --> 00:00:33,763
+Beberapa contoh konkretnya antara lain pembayaran online dengan strategi berbeda untuk kartu kredit, e-wallet, dan transfer bank.
+
+6
+00:00:33,763 --> 00:00:42,736
+Kompresi file dengan format zip, rar, atau tujuh z. Perhitungan tarif pengiriman berdasarkan berat, jarak, atau jenis layanan.
+
+7
+00:00:42,736 --> 00:00:47,842
+Pengurutan data berdasarkan nama, tanggal, atau prioritas.
+
+8
+00:00:47,842 --> 00:00:53,840
+Game AI dengan strategi menyerang, bertahan, atau eksplorasi sesuai kondisi.
+
+9
+00:00:53,840 --> 00:00:59,802
+Serta sistem diskon dengan persentase, potongan tetap, atau beli satu gratis satu.
+

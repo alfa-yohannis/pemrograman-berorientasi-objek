@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:11,535
+Pola desain perilaku adalah pendekatan dalam pemrograman berorientasi objek yang menekankan bagaimana objek-objek berinteraksi satu sama lain dan bagaimana tanggung jawab didistribusikan secara dinamis di antara mereka.
+
+2
+00:00:11,485 --> 00:00:15,881
+Pada bab ini, kita akan membahas empat pola perilaku utama.
+
+3
+00:00:15,881 --> 00:00:22,697
+Yang pertama adalah Interpreter, yang berperan mendefinisikan dan mengevaluasi struktur ekspresi atau bahasa.
+
+4
+00:00:22,697 --> 00:00:28,710
+Yang kedua adalah Observer, yang menyebarkan notifikasi perubahan status secara otomatis.
+
+5
+00:00:28,710 --> 00:00:34,631
+Lalu Strategy, yang memungkinkan kita memilih algoritma yang dapat diganti saat runtime.
+
+6
+00:00:34,631 --> 00:00:39,250
+Dan terakhir Command, yang membungkus aksi sebagai objek mandiri.
+
+7
+00:00:39,250 --> 00:00:46,460
+Keempat pola ini bersama-sama membantu kita menciptakan sistem yang modular, fleksibel, dan mudah dipelihara.
+

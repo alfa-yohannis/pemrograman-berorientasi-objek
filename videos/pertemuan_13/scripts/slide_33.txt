@@ -1,0 +1,1 @@
+Pola terakhir pada pertemuan ini adalah Command. Di sini aksi tidak langsung dipanggil sebagai metode biasa, tetapi dibungkus menjadi objek. Pendekatan ini berguna ketika perintah perlu disimpan, diantrikan, dijadwalkan, dicatat, atau dibatalkan kembali.

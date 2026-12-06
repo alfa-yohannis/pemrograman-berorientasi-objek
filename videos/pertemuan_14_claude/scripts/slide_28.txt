@@ -1,0 +1,1 @@
+Pada struktur ini kita melihat bagaimana pola Chain of Responsibility disusun. Terdapat kelas abstrak SupportHandler dengan method setNext dan handleRequest. Tiga handler konkret yaitu TechnicalSupportHandler, BillingSupportHandler, dan GeneralSupportHandler diturunkan dari SupportHandler. Klien menggunakan rantai handler ini untuk memproses permintaan secara berurutan.

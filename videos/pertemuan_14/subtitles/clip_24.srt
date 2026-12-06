@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:03,240
+Setelah State, kita masuk ke Chain of Responsibility.
+
+2
+00:00:03,240 --> 00:00:11,921
+Pola ini digunakan ketika sebuah permintaan tidak langsung ditangani oleh satu objek tertentu, melainkan diteruskan melalui rangkaian handler.
+
+3
+00:00:11,921 --> 00:00:18,096
+Setiap handler punya kesempatan untuk menangani permintaan atau menyerahkannya ke handler berikutnya.
+

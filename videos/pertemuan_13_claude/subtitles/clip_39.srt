@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:05,063
+Sekarang kita buat kelas Light, yang berperan sebagai Receiver dalam pola ini.
+
+2
+00:00:05,013 --> 00:00:12,500
+Kelas Light menyimpan logika aksi nyata, yaitu metode turnOn untuk menyalakan lampu dan metode turnOff untuk mematikannya.
+
+3
+00:00:12,500 --> 00:00:22,776
+Kedua metode tersebut hanya mencetak pesan ke konsol untuk keperluan demonstrasi, namun pada aplikasi nyata, kelas ini bisa berinteraksi dengan perangkat keras atau API tertentu.
+
+4
+00:00:22,776 --> 00:00:30,486
+Yang penting dipahami, Light adalah objek yang tahu cara melakukan aksi, namun ia tidak tahu siapa yang memicu aksi tersebut.
+

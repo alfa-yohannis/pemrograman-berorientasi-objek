@@ -1,0 +1,1 @@
+Selamat datang di mata kuliah Pemrograman Berorientasi Objek dengan kode IF dua dua nol tiga nol tiga. Pada pertemuan kali ini, kita akan membahas bagian pertama dari pola desain perilaku, atau behavioral patterns. Saya Alfa Yohannis, dan kita akan menyelami empat pola penting yang sangat sering ditemui dalam pengembangan perangkat lunak modern.

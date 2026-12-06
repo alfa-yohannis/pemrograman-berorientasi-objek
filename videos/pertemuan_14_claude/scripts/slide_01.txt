@@ -1,0 +1,1 @@
+Selamat datang di sesi pembelajaran mata kuliah Pemrograman Berorientasi Objek. Pada pertemuan ini kita akan membahas kelanjutan dari pola desain perilaku, yaitu Behavioral Patterns bagian kedua.

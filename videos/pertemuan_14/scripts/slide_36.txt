@@ -1,0 +1,1 @@
+Contoh Template Method muncul pada proses yang alurnya stabil tetapi variasinya berbeda. Login selalu memiliki urutan autentikasi, tetapi caranya bisa password, OTP, atau OAuth. Workflow dokumen, game loop, ekspor laporan, unit test framework, dan transaksi pembayaran juga memiliki struktur umum yang tetap, sementara detail langkah dapat disesuaikan oleh subclass.

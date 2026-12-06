@@ -1,0 +1,1 @@
+Kelebihan utama Mediator adalah objek tidak perlu saling mengenal langsung. Komunikasi menjadi terpusat, aturan interaksi lebih jelas, dan komponen bisa fokus pada tugasnya sendiri. Namun, mediator dapat berubah menjadi terlalu besar jika semua logika ditumpuk di sana. Alur kontrol juga bisa lebih sulit ditelusuri, terutama jika sistem kecil diberi abstraksi berlebihan.

@@ -1,0 +1,1 @@
+Pada client, objek Light dibuat terlebih dahulu. Lalu dibuat command untuk menyalakan dan mematikan lampu. RemoteControl menerima command on, tombol ditekan, dan lampu menyala. Setelah itu command diganti menjadi off, tombol ditekan lagi, dan lampu mati. Perubahan perilaku terjadi dengan mengganti objek command, bukan mengubah remote.

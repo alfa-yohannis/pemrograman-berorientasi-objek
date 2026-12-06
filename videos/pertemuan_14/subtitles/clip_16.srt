@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:08,277
+Keuntungan State adalah logika perilaku dipisahkan berdasarkan status, sehingga kelas utama tidak dipenuhi percabangan kompleks.
+
+2
+00:00:08,277 --> 00:00:12,739
+Status baru juga dapat ditambahkan tanpa banyak mengganggu kode lain.
+
+3
+00:00:12,739 --> 00:00:21,275
+Namun, jumlah kelas bisa bertambah, transisi perlu didokumentasikan dengan jelas, dan berbagi data antar status dapat menjadi rumit.
+
+4
+00:00:21,275 --> 00:00:26,448
+Karena itu, pola ini paling tepat untuk sistem dengan status yang cukup dinamis.
+

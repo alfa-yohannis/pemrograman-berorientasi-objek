@@ -1,0 +1,20 @@
+1
+00:00:00,000 --> 00:00:02,163
+RemoteControl adalah invoker.
+
+2
+00:00:02,163 --> 00:00:05,967
+Ia menyimpan satu command aktif melalui setCommand.
+
+3
+00:00:05,967 --> 00:00:10,815
+Ketika pressButton dipanggil, remote menjalankan command.execute.
+
+4
+00:00:10,815 --> 00:00:18,423
+Remote tidak tahu apakah command tersebut menyalakan lampu, mematikan lampu, atau melakukan aksi lain.
+
+5
+00:00:18,423 --> 00:00:22,152
+Inilah inti pemisahan antara pemicu dan pelaksana.
+

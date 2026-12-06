@@ -1,0 +1,1 @@
+PaidState menunjukkan bahwa pembayaran dan pemilihan tujuan sudah selesai. Pada status ini, memasukkan uang atau memilih tujuan lagi tidak mengubah proses, karena keduanya sudah dilakukan. Aksi pentingnya adalah printTicket. Setelah tiket dicetak, mesin dikembalikan ke IdleState agar siap memulai transaksi berikutnya.

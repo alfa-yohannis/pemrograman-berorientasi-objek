@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:08,672
+Antarmuka State mendefinisikan operasi dasar yang dapat dilakukan pada mesin tiket, yaitu insertMoney, selectDestination, dan printTicket.
+
+2
+00:00:08,672 --> 00:00:13,323
+Semua kelas status harus menyediakan implementasi untuk operasi yang sama.
+
+3
+00:00:13,323 --> 00:00:21,744
+Dengan kontrak ini, TicketMachine dapat memanggil metode pada status aktif tanpa perlu mengetahui kelas konkret yang sedang digunakan.
+

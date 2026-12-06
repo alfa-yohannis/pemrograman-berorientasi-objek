@@ -1,0 +1,1 @@
+Materi kita kali ini terbagi menjadi lima bagian utama. Pertama, kita akan mengenal terlebih dahulu apa itu pola desain perilaku secara umum. Kemudian kita lanjutkan dengan empat pola spesifik, yaitu pola Interpreter, pola Observer, pola Strategy, dan terakhir pola Command. Mari kita mulai dari konsep dasarnya.

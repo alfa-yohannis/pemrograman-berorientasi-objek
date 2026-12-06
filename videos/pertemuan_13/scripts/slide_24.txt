@@ -1,0 +1,1 @@
+Strategy memisahkan algoritma dari objek yang menggunakannya. Setiap algoritma dibungkus dalam kelas strategi, lalu context memilih strategi yang sesuai. Pola ini cocok ketika banyak algoritma serupa perlu dikelola, perilaku sering berubah, atau pemilihan dilakukan saat runtime. Contohnya metode pembayaran, kompresi file, biaya pengiriman, atau strategi diskon.

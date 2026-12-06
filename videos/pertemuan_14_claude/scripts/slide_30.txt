@@ -1,0 +1,1 @@
+Bagian ini menampilkan TechnicalSupportHandler. Logikanya sederhana, yaitu mengecek apakah jenis permintaan adalah Technical. Jika ya, sistem mencetak pesan ditangani oleh tim teknis. Jika tidak dan handler berikutnya ada, permintaan diteruskan melalui next.handleRequest. Pola ini membuat alur sangat eksplisit dan mudah diperluas.

@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,234
+Pada bagian ini kita melihat implementasi konkret dari mediator, yaitu kelas FormMediator.
+
+2
+00:00:06,184 --> 00:00:10,393
+Kelas ini menyimpan referensi ke submit button dan input field.
+
+3
+00:00:10,393 --> 00:00:15,986
+Logika utamanya ada pada method notify, yang membedakan event berdasarkan pengirim.
+
+4
+00:00:15,986 --> 00:00:21,682
+Jika pengirim adalah input field dengan event textChanged, mediator mencetak isi field.
+
+5
+00:00:21,682 --> 00:00:27,447
+Jika pengirim adalah submit button dengan event click, mediator menjalankan proses submit.
+
+6
+00:00:27,447 --> 00:00:32,235
+Dengan demikian, seluruh logika interaksi disatukan di mediator.
+

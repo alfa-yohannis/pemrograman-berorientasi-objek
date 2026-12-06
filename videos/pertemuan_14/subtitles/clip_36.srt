@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:05,959
+Contoh Template Method muncul pada proses yang alurnya stabil tetapi variasinya berbeda.
+
+2
+00:00:05,959 --> 00:00:11,918
+Login selalu memiliki urutan autentikasi, tetapi caranya bisa password, OTP, atau OAuth.
+
+3
+00:00:11,918 --> 00:00:24,648
+Workflow dokumen, game loop, ekspor laporan, unit test framework, dan transaksi pembayaran juga memiliki struktur umum yang tetap, sementara detail langkah dapat disesuaikan oleh subclass.
+

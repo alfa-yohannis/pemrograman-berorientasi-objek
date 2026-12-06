@@ -1,0 +1,1 @@
+Antarmuka State berisi tiga method dasar yang menggambarkan perilaku sistem, yaitu insertMoney, selectDestination, dan printTicket. Setiap status konkret nantinya akan mengimplementasikan ketiga method ini sesuai konteks status tersebut.

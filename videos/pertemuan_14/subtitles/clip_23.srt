@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:02,486
+Kode client memperlihatkan dua alur.
+
+2
+00:00:02,486 --> 00:00:09,531
+Alur pertama valid: mesin menerima uang, memilih tujuan, mencetak tiket, lalu kembali ke kondisi awal.
+
+3
+00:00:09,531 --> 00:00:17,404
+Setelah itu ditunjukkan jalur tidak valid, yaitu mencoba mencetak tiket atau memilih tujuan tanpa memasukkan uang.
+
+4
+00:00:17,404 --> 00:00:23,136
+Respons yang muncul bergantung pada status aktif, bukan pada percabangan di client.
+

@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,706
+Sekarang kita lihat bagaimana klien menggunakan ekspresi-ekspresi tadi.
+
+2
+00:00:04,656 --> 00:00:10,210
+Pada kelas Main, kita membentuk ekspresi sepuluh tambah kurung lima kurang dua tutup kurung.
+
+3
+00:00:10,210 --> 00:00:13,472
+Ekspresi ini dibangun secara bertingkat.
+
+4
+00:00:13,472 --> 00:00:23,131
+Mula-mula kita buat tiga NumberExpression, lalu kita bungkus dua di antaranya dalam SubtractExpression, dan akhirnya kita bungkus seluruhnya dalam AddExpression.
+
+5
+00:00:23,131 --> 00:00:29,973
+Saat kita memanggil expr titik interpret, pohon ekspresi tadi dievaluasi secara rekursif dari atas ke bawah.
+
+6
+00:00:29,973 --> 00:00:32,931
+Hasil akhirnya adalah tiga belas.
+
+7
+00:00:32,931 --> 00:00:39,750
+Inilah keindahan pola Interpreter, di mana struktur kode mencerminkan struktur grammar yang sedang diinterpretasi.
+

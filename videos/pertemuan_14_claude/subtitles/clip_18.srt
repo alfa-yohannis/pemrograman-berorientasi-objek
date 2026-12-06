@@ -1,0 +1,8 @@
+1
+00:00:00,100 --> 00:00:08,944
+Antarmuka State berisi tiga method dasar yang menggambarkan perilaku sistem, yaitu insertMoney, selectDestination, dan printTicket.
+
+2
+00:00:08,894 --> 00:00:15,130
+Setiap status konkret nantinya akan mengimplementasikan ketiga method ini sesuai konteks status tersebut.
+

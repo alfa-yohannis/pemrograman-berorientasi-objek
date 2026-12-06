@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:06,028
+TurnOffCommand bekerja dengan prinsip yang sama, tetapi aksi yang dipanggil adalah light.turnOff.
+
+2
+00:00:06,028 --> 00:00:08,763
+Kelas ini juga menyimpan referensi ke Light.
+
+3
+00:00:08,763 --> 00:00:17,712
+Karena TurnOnCommand dan TurnOffCommand sama-sama mengikuti antarmuka Command, keduanya dapat dipasang secara bergantian pada invoker yang sama.
+

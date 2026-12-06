@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:05,607
+BillingSupportHandler mengikuti pola yang sama, tetapi fokus pada permintaan Billing.
+
+2
+00:00:05,607 --> 00:00:10,686
+Jika tipe permintaan sesuai, pesan penanganan oleh tim penagihan ditampilkan.
+
+3
+00:00:10,686 --> 00:00:14,842
+Jika tidak, handler meneruskan permintaan ke rantai berikutnya.
+
+4
+00:00:14,842 --> 00:00:22,032
+Ini menunjukkan bagaimana handler baru bisa ditambahkan dengan aturan spesifik tanpa mengubah handler teknis.
+

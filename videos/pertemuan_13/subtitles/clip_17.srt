@@ -1,0 +1,20 @@
+1
+00:00:00,000 --> 00:00:03,946
+Kekuatan Observer ada pada pemisahan subject dan observer.
+
+2
+00:00:03,946 --> 00:00:10,002
+Komponen baru dapat ditambahkan tanpa mengubah subject, dan sistem menjadi lebih reaktif.
+
+3
+00:00:10,002 --> 00:00:12,792
+Namun ada risiko yang perlu diperhatikan.
+
+4
+00:00:12,792 --> 00:00:22,522
+Alur update bisa sulit ditelusuri, performa dapat turun jika observer terlalu banyak, dan memory leak bisa terjadi bila observer tidak dilepas.
+
+5
+00:00:22,522 --> 00:00:26,400
+Urutan notifikasi juga tidak selalu menjamin konsistensi.
+

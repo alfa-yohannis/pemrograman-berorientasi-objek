@@ -1,0 +1,1 @@
+Struktur dasarnya terdiri dari Handler, ConcreteHandler, dan Client. Handler mendefinisikan kontrak umum sekaligus hubungan ke handler berikutnya. ConcreteHandler memutuskan apakah permintaan ditangani atau diteruskan. Client membentuk rantai dan mengirimkan permintaan ke titik awal pemrosesan.

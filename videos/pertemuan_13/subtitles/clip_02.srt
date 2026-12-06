@@ -1,0 +1,20 @@
+1
+00:00:00,000 --> 00:00:06,557
+Alur pembahasan dimulai dari gambaran umum pola desain perilaku, lalu masuk ke empat pola utama.
+
+2
+00:00:06,557 --> 00:00:10,928
+Kita mulai dari Interpreter untuk ekspresi dan bahasa sederhana.
+
+3
+00:00:10,928 --> 00:00:14,684
+Setelah itu Observer untuk notifikasi perubahan status.
+
+4
+00:00:14,684 --> 00:00:18,850
+Berikutnya Strategy untuk memilih algoritma secara fleksibel.
+
+5
+00:00:18,850 --> 00:00:25,680
+Terakhir Command untuk membungkus aksi sebagai objek yang bisa dieksekusi, dicatat, atau dibatalkan.
+

@@ -1,0 +1,24 @@
+1
+00:00:00,000 --> 00:00:03,681
+Contoh penggunaan Interpreter cukup mudah ditemukan.
+
+2
+00:00:03,681 --> 00:00:08,140
+Kalkulator ekspresi dapat memecah rumus menjadi pohon evaluasi.
+
+3
+00:00:08,140 --> 00:00:15,218
+Filter data dapat membaca kondisi seperti nama sama dengan Alice dan umur lebih dari dua puluh lima.
+
+4
+00:00:15,218 --> 00:00:18,262
+DSL kecil dapat mengeksekusi aturan bisnis.
+
+5
+00:00:18,262 --> 00:00:24,490
+Game juga dapat mengevaluasi kondisi seperti musuh dalam jangkauan dan amunisi tersedia.
+
+6
+00:00:24,490 --> 00:00:27,888
+Intinya, ekspresi dipresentasikan sebagai objek.
+

@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:02,462
+Berikutnya kita masuk ke pola Strategy.
+
+2
+00:00:02,462 --> 00:00:11,238
+Jika Interpreter berfokus pada evaluasi ekspresi dan Observer berfokus pada notifikasi perubahan, Strategy berfokus pada pilihan algoritma.
+
+3
+00:00:11,238 --> 00:00:19,824
+Masalah yang ingin diselesaikan adalah bagaimana mengganti cara kerja suatu proses tanpa memenuhi kode utama dengan percabangan if-else.
+

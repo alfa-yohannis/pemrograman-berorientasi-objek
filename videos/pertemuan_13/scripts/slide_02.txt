@@ -1,0 +1,1 @@
+Alur pembahasan dimulai dari gambaran umum pola desain perilaku, lalu masuk ke empat pola utama. Kita mulai dari Interpreter untuk ekspresi dan bahasa sederhana. Setelah itu Observer untuk notifikasi perubahan status. Berikutnya Strategy untuk memilih algoritma secara fleksibel. Terakhir Command untuk membungkus aksi sebagai objek yang bisa dieksekusi, dicatat, atau dibatalkan.

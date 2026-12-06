@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:05,127
+Pola State memungkinkan sebuah objek mengubah perilakunya saat statusnya berubah.
+
+2
+00:00:05,077 --> 00:00:13,026
+Setiap status diwakili oleh kelasnya tersendiri, sehingga sistem menjadi lebih modular, terstruktur, dan mudah diuji.
+
+3
+00:00:13,026 --> 00:00:21,565
+Tujuannya antara lain menghindari if-else yang kompleks, memisahkan logika per status, serta menambah status baru tanpa mengubah kelas utama.
+
+4
+00:00:21,565 --> 00:00:31,605
+Pola ini cocok digunakan ketika perilaku objek sangat tergantung pada status, ketika dibutuhkan transisi status yang eksplisit, atau ketika struktur kondisi sulit dikelola.
+
+5
+00:00:31,605 --> 00:00:45,355
+Contohnya ada pada dokumen yang berpindah dari Draft ke Approved, mesin penjual otomatis dengan status Idle dan Dispensing, karakter game dengan status Idle, Attack, dan Dead, atau koneksi jaringan dengan status Connected dan Retry.
+

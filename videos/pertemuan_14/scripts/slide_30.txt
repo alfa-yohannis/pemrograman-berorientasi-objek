@@ -1,0 +1,1 @@
+TechnicalSupportHandler memeriksa apakah requestType bernilai Technical tanpa memperhatikan huruf besar kecil. Jika cocok, permintaan ditangani oleh tim teknis. Jika tidak cocok dan masih ada handler berikutnya, permintaan diteruskan ke next. Dengan pola ini, handler hanya peduli pada tanggung jawabnya sendiri.

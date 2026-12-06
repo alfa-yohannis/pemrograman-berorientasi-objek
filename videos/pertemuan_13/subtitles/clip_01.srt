@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:08,033
+Selamat datang pada pertemuan tentang behavioral patterns bagian pertama dalam mata kuliah Pemrograman Berorientasi Objek.
+
+2
+00:00:08,033 --> 00:00:17,514
+Pada sesi ini kita membahas cara objek saling berinteraksi, berbagi tanggung jawab, dan mengubah perilaku tanpa membuat kode utama menjadi kaku.
+
+3
+00:00:17,514 --> 00:00:22,584
+Fokus kita ada pada empat pola: Interpreter, Observer, Strategy, dan Command.
+

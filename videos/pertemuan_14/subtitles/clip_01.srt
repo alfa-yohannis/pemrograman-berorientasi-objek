@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:06,256
+Perkuliahan ini membahas Behavioral Patterns bagian kedua dalam mata kuliah Object-oriented Programming.
+
+2
+00:00:06,256 --> 00:00:14,257
+Fokusnya adalah pola perilaku lanjutan yang membantu mengatur interaksi antar objek dan alur kendali dalam sistem berorientasi objek.
+
+3
+00:00:14,257 --> 00:00:18,648
+Materi disusun sebagai kelanjutan dari pembahasan pola desain sebelumnya.
+

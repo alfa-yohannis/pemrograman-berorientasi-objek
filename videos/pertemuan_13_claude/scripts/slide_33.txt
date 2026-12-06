@@ -1,0 +1,1 @@
+Sekarang kita beralih ke pola terakhir yang akan dibahas hari ini, yaitu pola Command.

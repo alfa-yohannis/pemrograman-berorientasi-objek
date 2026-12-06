@@ -1,0 +1,1 @@
+IdleState merepresentasikan kondisi awal mesin. Pada status ini, aksi yang valid adalah memasukkan uang. Ketika insertMoney dipanggil, sistem mencetak pesan bahwa uang diterima lalu memindahkan mesin ke SelectingState. Jika pengguna mencoba memilih tujuan atau mencetak tiket sebelum membayar, status ini menampilkan pesan bahwa langkah sebelumnya belum dilakukan.

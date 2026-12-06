@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,601
+Sekarang kita buat Invoker-nya, yaitu kelas RemoteControl.
+
+2
+00:00:04,551 --> 00:00:10,853
+RemoteControl bertindak sebagai pemicu perintah tanpa harus mengetahui detail implementasi perintah tersebut.
+
+3
+00:00:10,853 --> 00:00:15,538
+Ia hanya menyimpan referensi ke sebuah Command melalui metode setCommand.
+
+4
+00:00:15,538 --> 00:00:21,485
+Saat metode pressButton dipanggil, ia mendelegasikan eksekusi ke command titik execute.
+
+5
+00:00:21,485 --> 00:00:27,697
+Yang menarik di sini, RemoteControl tidak tahu apa-apa tentang Light atau jenis perintah spesifiknya.
+
+6
+00:00:27,697 --> 00:00:34,763
+Kita bisa mengganti perintahnya kapan saja, bahkan saat runtime, tanpa perlu mengubah kode RemoteControl.
+

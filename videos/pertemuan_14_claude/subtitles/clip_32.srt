@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:04,759
+Sebagai handler default, kita memiliki GeneralSupportHandler.
+
+2
+00:00:04,709 --> 00:00:11,342
+Handler ini tidak melakukan pengecekan tipe, melainkan langsung menerima semua permintaan yang sampai padanya.
+
+3
+00:00:11,342 --> 00:00:15,025
+Pesan yang ditampilkan adalah ditangani oleh tim umum.
+
+4
+00:00:15,025 --> 00:00:19,643
+Handler ini biasanya diletakkan di akhir rantai sebagai jaring pengaman.
+

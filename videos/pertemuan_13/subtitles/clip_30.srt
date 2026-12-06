@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:02,975
+FixedDiscount adalah concrete strategy lain.
+
+2
+00:00:02,975 --> 00:00:08,519
+Berbeda dari diskon persentase, strategi ini mengurangi total dengan jumlah tetap.
+
+3
+00:00:08,519 --> 00:00:14,671
+Jika amount lima belas, maka total dikurangi lima belas berapa pun nilai transaksi awalnya.
+
+4
+00:00:14,671 --> 00:00:21,432
+Karena tetap mengikuti antarmuka DiscountStrategy, strategi ini bisa dipakai oleh context yang sama.
+

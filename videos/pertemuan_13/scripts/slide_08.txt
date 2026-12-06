@@ -1,0 +1,1 @@
+Pada struktur Interpreter, client membangun pohon ekspresi dari objek-objek expression. Terminal expression mewakili bagian yang tidak perlu dipecah lagi, seperti angka atau variabel. Non terminal expression menggabungkan beberapa expression lain, misalnya operasi tambah atau kurang. Ketika interpret dipanggil, evaluasi berjalan rekursif dari node atas menuju node bawah.

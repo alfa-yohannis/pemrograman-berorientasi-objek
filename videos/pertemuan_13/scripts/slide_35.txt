@@ -1,0 +1,1 @@
+Dalam aplikasi GUI, tombol Save atau Undo dapat dihubungkan dengan objek command. Pada remote control, setiap tombol dapat memicu perintah untuk menyalakan lampu atau AC. Dalam game, aksi move dan attack dapat disimpan untuk replay. Pada job queue, tugas dijalankan dari antrean. Pada sistem terdistribusi, command juga dapat membantu pencatatan dan kompensasi transaksi.

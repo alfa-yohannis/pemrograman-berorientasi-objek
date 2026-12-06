@@ -1,0 +1,8 @@
+1
+00:00:00,100 --> 00:00:05,457
+Sebelum masuk ke materi inti, mari kita lihat terlebih dahulu peta pembahasan kita.
+
+2
+00:00:05,407 --> 00:00:16,776
+Kita akan mengulas kembali pola perilaku lanjutan secara umum, kemudian mempelajari empat pola penting, yaitu Mediator, State, Chain of Responsibility, dan Template Method.
+

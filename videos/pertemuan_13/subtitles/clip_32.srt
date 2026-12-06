@@ -1,0 +1,20 @@
+1
+00:00:00,000 --> 00:00:03,782
+Pada client, total belanja disiapkan sebesar seratus.
+
+2
+00:00:03,782 --> 00:00:08,990
+Pertama, client membuat PercentageDiscount dan memasukkannya ke Checkout.
+
+3
+00:00:08,990 --> 00:00:14,413
+Setelah itu client membuat FixedDiscount dan memasukkannya ke Checkout lain.
+
+4
+00:00:14,413 --> 00:00:18,694
+Kode utama tidak perlu memiliki if-else untuk memilih rumus.
+
+5
+00:00:18,694 --> 00:00:23,688
+Cukup ganti objek strateginya, maka perilaku perhitungan ikut berubah.
+

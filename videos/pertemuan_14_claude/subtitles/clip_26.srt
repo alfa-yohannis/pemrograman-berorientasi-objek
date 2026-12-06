@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:05,127
+Pola Chain of Responsibility cocok untuk sistem dengan pemrosesan berlapis.
+
+2
+00:00:05,077 --> 00:00:12,881
+Pada middleware web, autentikasi dan logging diproses berurutan di framework seperti Spring, Express, atau Phoenix.
+
+3
+00:00:12,881 --> 00:00:19,302
+Pada logging, pesan ditangani sesuai level seperti DEBUG, INFO, atau ERROR.
+
+4
+00:00:19,302 --> 00:00:26,000
+Pada approval, permintaan diproses berjenjang dari supervisor, manajer, hingga direktur.
+
+5
+00:00:26,000 --> 00:00:32,828
+Pada validasi formulir, email, password, dan konfirmasi dicek oleh validator berurutan.
+
+6
+00:00:32,828 --> 00:00:40,000
+Pada chatbot, setiap topik seperti lokasi, harga, dan jadwal ditangani oleh handler khusus.
+
+7
+00:00:40,000 --> 00:00:47,776
+Pada penanganan error, error diproses oleh handler sesuai jenisnya seperti parsing, jaringan, atau database.
+
+8
+00:00:47,776 --> 00:00:53,538
+Pola ini menyederhanakan logika bercabang dan mendukung urutan proses yang dapat diatur ulang.
+

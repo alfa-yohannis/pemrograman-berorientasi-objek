@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,969
+Mari kita lihat beberapa contoh kasus penggunaan pola Interpreter dalam praktik.
+
+2
+00:00:04,919 --> 00:00:11,921
+Pola ini sangat cocok untuk evaluasi ekspresi sederhana seperti kalkulator, query, dan DSL.
+
+3
+00:00:11,921 --> 00:00:15,867
+Contoh pertama adalah kalkulator ekspresi aritmatika.
+
+4
+00:00:15,867 --> 00:00:23,090
+Ekspresi seperti kurung buka lima tambah tiga kurung tutup kurang dua diproses sebagai pohon dan diinterpretasi secara rekursif.
+
+5
+00:00:23,090 --> 00:00:33,302
+Berikutnya adalah query filter dan pencarian data, di mana ekspresi seperti nama sama dengan Alice dan usia lebih dari dua lima diuraikan ke dalam ekspresi terminal dan non-terminal.
+
+6
+00:00:33,302 --> 00:00:39,526
+Pola ini juga digunakan dalam bahasa domain khusus atau DSL, misalnya untuk aturan diskon.
+
+7
+00:00:39,526 --> 00:00:54,815
+Penerapan lain mencakup sistem validasi dan aturan bisnis, logika kecerdasan buatan dalam game seperti mengevaluasi kondisi musuh dalam jangkauan dan masih punya amunisi, hingga parsing format ringan seperti JSONPath atau XPath yang juga diproses sebagai pohon ekspresi.
+

@@ -1,0 +1,1 @@
+Berikutnya kita lihat subclass untuk Teh. Kelas Tea mewarisi Beverage dan hanya mengisi dua langkah, yaitu brew yang menyeduh teh, dan addCondiments yang menambahkan lemon. Sisanya menggunakan implementasi default dari kelas induk. Inilah keuntungan pola Template Method, yaitu subclass cukup fokus pada hal yang berbeda saja.

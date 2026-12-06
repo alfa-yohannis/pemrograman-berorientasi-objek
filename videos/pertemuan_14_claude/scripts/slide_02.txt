@@ -1,0 +1,1 @@
+Sebelum masuk ke materi inti, mari kita lihat terlebih dahulu peta pembahasan kita. Kita akan mengulas kembali pola perilaku lanjutan secara umum, kemudian mempelajari empat pola penting, yaitu Mediator, State, Chain of Responsibility, dan Template Method.

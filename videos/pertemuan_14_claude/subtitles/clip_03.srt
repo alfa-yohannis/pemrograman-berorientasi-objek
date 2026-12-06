@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:10,785
+Pola desain perilaku lanjutan merupakan kelanjutan dari pendekatan berorientasi objek yang berfokus pada bagaimana objek saling berinteraksi serta bagaimana alur kendali dibentuk dalam sistem yang kompleks.
+
+2
+00:00:10,735 --> 00:00:14,327
+Dalam bab ini kita akan membahas empat pola penting.
+
+3
+00:00:14,327 --> 00:00:19,222
+Mediator menyederhanakan komunikasi antar objek melalui perantara terpusat.
+
+4
+00:00:19,222 --> 00:00:23,893
+State mengelola perilaku objek berdasarkan perubahan status internal.
+
+5
+00:00:23,893 --> 00:00:29,340
+Chain of Responsibility mendistribusikan penanganan permintaan melalui rantai handler.
+
+6
+00:00:29,340 --> 00:00:35,209
+Sedangkan Template Method menetapkan kerangka algoritma dengan fleksibilitas pada langkah tertentu.
+
+7
+00:00:35,209 --> 00:00:43,276
+Dengan memahami pola-pola ini, kita dapat menciptakan arsitektur sistem yang modular, fleksibel, dan mudah dipelihara.
+

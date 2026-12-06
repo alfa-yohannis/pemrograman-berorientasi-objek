@@ -1,0 +1,1 @@
+TicketMachine berperan sebagai context. Kelas ini menyimpan objek IdleState, SelectingState, PaidState, dan currentState. Saat client memanggil insertMoney, selectDestination, atau printTicket, TicketMachine meneruskan panggilan ke currentState. Perubahan status dilakukan melalui setState, sementara getter menyediakan akses bagi state untuk menentukan transisi berikutnya.

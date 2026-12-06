@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:04,078
+Kelas Tea mengisi detail yang belum ditentukan oleh Beverage.
+
+2
+00:00:04,078 --> 00:00:06,218
+Untuk langkah brew, teh diseduh.
+
+3
+00:00:06,218 --> 00:00:08,825
+Untuk addCondiments, lemon ditambahkan.
+
+4
+00:00:08,825 --> 00:00:20,592
+Karena Tea tidak mengubah hook customerWantsCondiments, nilai default tetap berlaku, sehingga proses prepareRecipe akan menjalankan semua langkah termasuk penambahan pelengkap.
+

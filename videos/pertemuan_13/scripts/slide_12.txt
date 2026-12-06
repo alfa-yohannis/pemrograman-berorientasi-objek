@@ -1,0 +1,1 @@
+SubtractExpression memiliki pola yang sama dengan AddExpression, tetapi operasi akhirnya adalah pengurangan. Ia menyimpan expression kiri dan kanan, mengevaluasi keduanya, lalu mengurangi hasil kiri dengan hasil kanan. Dengan cara ini, operasi baru dapat ditambahkan sebagai kelas baru tanpa mengubah kelas expression yang sudah ada.

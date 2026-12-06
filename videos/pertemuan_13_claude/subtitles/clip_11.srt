@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:06,602
+Selanjutnya kita masuk ke ekspresi non-terminal, dimulai dengan AddExpression untuk operasi penjumlahan.
+
+2
+00:00:06,552 --> 00:00:11,946
+AddExpression adalah ekspresi komposit yang menjumlahkan hasil dua ekspresi lainnya.
+
+3
+00:00:11,946 --> 00:00:18,197
+Kelas ini menyimpan dua referensi, yaitu left dan right, yang keduanya bertipe Expression.
+
+4
+00:00:18,197 --> 00:00:26,776
+Saat metode interpret dipanggil, ia akan memanggil interpret pada ekspresi kiri dan kanan secara rekursif, lalu menjumlahkan kedua hasilnya.
+
+5
+00:00:26,776 --> 00:00:31,077
+Inilah inti dari interpretasi rekursif pada pohon ekspresi.
+

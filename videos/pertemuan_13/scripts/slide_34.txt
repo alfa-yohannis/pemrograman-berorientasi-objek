@@ -1,0 +1,1 @@
+Command memisahkan invoker, yaitu pemicu perintah, dari receiver, yaitu objek yang benar-benar menjalankan aksi. Concrete command menghubungkan keduanya. Pola ini cocok untuk undo dan redo, logging, makro, job scheduler, atau tombol GUI. Dengan membungkus permintaan sebagai objek, sistem menjadi lebih fleksibel dalam mengatur kapan dan bagaimana aksi dieksekusi.

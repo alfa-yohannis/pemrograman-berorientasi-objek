@@ -1,0 +1,1 @@
+Antarmuka State mendefinisikan operasi dasar yang dapat dilakukan pada mesin tiket, yaitu insertMoney, selectDestination, dan printTicket. Semua kelas status harus menyediakan implementasi untuk operasi yang sama. Dengan kontrak ini, TicketMachine dapat memanggil metode pada status aktif tanpa perlu mengetahui kelas konkret yang sedang digunakan.

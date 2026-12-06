@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:04,246
+Sekarang mari kita perhatikan struktur pola State secara visual.
+
+2
+00:00:04,196 --> 00:00:14,750
+Kita memiliki antarmuka State sebagai kontrak umum, dan kelas konteks TicketMachine yang menyimpan referensi ke berbagai status seperti IdleState, SelectingState, dan PaidState.
+
+3
+00:00:14,750 --> 00:00:22,394
+Setiap status konkret memiliki implementasi sendiri untuk method insertMoney, selectDestination, dan printTicket.
+
+4
+00:00:22,394 --> 00:00:27,038
+Konteks akan mendelegasikan panggilan ke objek state yang sedang aktif.
+

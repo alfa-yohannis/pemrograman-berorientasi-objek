@@ -1,0 +1,1 @@
+Kode client memperlihatkan dua alur. Alur pertama valid: mesin menerima uang, memilih tujuan, mencetak tiket, lalu kembali ke kondisi awal. Setelah itu ditunjukkan jalur tidak valid, yaitu mencoba mencetak tiket atau memilih tujuan tanpa memasukkan uang. Respons yang muncul bergantung pada status aktif, bukan pada percabangan di client.

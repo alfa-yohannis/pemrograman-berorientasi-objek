@@ -1,0 +1,1 @@
+FormMediator menjadi pusat pengaturan interaksi. Ia menyimpan referensi ke Button dan TextBox melalui setComponents. Ketika menerima notify, mediator memeriksa siapa pengirim event dan jenis event-nya. Jika text box berubah, nilai input dicetak. Jika tombol diklik, mediator mengambil isi input dan menjalankan proses submit sederhana.

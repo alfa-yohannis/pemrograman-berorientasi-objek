@@ -1,0 +1,1 @@
+GeneralSupportHandler berfungsi sebagai penangan default. Ia tidak lagi memeriksa tipe permintaan, karena posisinya dapat digunakan untuk menangani permintaan yang tidak cocok dengan handler sebelumnya. Dalam rantai dukungan, handler umum seperti ini mencegah permintaan berhenti tanpa respons.

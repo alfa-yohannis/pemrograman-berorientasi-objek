@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:03,419
+Pola terakhir pada pertemuan ini adalah Command.
+
+2
+00:00:03,419 --> 00:00:09,902
+Di sini aksi tidak langsung dipanggil sebagai metode biasa, tetapi dibungkus menjadi objek.
+
+3
+00:00:09,902 --> 00:00:17,952
+Pendekatan ini berguna ketika perintah perlu disimpan, diantrikan, dijadwalkan, dicatat, atau dibatalkan kembali.
+

@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:05,258
+Sebagai penutup, empat pola ini membantu membangun sistem yang lebih terstruktur.
+
+2
+00:00:05,258 --> 00:00:19,602
+Mediator memusatkan komunikasi, State memodulkan perilaku berdasarkan status, Chain of Responsibility menyusun penanganan permintaan dalam rantai, dan Template Method menjaga urutan algoritma sambil memberi ruang variasi.
+
+3
+00:00:19,602 --> 00:00:24,600
+Pemilihannya bergantung pada kebutuhan, kompleksitas, dan alur logika sistem.
+

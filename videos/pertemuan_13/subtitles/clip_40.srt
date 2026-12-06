@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:04,108
+TurnOnCommand adalah concrete command untuk menyalakan lampu.
+
+2
+00:00:04,108 --> 00:00:07,139
+Kelas ini menyimpan referensi ke objek Light.
+
+3
+00:00:07,139 --> 00:00:11,988
+Ketika execute dipanggil, TurnOnCommand meneruskan aksi ke light.turnOn.
+
+4
+00:00:11,988 --> 00:00:19,800
+Dengan demikian, invoker cukup memanggil execute tanpa perlu mengetahui bahwa aksi akhirnya adalah menyalakan lampu.
+

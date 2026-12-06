@@ -1,0 +1,1053 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertemuan 14 - Behavioral Patterns 2</title>
+    <script>
+      const exportParams = new URLSearchParams(window.location.search);
+      if (exportParams.has("videoExport")) {
+        document.documentElement.classList.add("video-export");
+      }
+      if (exportParams.has("pdfExport")) {
+        document.documentElement.classList.add("pdf-export");
+        document.documentElement.classList.add("print-pdf");
+      }
+    </script>
+    <link rel="stylesheet" href="vendor/reveal/dist/reveal.css">
+    <link rel="stylesheet" href="vendor/reveal/dist/theme/white.css">
+    <link rel="stylesheet" href="theme.css">
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section class="title-slide">
+          <div class="title-content">
+            <div class="title-mark"></div>
+            <p class="course">IF220303 - Object-oriented Programming</p>
+            <h1>Behavioral Patterns 2</h1>
+            <p class="subtitle">Mediator, State, Chain of Responsibility, Template Method</p>
+            <div class="meta-row">
+              <p class="lecturer">Alfa Yohannis</p>
+            </div>
+          </div>
+          <img class="title-logo" src="assets/images/logo_universitas.png" alt="Logo Universitas Pradita">
+        </section>
+
+        <section>
+          <h2>Contents</h2>
+          <div class="contents-grid">
+            <ol>
+              <li>Pola Perilaku Lanjutan</li>
+              <li>Pola Mediator</li>
+              <li>Pola State</li>
+            </ol>
+            <ol start="4">
+              <li>Pola Chain of Responsibility</li>
+              <li>Pola Template Method</li>
+            </ol>
+          </div>
+        </section>
+
+        <section>
+          <h2>Pola Perilaku Lanjutan</h2>
+          <p class="lead">Pola desain perilaku lanjutan merupakan kelanjutan dari pendekatan pemrograman berorientasi objek yang berfokus pada bagaimana objek saling berinteraksi serta bagaimana alur kendali dibentuk dalam sistem perangkat lunak kompleks.</p>
+          <p>Bab ini membahas empat pola penting:</p>
+          <ul>
+            <li><strong>Mediator:</strong> Menyederhanakan komunikasi antar objek melalui perantara terpusat.</li>
+            <li><strong>State:</strong> Mengelola perilaku objek berdasarkan perubahan status internal.</li>
+            <li><strong>Chain of Responsibility:</strong> Mendistribusikan penanganan permintaan melalui rantai handler.</li>
+            <li><strong>Template Method:</strong> Menetapkan kerangka algoritma dengan fleksibilitas pada langkah tertentu.</li>
+          </ul>
+          <p class="note">Pemahaman pola-pola ini membantu menciptakan arsitektur sistem yang modular, fleksibel, dan mudah dipelihara.</p>
+        </section>
+
+        <section class="section-title">
+          <h2>Pola Mediator</h2>
+        </section>
+
+        <section>
+          <h2>Mediator: Tujuan dan Konteks Penggunaan</h2>
+          <p>Pola <em>Mediator</em> menyederhanakan komunikasi antar objek dengan menambahkan satu objek pusat, yaitu <code>Mediator</code>, yang mengatur interaksi agar sistem lebih modular dan mudah dipelihara.</p>
+          <div class="two-column">
+            <div class="split-card">
+              <h3>Kapan Digunakan:</h3>
+              <ul>
+                <li>Interaksi antar objek kompleks.</li>
+                <li>Ingin mengurangi coupling antar komponen.</li>
+                <li>Butuh pusat koordinasi interaksi.</li>
+                <li>Cocok untuk UI/form saling memengaruhi.</li>
+              </ul>
+            </div>
+            <div class="split-card">
+              <h3>Struktur Umum:</h3>
+              <ul>
+                <li><strong>Mediator:</strong> Antarmuka komunikasi antar komponen.</li>
+                <li><strong>ConcreteMediator:</strong> Implementasi pengatur interaksi.</li>
+                <li><strong>Colleague:</strong> Komponen yang berkomunikasi via mediator.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Mediator: Contoh Kasus Penggunaan</h2>
+          <p>Pola <em>Mediator</em> memusatkan logika komunikasi agar sistem tetap modular dan mudah dipelihara. Contoh penerapannya:</p>
+          <ul>
+            <li><strong>Form Dinamis:</strong> Input memengaruhi kolom lain, misalnya NPWP muncul saat pilih akun bisnis.</li>
+            <li><strong>Dialog GUI:</strong> Komponen seperti tombol dan input berinteraksi lewat <code>DialogBoxMediator</code>.</li>
+            <li><strong>Chat Room:</strong> <code>ChatMediator</code> kelola pesan, histori, dan validasi antar user.</li>
+            <li><strong>Avionik:</strong> Autopilot dan sensor dikendalikan mediator pusat.</li>
+            <li><strong>Game:</strong> <code>GameMediator</code> atur interaksi dan efek global antar unit.</li>
+            <li><strong>Smart Home:</strong> Perangkat otomatis dikoordinasi oleh <code>SmartHomeMediator</code>.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Mediator: Kelebihan dan Kekurangan</h2>
+          <p>Pola <em>Mediator</em> menyederhanakan komunikasi antar objek dengan memusatkan interaksi, namun mediator bisa menjadi terlalu besar jika tak dikendalikan.</p>
+          <div class="two-column compact">
+            <div class="split-card">
+              <h3>Kelebihan:</h3>
+              <ul>
+                <li>Objek tidak saling mengenal langsung.</li>
+                <li>Komunikasi dipusatkan, mudah diubah.</li>
+                <li>Aturan interaksi lebih jelas.</li>
+                <li>Komponen fokus pada fungsinya.</li>
+                <li>Mendukung pengujian unit.</li>
+              </ul>
+            </div>
+            <div class="split-card">
+              <h3>Kekurangan:</h3>
+              <ul>
+                <li>Mediator bisa jadi terlalu besar.</li>
+                <li>Alur kontrol sulit ditelusuri.</li>
+                <li>Abstraksi berlebihan untuk sistem kecil.</li>
+                <li>Ketergantungan tinggi pada mediator.</li>
+                <li>Potensi logika duplikat jika mediator banyak.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="diagram-slide">
+          <h2>Mediator: Implementasi dalam Java</h2>
+          <img src="assets/figures/mediator.png" alt="Diagram struktur pola Mediator">
+        </section>
+
+        <section class="code-slide">
+          <h2>Antarmuka Mediator dan Komponen Dasar</h2>
+          <pre><code class="language-java" data-trim>
+public interface DialogMediator {
+    void notify(Component sender, String event);
+}
+          </code></pre>
+          <pre><code class="language-java" data-trim>
+public abstract class Component {
+    protected DialogMediator mediator;
+
+    public Component(DialogMediator mediator) {
+        this.mediator = mediator;
+    }
+}
+          </code></pre>
+          <p class="note">Antarmuka <code>DialogMediator</code> mendefinisikan cara komunikasi antar komponen. Semua komponen menyimpan referensi ke mediator dan tidak saling mengenal langsung.</p>
+        </section>
+
+        <section class="code-slide">
+          <h2>Komponen TextBox dan Button</h2>
+          <div class="two-column compact">
+            <pre><code class="language-java" data-trim>
+public class TextBox extends Component {
+    private String text;
+    public TextBox(DialogMediator mediator) {
+        super(mediator);
+    }
+    public void setText(String value) {
+        this.text = value;
+        mediator.notify(this, "textChanged");
+    }
+    public String getText() {
+        return text;
+    }
+}
+            </code></pre>
+            <pre><code class="language-java" data-trim>
+public class Button extends Component {
+    public Button(DialogMediator mediator) {
+        super(mediator);
+    }
+    public void click() {
+        mediator.notify(this, "click");
+    }
+}
+            </code></pre>
+          </div>
+          <p class="note">Kedua komponen tidak saling mengenal secara langsung, hanya berinteraksi lewat <code>mediator</code>.</p>
+        </section>
+
+        <section class="code-slide">
+          <h2>Mediator Konkret: FormMediator</h2>
+          <pre><code class="language-java" data-trim>
+public class FormMediator implements DialogMediator {
+    private Button submitButton;
+    private TextBox inputField;
+    public void setComponents(Button button, TextBox input) {
+        this.submitButton = button;
+        this.inputField = input;
+    }
+    @Override
+    public void notify(Component sender, String event) {
+        if (sender == inputField && event.equals("textChanged")) {
+            System.out.println("Input field changed: " + inputField.getText());
+        } else if (sender == submitButton && event.equals("click")) {
+            System.out.println("Submitting form with: " + inputField.getText());
+        }
+    }
+}
+          </code></pre>
+          <p class="note"><code>FormMediator</code> menangani semua logika interaksi berdasarkan event dan pengirimnya.</p>
+        </section>
+
+        <section class="code-slide">
+          <h2>Client: Main</h2>
+          <pre><code class="language-java" data-trim>
+public class Main {
+    public static void main(String[] args) {
+        FormMediator mediator = new FormMediator();
+
+        TextBox input = new TextBox(mediator);
+        Button button = new Button(mediator);
+
+        mediator.setComponents(button, input);
+
+        input.setText("Hello Mediator!");
+        button.click();
+    }
+}
+          </code></pre>
+          <p class="note">Kelas <code>Main</code> menghubungkan semua komponen dengan mediator, lalu menjalankan interaksi.</p>
+        </section>
+
+        <section class="section-title">
+          <h2>Pola State</h2>
+        </section>
+
+        <section>
+          <h2>State: Tujuan dan Konteks Penggunaan</h2>
+          <p>Pola <em>State</em> memungkinkan objek mengubah perilaku saat status berubah. Setiap status diwakili kelas tersendiri, membuat sistem lebih modular, terstruktur, dan mudah diuji.</p>
+          <div class="two-column compact">
+            <div class="split-card">
+              <h3>Tujuan:</h3>
+              <ul>
+                <li>Hindari <code>if-else</code> kompleks.</li>
+                <li>Pisahkan logika per status.</li>
+                <li>Tambah status tanpa ubah kelas utama.</li>
+              </ul>
+              <h3>Kapan Digunakan:</h3>
+              <ul>
+                <li>Perilaku tergantung status.</li>
+                <li>Butuh transisi status eksplisit.</li>
+                <li>Struktur kondisi sulit dikelola.</li>
+              </ul>
+            </div>
+            <div class="split-card">
+              <h3>Contoh:</h3>
+              <ul>
+                <li><code>Dokumen:</code> Draft &rarr; Approved.</li>
+                <li><code>Vending Machine:</code> Idle &rarr; Dispensing.</li>
+                <li><code>Game:</code> Idle, Attack, Dead.</li>
+                <li><code>Koneksi:</code> Connected, Retry.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>State: Contoh Kasus Penggunaan</h2>
+          <p>Pola <em>State</em> cocok untuk sistem di mana status internal memengaruhi perilaku objek. Setiap status dibuat sebagai kelas terpisah untuk menjaga logika tetap modular dan mudah diuji serta dikembangkan.</p>
+          <ul>
+            <li><strong>Vending Machine:</strong> Status <code>Idle</code>, <code>HasMoney</code>, <code>Dispensing</code> menangani input berbeda.</li>
+            <li><strong>Workflow Dokumen:</strong> Transisi <code>Draft</code> &rarr; <code>Submitted</code> &rarr; <code>Approved</code>/<code>Rejected</code>.</li>
+            <li><strong>Game Character:</strong> Status seperti <code>Idle</code>, <code>Attacking</code>, <code>Dead</code> menentukan aksi dan animasi.</li>
+            <li><strong>Network:</strong> Status <code>Connecting</code>, <code>Connected</code>, <code>Reconnecting</code> mengatur event jaringan.</li>
+            <li><strong>ATM:</strong> Status <code>NoCard</code>, <code>HasCard</code>, <code>Authenticated</code> batasi aksi berdasarkan tahapan.</li>
+            <li><strong>UI Form:</strong> Status <code>Empty</code>, <code>Complete</code>, <code>Submitted</code> atur validasi dan navigasi.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>State: Kelebihan dan Kekurangan</h2>
+          <p>Pola <em>State</em> memisahkan perilaku berdasarkan status objek, membuat sistem lebih modular dan mudah dikembangkan. Namun, pola ini juga menambah kompleksitas desain.</p>
+          <div class="two-column compact">
+            <div class="split-card">
+              <h3>Kelebihan:</h3>
+              <ul>
+                <li>Pisahkan logika berdasarkan status.</li>
+                <li>Hindari <code>if-else</code>/<code>switch</code> kompleks.</li>
+                <li>Tambah/ubah status tanpa ganggu kode lain.</li>
+                <li>Transisi status eksplisit dan terkontrol.</li>
+                <li>Modular dan mudah diuji.</li>
+              </ul>
+            </div>
+            <div class="split-card">
+              <h3>Kekurangan:</h3>
+              <ul>
+                <li>Jumlah kelas bisa membengkak.</li>
+                <li>Transisi sulit dilacak tanpa dokumentasi.</li>
+                <li>Butuh pemetaan transisi yang jelas.</li>
+                <li>Tidak efisien untuk sistem sederhana.</li>
+                <li>Berbagi data antar status bisa rumit.</li>
+              </ul>
+            </div>
+          </div>
+          <p class="note">Cocok untuk sistem dengan status dinamis dan kompleks. Perlu pertimbangan skala agar tidak menambah beban desain.</p>
+        </section>
+
+        <section class="diagram-slide">
+          <h2>State: Struktur</h2>
+          <img src="assets/figures/state.png" alt="Diagram struktur pola State">
+        </section>
+
+        <section class="code-slide">
+          <h2>State: Antarmuka</h2>
+          <pre><code class="language-java" data-trim>
+public interface State {
+    void insertMoney();
+    void selectDestination();
+    void printTicket();
+}
+          </code></pre>
+          <p class="note">Antarmuka <code>State</code> mendefinisikan perilaku dasar semua status.</p>
+        </section>
+
+        <section class="code-slide">
+          <h2>State: Implementasi IdleState</h2>
+          <pre><code class="language-java" data-trim>
+public class IdleState implements State {
+    private TicketMachine machine;
+    public IdleState(TicketMachine machine) {
+        this.machine = machine;
+    }
+    public void insertMoney() {
+        System.out.println("Uang diterima.");
+        machine.setState(machine.getSelectingState());
+    }
+    public void selectDestination() {
+        System.out.println("Masukkan uang terlebih dahulu.");
+    }
+    public void printTicket() {
+        System.out.println("Pilih tujuan terlebih dahulu.");
+    }
+}
+          </code></pre>
+          <p class="note"><code>IdleState</code> hanya menerima uang dan berpindah ke <code>SelectingState</code>.</p>
+        </section>
+
+        <section class="code-slide">
+          <h2>State: ConcreteState SelectingState</h2>
+          <pre><code class="language-java" data-trim>
+public class SelectingState implements State {
+    private TicketMachine machine;
+    public SelectingState(TicketMachine machine) {
+        this.machine = machine;
+    }
+    @Override
+    public void insertMoney() {
+        System.out.println("Uang sudah dimasukkan.");
+    }
+    @Override
+    public void selectDestination() {
+        System.out.println("Tujuan dipilih.");
+        machine.setState(machine.getPaidState());
+    }
+    @Override
+    public void printTicket() {
+        System.out.println("Pilih tujuan terlebih dahulu.");
+    }
+}
+          </code></pre>
+        </section>
+
+        <section class="code-slide">
+          <h2>State: ConcreteState PaidState</h2>
+          <pre><code class="language-java" data-trim>
+public class PaidState implements State {
+    private TicketMachine machine;
+    public PaidState(TicketMachine machine) {
+        this.machine = machine;
+    }
+    @Override
+    public void insertMoney() {
+        System.out.println("Pembayaran sudah dilakukan.");
+    }
+    @Override
+    public void selectDestination() {
+        System.out.println("Tujuan sudah dipilih.");
+    }
+    @Override
+    public void printTicket() {
+        System.out.println("Mencetak tiket...");
+        machine.setState(machine.getIdleState());
+    }
+}
+          </code></pre>
+        </section>
+
+        <section class="code-slide tiny-code">
+          <h2>State: Context TicketMachine</h2>
+          <div class="two-column compact">
+            <pre><code class="language-java" data-trim>
+public class TicketMachine {
+    private State idleState;
+    private State selectingState;
+    private State paidState;
+    private State currentState;
+    public TicketMachine() {
+        idleState = new IdleState(this);
+        selectingState = new SelectingState(this);
+        paidState = new PaidState(this);
+        currentState = idleState;
+    }
+    public void setState(State state) {
+        this.currentState = state;
+    }
+    public void insertMoney() {
+        currentState.insertMoney();
+    }
+            </code></pre>
+            <pre><code class="language-java" data-trim>
+    public void selectDestination() {
+        currentState.selectDestination();
+    }
+    public void printTicket() {
+        currentState.printTicket();
+    }
+    public State getIdleState() {
+        return idleState;
+    }
+    public State getSelectingState() {
+        return selectingState;
+    }
+    public State getPaidState() {
+        return paidState;
+    }
+}
+            </code></pre>
+          </div>
+          <p class="note"><code>TicketMachine</code> menyimpan dan mendelegasikan aksi ke status aktif.</p>
+        </section>
+
+        <section class="code-slide">
+          <h2>State: Client Demonstrasi</h2>
+          <pre><code class="language-java" data-trim>
+public class Main {
+    public static void main(String[] args) {
+        TicketMachine machine = new TicketMachine();
+
+        // Mulai dari IdleState
+        machine.insertMoney(); // pindah ke SelectingState
+        machine.selectDestination(); // pindah ke PaidState
+        machine.printTicket(); // kembali ke IdleState
+
+        // Jalur tidak valid
+        machine.printTicket(); // tidak bisa tanpa insertMoney
+        machine.selectDestination(); // tidak bisa tanpa insertMoney
+    }
+}
+          </code></pre>
+        </section>
+
+        <section class="section-title">
+          <h2>Pola Chain of Responsibility</h2>
+        </section>
+
+        <section>
+          <h2>Tujuan dan Konteks Penggunaan</h2>
+          <p><em>Chain of Responsibility</em> memisahkan pengirim dan penerima permintaan dengan meneruskannya lewat rantai objek. Tiap handler memutuskan apakah menangani atau meneruskan.</p>
+          <div class="two-column compact">
+            <div class="split-card">
+              <h3>Tujuan:</h3>
+              <ul>
+                <li>Hindari keterikatan langsung.</li>
+                <li>Kurangi <code>if-else</code> kompleks.</li>
+                <li>Urutan handler mudah diubah.</li>
+              </ul>
+              <h3>Struktur:</h3>
+              <ul>
+                <li><strong>Handler:</strong> Antarmuka umum.</li>
+                <li><strong>ConcreteHandler:</strong> Tangani atau teruskan.</li>
+                <li><strong>Client:</strong> Kirim permintaan ke awal rantai.</li>
+              </ul>
+            </div>
+            <div class="split-card">
+              <h3>Kapan Digunakan:</h3>
+              <ul>
+                <li>Permintaan bisa ditangani lebih dari satu objek.</li>
+                <li>Klien tidak tahu siapa penerimanya.</li>
+                <li>Handler bisa ditambah tanpa ubah klien.</li>
+              </ul>
+              <h3>Contoh:</h3>
+              <ul>
+                <li>Validasi bertingkat, logging bertahap, approval multi-level, middleware web.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Contoh Kasus Penggunaan</h2>
+          <p>Pola <em>Chain of Responsibility</em> cocok untuk sistem di mana lebih dari satu objek bisa menangani permintaan secara berlapis dan fleksibel.</p>
+          <ul>
+            <li><strong>Middleware Web:</strong> Autentikasi dan logging diproses berurutan di Spring, Express, atau Phoenix.</li>
+            <li><strong>Logging:</strong> Pesan log ditangani sesuai level (<code>DEBUG</code>, <code>INFO</code>, <code>ERROR</code>).</li>
+            <li><strong>Approval:</strong> Permintaan diproses berjenjang: supervisor &rarr; manajer &rarr; direktur.</li>
+            <li><strong>Validasi Form:</strong> Email, password, dan konfirmasi dicek oleh validator berurutan.</li>
+            <li><strong>Chatbot:</strong> Tiap topik (lokasi, harga, jadwal) ditangani oleh handler khusus.</li>
+            <li><strong>Error Handling:</strong> Error ditangani handler sesuai jenis: parsing, jaringan, database.</li>
+          </ul>
+          <p class="note">Pola ini menyederhanakan logika bercabang dan mendukung urutan proses yang dapat diatur ulang.</p>
+        </section>
+
+        <section>
+          <h2>Kelebihan dan Kekurangan</h2>
+          <p>Pola <em>Chain of Responsibility</em> fleksibel untuk sistem berlapis, namun tetap memiliki keterbatasan desain.</p>
+          <div class="two-column compact">
+            <div class="split-card">
+              <h3>Kelebihan:</h3>
+              <ul>
+                <li>Handler baru mudah ditambah (Open/Closed).</li>
+                <li>Loose coupling antara pengirim dan penerima.</li>
+                <li>Tanggung jawab tiap handler lebih jelas.</li>
+                <li>Urutan handler bisa diubah dinamis.</li>
+                <li>Minim logika <code>if-else</code>.</li>
+              </ul>
+            </div>
+            <div class="split-card">
+              <h3>Kekurangan:</h3>
+              <ul>
+                <li>Sulit lacak siapa yang menangani.</li>
+                <li>Debugging lebih kompleks.</li>
+                <li>Overhead saat rantai panjang.</li>
+                <li>Potensi ketergantungan antar handler.</li>
+                <li>Permintaan bisa terhenti diam-diam.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="diagram-slide">
+          <h2>Struktur Chain of Responsibility</h2>
+          <img src="assets/figures/chain_of_responsibility.png" alt="Diagram struktur pola Chain of Responsibility">
+          <p class="note">Struktur dasar terdiri dari <code>Handler</code>, <code>ConcreteHandler</code>, dan <code>Client</code> yang membentuk rantai pemrosesan.</p>
+        </section>
+
+        <section class="code-slide">
+          <h2>Antarmuka Handler</h2>
+          <pre><code class="language-java" data-trim>
+public abstract class SupportHandler {
+    protected SupportHandler next;
+
+    public void setNext(SupportHandler next) {
+        this.next = next;
+    }
+
+    public abstract void handleRequest(String requestType);
+}
+          </code></pre>
+          <p class="note">Kelas abstrak <code>SupportHandler</code> mendefinisikan kontrak dan rantai handler berikutnya.</p>
+        </section>
+
+        <section class="code-slide">
+          <h2>Handler untuk Permintaan Teknis</h2>
+          <pre><code class="language-java" data-trim>
+public class TechnicalSupportHandler extends SupportHandler {
+    @Override
+    public void handleRequest(String requestType) {
+        if ("Technical".equalsIgnoreCase(requestType)) {
+            System.out.println("Ditangani oleh tim teknis.");
+        } else if (next != null) {
+            next.handleRequest(requestType);
+        }
+    }
+}
+          </code></pre>
+          <p class="note">Handler ini memproses permintaan teknis atau meneruskannya jika tidak sesuai.</p>
+        </section>
+
+        <section class="code-slide">
+          <h2>Handler untuk Permintaan Penagihan</h2>
+          <pre><code class="language-java" data-trim>
+public class BillingSupportHandler extends SupportHandler {
+    @Override
+    public void handleRequest(String requestType) {
+        if ("Billing".equalsIgnoreCase(requestType)) {
+            System.out.println("Ditangani oleh tim penagihan.");
+        } else if (next != null) {
+            next.handleRequest(requestType);
+        }
+    }
+}
+          </code></pre>
+          <p class="note">Handler ini bertanggung jawab untuk menangani permintaan terkait penagihan.</p>
+        </section>
+
+        <section class="code-slide">
+          <h2>Handler Default</h2>
+          <pre><code class="language-java" data-trim>
+public class GeneralSupportHandler extends SupportHandler {
+    @Override
+    public void handleRequest(String requestType) {
+        System.out.println("Ditangani oleh tim umum.");
+    }
+}
+          </code></pre>
+          <p class="note">Handler ini menangani permintaan umum yang tidak cocok dengan handler sebelumnya.</p>
+        </section>
+
+        <section class="code-slide">
+          <h2>Client: Membentuk Rantai</h2>
+          <pre><code class="language-java" data-trim>
+public class Main {
+    public static void main(String[] args) {
+        SupportHandler tech = new TechnicalSupportHandler();
+        SupportHandler billing = new BillingSupportHandler();
+        SupportHandler general = new GeneralSupportHandler();
+
+        tech.setNext(billing);
+        billing.setNext(general);
+
+        tech.handleRequest("Billing");
+        tech.handleRequest("Technical");
+        tech.handleRequest("Feedback");
+    }
+}
+          </code></pre>
+          <p class="note">Klien membentuk rantai handler dan mengirimkan permintaan melalui handler pertama.</p>
+        </section>
+
+        <section class="section-title">
+          <h2>Pola Template Method</h2>
+        </section>
+
+        <section>
+          <h2>Tujuan dan Konteks Penggunaan</h2>
+          <p>Pola <em>Template Method</em> mendefinisikan kerangka algoritma di superclass, sementara subclass menentukan detail langkah tanpa mengubah struktur utama.</p>
+          <div class="two-column compact">
+            <div class="split-card">
+              <h3>Tujuan:</h3>
+              <ul>
+                <li>Alur dipusatkan di superclass.</li>
+                <li>Memisahkan bagian tetap dan yang bisa diubah.</li>
+                <li>Menghindari duplikasi proses.</li>
+              </ul>
+              <h3>Struktur:</h3>
+              <ul>
+                <li><strong>AbstractClass:</strong> Template method.</li>
+                <li><strong>ConcreteClass:</strong> Override langkah.</li>
+              </ul>
+            </div>
+            <div class="split-card">
+              <h3>Kapan Digunakan:</h3>
+              <ul>
+                <li>Urutan proses tetap, detail fleksibel.</li>
+                <li>Ingin alur dikendalikan oleh superclass.</li>
+                <li>Cocok untuk workflow dan pipeline.</li>
+              </ul>
+              <h3>Prinsip:</h3>
+              <ul>
+                <li><em>Hollywood Principle</em>: "Don't call us, we'll call you."</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Template Method: Contoh Kasus Penggunaan</h2>
+          <p>Pola <em>Template Method</em> digunakan untuk proses yang terstruktur namun tetap memungkinkan variasi di langkah-langkah tertentu. Contoh:</p>
+          <ul>
+            <li><strong>Login/Autentikasi:</strong> Alur login tetap, mekanisme autentikasi disesuaikan di subclass (password, OTP, OAuth).</li>
+            <li><strong>Workflow Dokumen:</strong> Alur approval konsisten, detail langkah sesuai tipe dokumen.</li>
+            <li><strong>Siklus Game Loop:</strong> Urutan update-logic-render ditetapkan superclass; detail disesuaikan subclass.</li>
+            <li><strong>Ekspor Laporan:</strong> Proses ekspor sama, format file ditentukan subclass (PDF, Excel, CSV).</li>
+            <li><strong>Unit Test Framework:</strong> Struktur test tersedia di superclass; isi test di subclass.</li>
+            <li><strong>Transaksi Pembayaran:</strong> Langkah validasi hingga eksekusi tetap; metode bayar fleksibel.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Template Method: Kelebihan dan Kekurangan</h2>
+          <p>Pola <em>Template Method</em> cocok untuk sistem dengan proses tetap namun langkah-langkah yang bervariasi. Berikut kelebihan dan kekurangannya:</p>
+          <div class="two-column compact">
+            <div class="split-card">
+              <h3>Kelebihan:</h3>
+              <ul>
+                <li>Reuse struktur algoritma di superclass.</li>
+                <li>Subclass fokus pada detail langkah.</li>
+                <li>Perubahan cukup di superclass.</li>
+                <li>Cocok untuk framework/library.</li>
+                <li>Tambah perilaku tanpa modifikasi.</li>
+              </ul>
+            </div>
+            <div class="split-card">
+              <h3>Kekurangan:</h3>
+              <ul>
+                <li>Ketergantungan subclass pada superclass.</li>
+                <li>Hierarki dalam menyulitkan debugging.</li>
+                <li>Tidak fleksibel untuk runtime switch.</li>
+                <li>Subclass bisa isi metode kosong.</li>
+                <li>Tidak ideal untuk proses dinamis.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="diagram-slide">
+          <h2>Template Method: Struktur Pola</h2>
+          <img src="assets/figures/template_method.png" alt="Diagram struktur pola Template Method">
+          <p class="note">Struktur umum Template Method terdiri dari kelas abstrak yang mendefinisikan kerangka proses dan subclass yang mengisi langkah-langkah detail.</p>
+        </section>
+
+        <section class="code-slide tiny-code">
+          <h2>Template Method: AbstractClass</h2>
+          <div class="two-column compact">
+            <pre><code class="language-java" data-trim>
+public abstract class Beverage {
+    public final void prepareRecipe() {
+        boilWater();
+        brew();
+        pourInCup();
+        if (customerWantsCondiments()) {
+            addCondiments();
+        }
+    }
+    protected void boilWater() {
+        System.out.println("Boiling water");
+    }
+            </code></pre>
+            <pre><code class="language-java" data-trim>
+    protected void pourInCup() {
+        System.out.println("Pouring into cup");
+    }
+    protected abstract void brew();
+    protected abstract void addCondiments();
+
+    protected boolean customerWantsCondiments() {
+        return true;
+    }
+}
+            </code></pre>
+          </div>
+          <p class="note">Kelas <code>Beverage</code> mendefinisikan urutan langkah tetap dengan metode template <code>prepareRecipe()</code>.</p>
+        </section>
+
+        <section class="code-slide">
+          <h2>Template Method: Subclass untuk Teh</h2>
+          <pre><code class="language-java" data-trim>
+public class Tea extends Beverage {
+    @Override
+    protected void brew() {
+        System.out.println("Steeping the tea");
+    }
+    @Override
+    protected void addCondiments() {
+        System.out.println("Adding lemon");
+    }
+}
+          </code></pre>
+          <p class="note">Kelas <code>Tea</code> mengisi langkah penyeduhan dan tambahan sesuai jenis minuman.</p>
+        </section>
+
+        <section class="code-slide">
+          <h2>Template Method: Subclass untuk Kopi</h2>
+          <pre><code class="language-java" data-trim>
+public class Coffee extends Beverage {
+    @Override
+    protected void brew() {
+        System.out.println("Dripping coffee through filter");
+    }
+    @Override
+    protected void addCondiments() {
+        System.out.println("Adding sugar and milk");
+    }
+    @Override
+    protected boolean customerWantsCondiments() {
+        return false; // tanpa tambahan
+    }
+}
+          </code></pre>
+          <p class="note">Kelas <code>Coffee</code> mengoverride <code>hook method</code> untuk menonaktifkan tambahan.</p>
+        </section>
+
+        <section class="code-slide">
+          <h2>Template Method: Client Code</h2>
+          <pre><code class="language-java" data-trim>
+public class Main {
+    public static void main(String[] args) {
+        Beverage tea = new Tea();
+        tea.prepareRecipe();
+
+        System.out.println();
+
+        Beverage coffee = new Coffee();
+        coffee.prepareRecipe();
+    }
+}
+          </code></pre>
+          <p class="note">Kode klien menggunakan template method tanpa mengetahui detail langkah yang diimplementasikan oleh subclass.</p>
+        </section>
+
+        <section>
+          <h2>Kesimpulan: Pola Perilaku Lanjutan</h2>
+          <p>Empat pola perilaku lanjutan memberikan struktur yang efisien untuk sistem perangkat lunak kompleks:</p>
+          <ul>
+            <li><strong>Mediator:</strong> Memusatkan komunikasi objek untuk mengurangi keterikatan dan menyederhanakan interaksi.</li>
+            <li><strong>State:</strong> Mengubah perilaku objek berdasarkan status internal secara modular dan fleksibel.</li>
+            <li><strong>Chain of Responsibility:</strong> Menyusun handler dalam rantai dinamis untuk validasi, middleware, atau approval.</li>
+            <li><strong>Template Method:</strong> Menetapkan urutan tetap dan mengizinkan subclass menyesuaikan langkah tertentu.</li>
+          </ul>
+          <p class="note">Penerapan pola ini mendukung desain modular dan mudah diperluas. Pilih sesuai kebutuhan, kompleksitas, dan alur logika sistem.</p>
+        </section>
+
+        <nav class="deck-nav" aria-label="Slide navigation">
+          <button type="button" id="firstSlide" aria-label="First slide">&lt;&lt;</button>
+          <button type="button" id="prevSlide" aria-label="Previous slide">&lt;</button>
+          <span class="nav-count" id="slideCount">1/43</span>
+          <button type="button" id="nextSlide" aria-label="Next slide">&gt;</button>
+          <button type="button" id="lastSlide" aria-label="Last slide">&gt;&gt;</button>
+          <span class="nav-divider" aria-hidden="true"></span>
+          <button type="button" id="audioToggle" aria-label="Play slide audio">Play</button>
+          <button type="button" id="audioReplay" aria-label="Replay slide audio">Replay</button>
+          <span class="audio-status" id="audioStatus">Audio 1/43</span>
+        </nav>
+      </div>
+    </div>
+    <audio id="slideAudio" preload="metadata"></audio>
+
+    <script src="vendor/reveal/dist/reveal.js"></script>
+    <script>
+      function escapeHtml(value) {
+        return value
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;");
+      }
+
+      function trimCodeBlock(value) {
+        const lines = value.replace(/\r\n/g, "\n").split("\n");
+        while (lines.length && !lines[0].trim()) lines.shift();
+        while (lines.length && !lines[lines.length - 1].trim()) lines.pop();
+        const indents = lines
+          .filter((line) => line.trim())
+          .map((line) => line.match(/^\s*/)[0].length);
+        const indent = indents.length ? Math.min(...indents) : 0;
+        return lines.map((line) => line.slice(indent)).join("\n");
+      }
+
+      function tokenKey(index) {
+        const alphabet = "abcdefghijklmnopqrstuvwxyz";
+        let value = "";
+        let number = index;
+        do {
+          value = alphabet[number % alphabet.length] + value;
+          number = Math.floor(number / alphabet.length) - 1;
+        } while (number >= 0);
+        return `qqq${value}qqq`;
+      }
+
+      function highlightJava(source) {
+        const tokens = [];
+        const stash = (className, value) => {
+          const key = tokenKey(tokens.length);
+          tokens.push([key, `<span class="${className}">${value}</span>`]);
+          return key;
+        };
+
+        let html = escapeHtml(trimCodeBlock(source));
+        html = html.replace(/"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'/g, (value) => stash("java-string", value));
+        html = html.replace(/\/\*[\s\S]*?\*\/|\/\/[^\n]*/g, (value) => stash("java-comment", value));
+        html = html.replace(/@\w+/g, (value) => stash("java-annotation", value));
+        html = html.replace(/\b(?:abstract|assert|boolean|break|byte|case|catch|char|class|const|continue|default|do|double|else|enum|extends|final|finally|float|for|goto|if|implements|import|instanceof|int|interface|long|native|new|package|private|protected|public|return|short|static|strictfp|super|switch|synchronized|this|throw|throws|transient|try|void|volatile|while|var|record|sealed|permits)\b/g, '<span class="java-keyword">$&</span>');
+        html = html.replace(/\b\d+(?:\.\d+)?\b/g, '<span class="java-number">$&</span>');
+        html = html.replace(/\b[A-Z][A-Za-z0-9_]*\b/g, '<span class="java-type">$&</span>');
+        tokens.forEach(([key, value]) => {
+          html = html.replaceAll(key, value);
+        });
+        return html;
+      }
+
+      document.querySelectorAll("pre code.language-java").forEach((block) => {
+        block.innerHTML = highlightJava(block.textContent);
+        block.classList.add("java-highlighted");
+      });
+
+      const printExportMode = document.documentElement.classList.contains("pdf-export");
+      const videoExportMode = document.documentElement.classList.contains("video-export");
+      const totalSlides = document.querySelectorAll(".reveal .slides > section").length;
+
+      if (printExportMode) {
+        document.querySelectorAll(".reveal .slides > section").forEach((slide, index) => {
+          const footer = document.createElement("div");
+          footer.className = "pdf-footer";
+          footer.innerHTML = `
+            <span>IF220303 - Object-oriented Programming</span>
+            <span>${index + 1}/${totalSlides}</span>
+          `;
+          slide.appendChild(footer);
+        });
+      }
+
+      const firstButton = document.getElementById("firstSlide");
+      const prevButton = document.getElementById("prevSlide");
+      const nextButton = document.getElementById("nextSlide");
+      const lastButton = document.getElementById("lastSlide");
+      const slideCount = document.getElementById("slideCount");
+      const slideAudio = document.getElementById("slideAudio");
+      const audioToggle = document.getElementById("audioToggle");
+      const audioReplay = document.getElementById("audioReplay");
+      const audioStatus = document.getElementById("audioStatus");
+      let audioArmed = false;
+
+      let revealReady = Promise.resolve();
+      if (!printExportMode) {
+        revealReady = Reveal.initialize({
+          hash: true,
+          width: 1280,
+          height: 720,
+          margin: 0,
+          slideNumber: false,
+          controls: false,
+          controlsTutorial: false,
+          disableLayout: false,
+          transition: videoExportMode ? "none" : "slide",
+          backgroundTransition: videoExportMode ? "none" : "fade"
+        });
+      }
+
+      function slideAudioPath(index) {
+        return `assets/audio/slide_${String(index + 1).padStart(2, "0")}.mp3`;
+      }
+
+      function formatTime(value) {
+        if (!Number.isFinite(value)) return "--:--";
+        const minutes = Math.floor(value / 60);
+        const seconds = Math.floor(value % 60).toString().padStart(2, "0");
+        return `${minutes}:${seconds}`;
+      }
+
+      function updateAudioStatus() {
+        const current = Reveal.getIndices().h;
+        const label = `Audio ${current + 1}/${totalSlides}`;
+        if (slideAudio.duration) {
+          audioStatus.textContent = `${label} ${formatTime(slideAudio.currentTime)} / ${formatTime(slideAudio.duration)}`;
+        } else {
+          audioStatus.textContent = label;
+        }
+        audioToggle.textContent = slideAudio.paused ? "Play" : "Pause";
+      }
+
+      function loadAudioForCurrentSlide() {
+        const current = Reveal.getIndices().h;
+        const path = slideAudioPath(current);
+        const currentPath = new URL(slideAudio.currentSrc || slideAudio.src || "", window.location.href).pathname;
+        const nextPath = new URL(path, window.location.href).pathname;
+        if (currentPath !== nextPath) {
+          slideAudio.src = path;
+          slideAudio.currentTime = 0;
+        }
+        updateAudioStatus();
+      }
+
+      function waitForCurrentSlideRendered() {
+        const slide = Reveal.getCurrentSlide();
+        const images = slide ? Array.from(slide.querySelectorAll("img")) : [];
+        const imagePromises = images.map((image) => {
+          if (image.complete && image.naturalWidth !== 0) return Promise.resolve();
+          if (image.decode) return image.decode().catch(() => {});
+          return new Promise((resolve) => {
+            image.addEventListener("load", resolve, { once: true });
+            image.addEventListener("error", resolve, { once: true });
+          });
+        });
+        const fontPromise = document.fonts ? document.fonts.ready.catch(() => {}) : Promise.resolve();
+        return Promise.all([fontPromise, ...imagePromises]).then(() => new Promise((resolve) => {
+          requestAnimationFrame(() => requestAnimationFrame(resolve));
+        }));
+      }
+
+      function playCurrentAudio() {
+        audioArmed = true;
+        loadAudioForCurrentSlide();
+        audioStatus.textContent = "Audio loading...";
+        waitForCurrentSlideRendered().then(() => {
+          if (!audioArmed) return;
+          slideAudio.play().then(updateAudioStatus).catch(() => {
+            audioArmed = false;
+            audioStatus.textContent = "Click Play to start audio";
+            audioToggle.textContent = "Play";
+          });
+        });
+      }
+
+      function updateNav() {
+        const current = Reveal.getIndices().h;
+        slideCount.textContent = `${current + 1}/${totalSlides}`;
+        firstButton.disabled = current === 0;
+        prevButton.disabled = current === 0;
+        nextButton.disabled = current === totalSlides - 1;
+        lastButton.disabled = current === totalSlides - 1;
+      }
+
+      if (!printExportMode) {
+        firstButton.addEventListener("click", () => Reveal.slide(0));
+        prevButton.addEventListener("click", () => Reveal.prev());
+        nextButton.addEventListener("click", () => Reveal.next());
+        lastButton.addEventListener("click", () => Reveal.slide(totalSlides - 1));
+        audioToggle.addEventListener("click", () => {
+          if (slideAudio.paused) {
+            playCurrentAudio();
+          } else {
+            audioArmed = false;
+            slideAudio.pause();
+            updateAudioStatus();
+          }
+        });
+        audioReplay.addEventListener("click", () => {
+          loadAudioForCurrentSlide();
+          slideAudio.currentTime = 0;
+          playCurrentAudio();
+        });
+        slideAudio.addEventListener("loadedmetadata", updateAudioStatus);
+        slideAudio.addEventListener("timeupdate", updateAudioStatus);
+        slideAudio.addEventListener("pause", updateAudioStatus);
+        slideAudio.addEventListener("play", updateAudioStatus);
+        slideAudio.addEventListener("ended", () => {
+          updateAudioStatus();
+          if (!audioArmed || videoExportMode) return;
+          const current = Reveal.getIndices().h;
+          if (current < totalSlides - 1) {
+            Reveal.next();
+          } else {
+            audioArmed = false;
+            updateAudioStatus();
+          }
+        });
+
+        Promise.resolve(revealReady).then(() => {
+          updateNav();
+          loadAudioForCurrentSlide();
+          if (!videoExportMode) {
+            playCurrentAudio();
+          }
+        });
+        Reveal.on("slidechanged", () => {
+          updateNav();
+          loadAudioForCurrentSlide();
+          if (audioArmed && !videoExportMode) playCurrentAudio();
+        });
+        loadAudioForCurrentSlide();
+        updateNav();
+      }
+    </script>
+  </body>
+</html>

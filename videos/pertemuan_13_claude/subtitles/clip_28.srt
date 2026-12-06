@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,864
+Mari kita masuk ke implementasi pola Strategy dengan contoh sistem diskon.
+
+2
+00:00:04,814 --> 00:00:09,657
+Pertama-tama, kita definisikan antarmuka DiscountStrategy.
+
+3
+00:00:09,657 --> 00:00:18,223
+Antarmuka ini hanya memiliki satu metode, yaitu calculate, yang menerima parameter totalAmount dan mengembalikan nilai bilangan desimal.
+
+4
+00:00:18,223 --> 00:00:26,960
+Antarmuka DiscountStrategy mendefinisikan kontrak umum untuk semua strategi diskon yang nantinya akan digunakan oleh kelas Context, yaitu Checkout.
+
+5
+00:00:26,960 --> 00:00:33,077
+Setiap strategi diskon konkret wajib mengimplementasikan metode ini sesuai logikanya masing-masing.
+

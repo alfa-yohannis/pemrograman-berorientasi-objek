@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:03,232
+Berikutnya kita lihat subclass untuk Teh.
+
+2
+00:00:03,182 --> 00:00:11,039
+Kelas Tea mewarisi Beverage dan hanya mengisi dua langkah, yaitu brew yang menyeduh teh, dan addCondiments yang menambahkan lemon.
+
+3
+00:00:11,039 --> 00:00:15,077
+Sisanya menggunakan implementasi default dari kelas induk.
+
+4
+00:00:15,077 --> 00:00:21,144
+Inilah keuntungan pola Template Method, yaitu subclass cukup fokus pada hal yang berbeda saja.
+

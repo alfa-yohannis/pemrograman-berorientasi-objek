@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:03,825
+Mari kita lihat struktur umum pola Template Method.
+
+2
+00:00:03,775 --> 00:00:10,038
+Di sini kita memiliki kelas abstrak Beverage yang berisi method prepareRecipe sebagai template method.
+
+3
+00:00:10,038 --> 00:00:17,605
+Method ini menggunakan boilWater, pourInCup, brew, addCondiments, dan customerWantsCondiments.
+
+4
+00:00:17,605 --> 00:00:23,827
+Subclass seperti Tea dan Coffee mengimplementasikan langkah brew dan addCondiments sesuai jenis minuman.
+
+5
+00:00:23,827 --> 00:00:29,419
+Dengan pola ini, kerangka pembuatan minuman tetap, sedangkan detailnya berbeda.
+

@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:04,652
+Chain of Responsibility memisahkan pengirim permintaan dari penerimanya.
+
+2
+00:00:04,652 --> 00:00:12,277
+Client cukup mengirim permintaan ke awal rantai, lalu setiap handler memutuskan apakah akan menangani atau meneruskan.
+
+3
+00:00:12,277 --> 00:00:22,680
+Pola ini membantu mengurangi if-else kompleks, memudahkan perubahan urutan handler, dan cocok untuk validasi bertingkat, logging, approval, serta middleware web.
+

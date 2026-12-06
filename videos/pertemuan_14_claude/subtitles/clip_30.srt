@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:03,863
+Bagian ini menampilkan TechnicalSupportHandler.
+
+2
+00:00:03,813 --> 00:00:09,222
+Logikanya sederhana, yaitu mengecek apakah jenis permintaan adalah Technical.
+
+3
+00:00:09,222 --> 00:00:13,682
+Jika ya, sistem mencetak pesan ditangani oleh tim teknis.
+
+4
+00:00:13,682 --> 00:00:19,828
+Jika tidak dan handler berikutnya ada, permintaan diteruskan melalui next.handleRequest.
+
+5
+00:00:19,828 --> 00:00:23,972
+Pola ini membuat alur sangat eksplisit dan mudah diperluas.
+

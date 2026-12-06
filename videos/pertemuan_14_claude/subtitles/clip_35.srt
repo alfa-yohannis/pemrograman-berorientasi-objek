@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:09,260
+Pola Template Method mendefinisikan kerangka algoritma di kelas superclass, sementara subclass menentukan detail langkah-langkah tertentu tanpa mengubah struktur utamanya.
+
+2
+00:00:09,210 --> 00:00:18,052
+Tujuannya untuk memusatkan alur proses di superclass, memisahkan bagian tetap dan bagian yang bisa diubah, serta menghindari duplikasi proses.
+
+3
+00:00:18,052 --> 00:00:24,802
+Strukturnya terdiri atas AbstractClass yang berisi template method, dan ConcreteClass yang menimpa langkah tertentu.
+
+4
+00:00:24,802 --> 00:00:33,907
+Pola ini digunakan ketika urutan proses tetap namun detail fleksibel, ketika alur dikendalikan oleh superclass, dan cocok untuk workflow serta pipeline.
+
+5
+00:00:33,907 --> 00:00:40,631
+Prinsipnya dikenal sebagai Hollywood Principle, yaitu jangan panggil kami, kami yang akan memanggil Anda.
+

@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:03,021
+Subclass berikutnya adalah Coffee.
+
+2
+00:00:02,971 --> 00:00:09,092
+Method brew diisi dengan menyaring kopi, sedangkan addCondiments menambahkan gula dan susu.
+
+3
+00:00:09,092 --> 00:00:17,065
+Yang menarik, kelas ini juga mengoverride customerWantsCondiments dan mengembalikan false, sehingga tambahan tidak akan ditanyakan.
+
+4
+00:00:17,065 --> 00:00:23,169
+Ini adalah contoh pemakaian hook method untuk mengubah perilaku tanpa mengubah struktur utama algoritma.
+

@@ -1,0 +1,1 @@
+Kita mulai dengan pola Mediator. Pola ini penting ketika banyak objek saling berinteraksi dan hubungan antar objek mulai sulit dikelola. Dengan memahami Mediator, kita dapat melihat bagaimana komunikasi yang tersebar bisa dipusatkan agar struktur sistem menjadi lebih rapi.

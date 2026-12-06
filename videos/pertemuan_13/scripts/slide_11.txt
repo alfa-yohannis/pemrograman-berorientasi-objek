@@ -1,0 +1,1 @@
+AddExpression adalah non terminal expression karena bergantung pada dua expression lain, yaitu sisi kiri dan sisi kanan. Ketika interpret dijalankan, kelas ini memanggil interpret pada kedua sisi, lalu menjumlahkan hasilnya. Di sinilah sifat rekursif terlihat: penjumlahan tidak peduli apakah sisi kiri dan kanan berupa angka langsung atau ekspresi lain yang lebih kompleks.

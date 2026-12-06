@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:04,535
+Berikut adalah struktur dari pola Interpreter dalam bentuk diagram.
+
+2
+00:00:04,485 --> 00:00:12,169
+Diagram ini menunjukkan bagaimana kelas Client membangun dan mengevaluasi pohon ekspresi dengan memanggil metode interpret secara rekursif.
+
+3
+00:00:12,169 --> 00:00:18,011
+Kelas Context menyediakan informasi global yang dapat diakses saat proses interpretasi berlangsung.
+
+4
+00:00:18,011 --> 00:00:30,644
+Di tengah struktur, kita melihat antarmuka AbstractExpression yang diimplementasikan baik oleh TerminalExpression untuk simbol-simbol terminal, maupun NonTerminalExpression yang menggabungkan ekspresi-ekspresi lain secara rekursif.
+

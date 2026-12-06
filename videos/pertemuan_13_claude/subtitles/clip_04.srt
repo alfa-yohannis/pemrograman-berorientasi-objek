@@ -1,0 +1,4 @@
+1
+00:00:00,100 --> 00:00:04,864
+Sekarang kita masuk ke pembahasan pertama, yaitu pola Interpreter.
+

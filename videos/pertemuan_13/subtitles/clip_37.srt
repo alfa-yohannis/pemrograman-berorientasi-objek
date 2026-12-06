@@ -1,0 +1,28 @@
+1
+00:00:00,000 --> 00:00:03,489
+Diagram Command memperlihatkan lima peran utama.
+
+2
+00:00:03,489 --> 00:00:06,178
+Client menyusun hubungan antar objek.
+
+3
+00:00:06,178 --> 00:00:08,868
+Invoker menyimpan dan memicu command.
+
+4
+00:00:08,868 --> 00:00:11,920
+Command mendefinisikan antarmuka eksekusi.
+
+5
+00:00:11,920 --> 00:00:16,936
+Concrete command mengimplementasikan perintah dan memanggil receiver.
+
+6
+00:00:16,936 --> 00:00:19,407
+Receiver berisi logika aksi nyata.
+
+7
+00:00:19,407 --> 00:00:25,440
+Pemisahan ini membuat pemicu aksi tidak bergantung langsung pada implementasi aksi.
+

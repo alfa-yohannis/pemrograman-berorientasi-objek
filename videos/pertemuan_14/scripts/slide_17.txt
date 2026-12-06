@@ -1,0 +1,1 @@
+Untuk memahami struktur State, kita akan memakai contoh mesin tiket. Mesin ini memiliki beberapa status dan setiap aksi akan diteruskan ke status aktif. Dengan contoh ini, kita dapat melihat bagaimana context tidak menangani semua keputusan sendiri, melainkan mendelegasikannya ke objek status.

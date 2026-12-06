@@ -1,0 +1,1 @@
+Kode pertama mendefinisikan antarmuka Expression. Kontraknya sederhana, yaitu setiap ekspresi harus memiliki metode interpret yang mengembalikan nilai integer. Dengan antarmuka ini, client tidak perlu tahu apakah objek yang diproses adalah angka, penjumlahan, atau pengurangan. Semua diperlakukan sebagai expression yang bisa dievaluasi.

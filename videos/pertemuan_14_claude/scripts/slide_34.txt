@@ -1,0 +1,1 @@
+Pola terakhir yang akan kita bahas pada pertemuan ini adalah pola Template Method.

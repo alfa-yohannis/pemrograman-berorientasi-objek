@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:01,975
+Kita mulai dengan pola Mediator.
+
+2
+00:00:01,975 --> 00:00:08,333
+Pola ini penting ketika banyak objek saling berinteraksi dan hubungan antar objek mulai sulit dikelola.
+
+3
+00:00:08,333 --> 00:00:16,728
+Dengan memahami Mediator, kita dapat melihat bagaimana komunikasi yang tersebar bisa dipusatkan agar struktur sistem menjadi lebih rapi.
+

@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:07,982
+Command memisahkan invoker, yaitu pemicu perintah, dari receiver, yaitu objek yang benar-benar menjalankan aksi.
+
+2
+00:00:07,982 --> 00:00:10,833
+Concrete command menghubungkan keduanya.
+
+3
+00:00:10,833 --> 00:00:16,748
+Pola ini cocok untuk undo dan redo, logging, makro, job scheduler, atau tombol GUI.
+
+4
+00:00:16,748 --> 00:00:25,728
+Dengan membungkus permintaan sebagai objek, sistem menjadi lebih fleksibel dalam mengatur kapan dan bagaimana aksi dieksekusi.
+

@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:05,088
+Seperti pola sebelumnya, pola State juga memiliki sisi terang dan gelap.
+
+2
+00:00:05,038 --> 00:00:19,368
+Kelebihannya antara lain memisahkan logika berdasarkan status, menghindari if-else atau switch yang kompleks, memudahkan penambahan status tanpa mengganggu kode lain, transisi status menjadi eksplisit, dan struktur kode yang modular serta mudah diuji.
+
+3
+00:00:19,368 --> 00:00:21,997
+Namun ada juga kekurangan.
+
+4
+00:00:21,997 --> 00:00:34,026
+Jumlah kelas bisa membengkak, transisi sulit dilacak tanpa dokumentasi, butuh pemetaan transisi yang jelas, kurang efisien untuk sistem sederhana, dan berbagi data antar status bisa menjadi rumit.
+
+5
+00:00:34,026 --> 00:00:42,789
+Karena itu, pola ini cocok untuk sistem dengan status yang dinamis dan kompleks, namun perlu pertimbangan skala agar tidak menambah beban desain.
+

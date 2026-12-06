@@ -1,0 +1,4 @@
+1
+00:00:00,100 --> 00:00:06,023
+Setelah pola Observer, sekarang kita beralih ke pola berikutnya, yaitu pola Strategy.
+

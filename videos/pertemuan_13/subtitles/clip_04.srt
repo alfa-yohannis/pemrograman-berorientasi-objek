@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:02,306
+Kita mulai dengan pola Interpreter.
+
+2
+00:00:02,306 --> 00:00:13,773
+Pola ini berguna ketika sebuah program perlu memahami ekspresi sederhana, misalnya rumus matematika, aturan logika, atau bahasa mini yang dibuat khusus untuk domain tertentu.
+
+3
+00:00:13,773 --> 00:00:19,704
+Bayangkan program tidak hanya menyimpan data, tetapi juga membaca dan mengevaluasi aturan.
+

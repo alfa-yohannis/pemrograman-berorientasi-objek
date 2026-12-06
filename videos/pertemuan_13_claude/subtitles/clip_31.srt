@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,614
+Sekarang kita bahas kelas Context, yaitu Checkout atau kasir.
+
+2
+00:00:04,564 --> 00:00:07,893
+Checkout adalah inti dari pola Strategy ini.
+
+3
+00:00:07,893 --> 00:00:13,261
+Kelas ini menyimpan referensi ke DiscountStrategy yang ditetapkan melalui konstruktor.
+
+4
+00:00:13,261 --> 00:00:21,656
+Metode getFinalAmount akan mendelegasikan perhitungan kepada strategi diskon yang sedang aktif dengan memanggil discountStrategy titik calculate.
+
+5
+00:00:21,656 --> 00:00:29,340
+Yang penting dipahami di sini adalah bahwa Checkout tidak peduli apakah strategi yang digunakan adalah diskon persentase atau diskon tetap.
+
+6
+00:00:29,340 --> 00:00:34,709
+Ia hanya tahu bahwa ada strategi diskon yang bisa dipanggil melalui metode calculate.
+
+7
+00:00:34,709 --> 00:00:37,669
+Inilah polimorfisme dalam aksi.
+

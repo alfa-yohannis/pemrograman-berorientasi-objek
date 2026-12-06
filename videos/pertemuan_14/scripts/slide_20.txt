@@ -1,0 +1,1 @@
+SelectingState berlaku setelah uang dimasukkan. Jika pengguna memasukkan uang lagi, sistem memberi tahu bahwa uang sudah dimasukkan. Aksi utama pada status ini adalah selectDestination. Ketika tujuan dipilih, mesin berpindah ke PaidState. Jika pengguna mencoba mencetak tiket terlalu cepat, status ini meminta tujuan dipilih terlebih dahulu.

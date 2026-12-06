@@ -1,0 +1,1 @@
+Perkuliahan ini membahas Behavioral Patterns bagian kedua dalam mata kuliah Object-oriented Programming. Fokusnya adalah pola perilaku lanjutan yang membantu mengatur interaksi antar objek dan alur kendali dalam sistem berorientasi objek. Materi disusun sebagai kelanjutan dari pembahasan pola desain sebelumnya.

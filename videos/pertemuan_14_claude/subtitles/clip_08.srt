@@ -1,0 +1,12 @@
+1
+00:00:00,100 --> 00:00:06,193
+Sekarang mari kita lihat struktur implementasi pola Mediator dalam bahasa Java melalui diagram kelas.
+
+2
+00:00:06,143 --> 00:00:16,842
+Di sini kita memiliki antarmuka DialogMediator, kelas abstrak Component sebagai dasar bagi Button dan TextBox, serta FormMediator sebagai implementasi konkret dari mediator.
+
+3
+00:00:16,842 --> 00:00:24,802
+Komponen seperti Button dan TextBox tidak saling memanggil secara langsung, melainkan melalui FormMediator yang mengelola seluruh interaksi.
+

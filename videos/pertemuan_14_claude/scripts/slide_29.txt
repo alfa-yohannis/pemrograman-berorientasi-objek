@@ -1,0 +1,1 @@
+Antarmuka handler diwakili oleh kelas abstrak SupportHandler. Kelas ini menyimpan referensi ke handler berikutnya melalui atribut next, dengan method setNext untuk merangkainya. Method handleRequest didefinisikan abstrak, sehingga setiap subclass wajib menyediakan implementasinya. Inilah pondasi rantai yang akan dibangun.

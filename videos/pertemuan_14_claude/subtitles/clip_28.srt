@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:05,232
+Pada struktur ini kita melihat bagaimana pola Chain of Responsibility disusun.
+
+2
+00:00:05,182 --> 00:00:10,288
+Terdapat kelas abstrak SupportHandler dengan method setNext dan handleRequest.
+
+3
+00:00:10,288 --> 00:00:18,578
+Tiga handler konkret yaitu TechnicalSupportHandler, BillingSupportHandler, dan GeneralSupportHandler diturunkan dari SupportHandler.
+
+4
+00:00:18,578 --> 00:00:23,617
+Klien menggunakan rantai handler ini untuk memproses permintaan secara berurutan.
+

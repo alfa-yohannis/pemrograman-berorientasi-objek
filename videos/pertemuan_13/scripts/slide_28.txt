@@ -1,0 +1,1 @@
+Antarmuka DiscountStrategy mendefinisikan satu metode, yaitu calculate, dengan parameter totalAmount. Semua strategi diskon harus mengikuti kontrak ini. Dengan kontrak yang sama, Checkout dapat menghitung harga akhir tanpa mengetahui detail rumus diskon yang digunakan.

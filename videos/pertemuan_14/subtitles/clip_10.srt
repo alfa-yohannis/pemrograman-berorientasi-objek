@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:03,164
+TextBox dan Button sama-sama mewarisi Component.
+
+2
+00:00:03,164 --> 00:00:09,491
+Saat teks diubah, TextBox menyimpan nilai baru lalu memanggil mediator dengan event textChanged.
+
+3
+00:00:09,491 --> 00:00:13,446
+Saat tombol diklik, Button mengirim event click ke mediator.
+
+4
+00:00:13,446 --> 00:00:21,816
+Kedua kelas ini tidak berisi logika tentang apa yang harus dilakukan komponen lain; semua keputusan diserahkan kepada mediator.
+

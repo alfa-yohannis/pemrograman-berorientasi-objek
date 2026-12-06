@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:03,538
+CurrentConditionsDisplay adalah concrete observer.
+
+2
+00:00:03,538 --> 00:00:09,978
+Kelas ini mengimplementasikan metode update dan merespons data terbaru dari WeatherStation.
+
+3
+00:00:09,978 --> 00:00:15,426
+Dalam contoh, responsnya sederhana: mencetak kondisi cuaca saat ini ke layar.
+
+4
+00:00:15,426 --> 00:00:23,352
+Pada aplikasi nyata, observer seperti ini bisa memperbarui komponen UI, menyimpan log, atau mengirim notifikasi.
+

@@ -1,0 +1,1 @@
+Sebagai handler default, kita memiliki GeneralSupportHandler. Handler ini tidak melakukan pengecekan tipe, melainkan langsung menerima semua permintaan yang sampai padanya. Pesan yang ditampilkan adalah ditangani oleh tim umum. Handler ini biasanya diletakkan di akhir rantai sebagai jaring pengaman.

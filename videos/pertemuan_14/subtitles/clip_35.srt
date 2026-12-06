@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:04,051
+Template Method mendefinisikan kerangka algoritma di superclass.
+
+2
+00:00:04,051 --> 00:00:08,989
+Subclass hanya mengubah langkah tertentu tanpa mengubah struktur utama proses.
+
+3
+00:00:08,989 --> 00:00:15,509
+Pola ini cocok ketika urutan proses tetap, tetapi detailnya bervariasi, seperti workflow atau pipeline.
+
+4
+00:00:15,509 --> 00:00:23,232
+Prinsip Hollywood Principle menekankan bahwa superclass mengendalikan alur dan memanggil langkah yang disediakan subclass.
+

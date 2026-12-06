@@ -1,0 +1,1 @@
+Pada kode klien, kita melihat betapa sederhananya pemakaian pola ini. Kita cukup membuat objek Tea dan memanggil prepareRecipe. Lalu membuat objek Coffee dan memanggil prepareRecipe juga. Klien sama sekali tidak perlu tahu detail bagaimana setiap minuman dibuat. Seluruh alur ada di superclass, dan subclass menentukan langkah spesifiknya.

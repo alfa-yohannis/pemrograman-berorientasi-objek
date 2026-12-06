@@ -1,0 +1,1 @@
+BillingSupportHandler mengikuti pola yang sama, tetapi fokus pada permintaan Billing. Jika tipe permintaan sesuai, pesan penanganan oleh tim penagihan ditampilkan. Jika tidak, handler meneruskan permintaan ke rantai berikutnya. Ini menunjukkan bagaimana handler baru bisa ditambahkan dengan aturan spesifik tanpa mengubah handler teknis.

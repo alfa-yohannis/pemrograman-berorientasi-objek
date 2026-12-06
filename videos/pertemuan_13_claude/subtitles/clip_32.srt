@@ -1,0 +1,36 @@
+1
+00:00:00,100 --> 00:00:04,601
+Sekarang kita lihat sisi klien yang menggunakan strategi-strategi tadi.
+
+2
+00:00:04,551 --> 00:00:09,934
+Pada kelas Main, kita pertama-tama menetapkan total belanja sebesar seratus.
+
+3
+00:00:09,934 --> 00:00:13,393
+Kemudian kita coba dua strategi yang berbeda.
+
+4
+00:00:13,393 --> 00:00:21,618
+Untuk yang pertama, kita buat instance PercentageDiscount dengan parameter nol koma dua, lalu kita masukkan ke konstruktor Checkout.
+
+5
+00:00:21,618 --> 00:00:25,867
+Kita panggil getFinalAmount dan hasilnya adalah delapan puluh.
+
+6
+00:00:25,867 --> 00:00:33,539
+Untuk yang kedua, kita buat instance FixedDiscount dengan parameter lima belas, lalu kita gunakan untuk Checkout berikutnya.
+
+7
+00:00:33,539 --> 00:00:36,155
+Hasilnya delapan puluh lima.
+
+8
+00:00:36,155 --> 00:00:43,143
+Perhatikan bahwa kode klien dapat dengan mudah memilih strategi diskon yang berbeda tanpa harus mengubah struktur kode utama.
+
+9
+00:00:43,143 --> 00:00:46,275
+Inilah keuntungan utama pola Strategy.
+

@@ -1,0 +1,20 @@
+1
+00:00:00,000 --> 00:00:03,176
+Observer mendefinisikan relasi satu-ke-banyak.
+
+2
+00:00:03,176 --> 00:00:06,213
+Subject menyimpan state dan daftar observer.
+
+3
+00:00:06,213 --> 00:00:11,875
+Ketika state berubah, subject memberi notifikasi ke semua observer yang terdaftar.
+
+4
+00:00:11,875 --> 00:00:19,676
+Pola ini cocok untuk sistem berbasis event, tampilan yang harus sinkron dengan data, atau arsitektur seperti MVC.
+
+5
+00:00:19,676 --> 00:00:26,856
+Manfaat utamanya adalah loose coupling, karena subject tidak perlu tahu detail internal setiap observer.
+

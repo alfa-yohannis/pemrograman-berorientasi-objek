@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:03,969
+Mari kita simpulkan apa yang sudah kita pelajari hari ini.
+
+2
+00:00:03,919 --> 00:00:15,342
+Keempat pola desain perilaku yang kita bahas, yaitu Interpreter, Observer, Strategy, dan Command, masing-masing memberikan solusi spesifik terhadap kebutuhan sistem yang berbeda.
+
+3
+00:00:15,342 --> 00:00:25,644
+Pola Interpreter digunakan untuk mengevaluasi ekspresi atau DSL dengan struktur grammar yang stabil, sangat cocok untuk kalkulator, query mini, atau aturan logika.
+
+4
+00:00:25,644 --> 00:00:33,539
+Pola Observer menyebarkan notifikasi ke banyak objek saat status berubah, mendukung sistem event-driven dan arsitektur MVC.
+
+5
+00:00:33,539 --> 00:00:44,250
+Pola Strategy memisahkan algoritma dari penggunaannya, cocok untuk variasi logika saat runtime, seperti perhitungan diskon, pengurutan data, atau kompresi file.
+
+6
+00:00:44,250 --> 00:00:53,013
+Sementara pola Command membungkus aksi sebagai objek, mendukung undo dan redo, penjadwalan, logging, dan kontrol terpusat.
+
+7
+00:00:53,013 --> 00:01:01,473
+Yang perlu kita ingat, pemilihan pola yang tepat akan mendorong terciptanya arsitektur yang fleksibel, modular, dan mudah dipelihara.
+
+8
+00:01:01,473 --> 00:01:06,669
+Terima kasih telah mengikuti materi ini, dan sampai jumpa di pertemuan berikutnya.
+

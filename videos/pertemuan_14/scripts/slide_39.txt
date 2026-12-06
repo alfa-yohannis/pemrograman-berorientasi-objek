@@ -1,0 +1,1 @@
+Kelas Beverage menunjukkan template method melalui prepareRecipe. Urutannya tetap: merebus air, menyeduh, menuang ke cangkir, lalu menambahkan pelengkap jika pelanggan menginginkannya. boilWater dan pourInCup sudah disediakan, sedangkan brew dan addCondiments harus diisi subclass. Metode customerWantsCondiments menjadi hook dengan nilai default true.

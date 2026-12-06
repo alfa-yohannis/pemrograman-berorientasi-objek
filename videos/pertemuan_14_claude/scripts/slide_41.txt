@@ -1,0 +1,1 @@
+Subclass berikutnya adalah Coffee. Method brew diisi dengan menyaring kopi, sedangkan addCondiments menambahkan gula dan susu. Yang menarik, kelas ini juga mengoverride customerWantsCondiments dan mengembalikan false, sehingga tambahan tidak akan ditanyakan. Ini adalah contoh pemakaian hook method untuk mengubah perilaku tanpa mengubah struktur utama algoritma.

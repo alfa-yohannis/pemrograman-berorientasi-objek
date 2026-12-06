@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:05,787
+Contoh State muncul pada sistem yang perilakunya sangat dipengaruhi status internal.
+
+2
+00:00:05,787 --> 00:00:11,091
+Vending machine merespons input berbeda saat Idle, HasMoney, atau Dispensing.
+
+3
+00:00:11,091 --> 00:00:16,533
+Workflow dokumen berpindah dari Draft ke Submitted lalu Approved atau Rejected.
+
+4
+00:00:16,533 --> 00:00:26,040
+Karakter game, koneksi jaringan, ATM, dan form UI juga dapat memisahkan perilaku berdasarkan status agar struktur logikanya lebih modular.
+

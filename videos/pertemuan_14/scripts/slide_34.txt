@@ -1,0 +1,1 @@
+Pola terakhir adalah Template Method. Jika pola sebelumnya berfokus pada komunikasi, status, dan rantai penanganan, Template Method berfokus pada penyusunan algoritma. Pola ini menjaga urutan proses tetap konsisten, sementara detail langkah tertentu dapat diisi oleh subclass.

@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:06,760
+Mirip dengan sebelumnya, kita buat ConcreteCommand kedua, yaitu TurnOffCommand untuk mematikan lampu.
+
+2
+00:00:06,710 --> 00:00:12,525
+Strukturnya hampir identik dengan TurnOnCommand, hanya berbeda pada metode yang dipanggil.
+
+3
+00:00:12,525 --> 00:00:16,960
+Pada metode execute, ia memanggil light titik turnOff.
+
+4
+00:00:16,960 --> 00:00:26,565
+Dengan adanya dua ConcreteCommand ini, kita sudah memiliki dua perintah berbeda yang dapat dipertukarkan oleh Invoker tanpa Invoker perlu tahu detail implementasi keduanya.
+

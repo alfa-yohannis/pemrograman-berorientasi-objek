@@ -1,0 +1,1 @@
+Kode client membuat objek Tea dan Coffee sebagai Beverage, lalu memanggil prepareRecipe pada masing-masing objek. Client tidak perlu tahu bagaimana teh diseduh atau bagaimana kopi menentukan pelengkap. Detail tersebut disediakan oleh subclass, sementara urutan proses tetap dikendalikan oleh kelas Beverage.

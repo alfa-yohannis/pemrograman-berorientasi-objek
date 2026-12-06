@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:02,570
+Pola terakhir adalah Template Method.
+
+2
+00:00:02,570 --> 00:00:11,530
+Jika pola sebelumnya berfokus pada komunikasi, status, dan rantai penanganan, Template Method berfokus pada penyusunan algoritma.
+
+3
+00:00:11,530 --> 00:00:19,032
+Pola ini menjaga urutan proses tetap konsisten, sementara detail langkah tertentu dapat diisi oleh subclass.
+

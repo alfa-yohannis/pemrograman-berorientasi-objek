@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:04,338
+Setiap pola desain tentu memiliki sisi positif dan negatif.
+
+2
+00:00:04,288 --> 00:00:17,302
+Kelebihan pola Mediator antara lain objek tidak saling mengenal langsung, komunikasi menjadi terpusat dan mudah diubah, aturan interaksi lebih jelas, komponen lebih fokus pada fungsinya, dan pengujian unit menjadi lebih mudah.
+
+3
+00:00:17,302 --> 00:00:20,603
+Namun pola ini juga memiliki kekurangan.
+
+4
+00:00:20,603 --> 00:00:33,947
+Mediator bisa menjadi terlalu besar, alur kontrol sulit ditelusuri, abstraksi bisa berlebihan untuk sistem kecil, ketergantungan terhadap mediator menjadi tinggi, dan ada potensi logika duplikat jika mediator terlalu banyak.
+

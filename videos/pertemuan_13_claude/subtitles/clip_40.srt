@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:05,798
+Berikutnya kita buat ConcreteCommand pertama, yaitu TurnOnCommand untuk menyalakan lampu.
+
+2
+00:00:05,748 --> 00:00:09,196
+Kelas ini mengimplementasikan antarmuka Command.
+
+3
+00:00:09,196 --> 00:00:13,406
+Di dalamnya, ia menyimpan referensi ke objek Light.
+
+4
+00:00:13,406 --> 00:00:18,052
+Pada metode execute, ia cukup memanggil light titik turnOn.
+
+5
+00:00:18,052 --> 00:00:27,618
+Dengan kata lain, TurnOnCommand bertindak sebagai pembungkus yang menghubungkan permintaan eksekusi dari Invoker dengan aksi yang sesungguhnya pada Receiver, yaitu Light.
+

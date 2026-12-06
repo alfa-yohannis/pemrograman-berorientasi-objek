@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:08,619
+Interpreter mendefinisikan grammar, lalu menyediakan cara untuk mengevaluasi kalimat atau ekspresi berdasarkan grammar tersebut.
+
+2
+00:00:08,619 --> 00:00:14,141
+Pola ini cocok ketika struktur bahasanya stabil, sederhana, dan sering dievaluasi.
+
+3
+00:00:14,141 --> 00:00:20,336
+Biasanya ada abstract expression, terminal expression, non terminal expression, dan context.
+
+4
+00:00:20,336 --> 00:00:28,416
+Namun untuk grammar besar atau berubah-ubah, pola ini bisa menghasilkan terlalu banyak kelas dan menjadi sulit dikelola.
+

@@ -1,0 +1,1 @@
+Ada dua antarmuka utama. Observer memiliki metode update yang menerima temperature, humidity, dan pressure. Subject memiliki register observer, remove observer, dan notify observers. Pemisahan kontrak ini penting karena subject hanya berkomunikasi lewat antarmuka, bukan lewat kelas konkret. Hasilnya, observer baru dapat dibuat tanpa mengganggu implementasi subject.

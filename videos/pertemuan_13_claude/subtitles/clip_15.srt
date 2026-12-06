@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,601
+Pola Observer mendefinisikan relasi satu-ke-banyak antara objek.
+
+2
+00:00:04,551 --> 00:00:13,552
+Ketika status sebuah objek yang disebut Subject berubah, semua objek lain yang terkait, yang kita sebut Observer, akan otomatis dinotifikasi.
+
+3
+00:00:13,552 --> 00:00:21,750
+Pola ini digunakan ketika data sering berubah dan perlu disebarkan ke banyak bagian sistem, atau pada sistem berbasis event dan reaktif.
+
+4
+00:00:21,750 --> 00:00:29,342
+Pola ini juga sangat berguna ketika kita perlu memisahkan data dari tampilan, seperti dalam arsitektur Model View Controller.
+
+5
+00:00:29,342 --> 00:00:38,868
+Manfaat utamanya adalah mendukung loose coupling antara objek, menjaga konsistensi antar objek, serta membuat sistem menjadi modular dan mudah dikembangkan.
+
+6
+00:00:38,868 --> 00:00:47,763
+Komponen utamanya mencakup Subject yang menyimpan state dan daftar observer, Observer yang merespons perubahan, serta implementasi konkret keduanya.
+
+7
+00:00:47,763 --> 00:00:55,552
+Contoh nyatanya adalah dalam pemrograman GUI seperti Swing atau JavaFX, event handler, dan sistem publish-subscribe.
+

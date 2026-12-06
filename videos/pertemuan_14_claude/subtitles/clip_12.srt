@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,338
+Bagian client menunjukkan bagaimana semua bagian disatukan.
+
+2
+00:00:04,288 --> 00:00:10,789
+Kelas Main membuat FormMediator, lalu membuat TextBox dan Button dengan referensi ke mediator tersebut.
+
+3
+00:00:10,789 --> 00:00:15,696
+Setelah itu, komponen dipasang ke mediator melalui setComponents.
+
+4
+00:00:15,696 --> 00:00:23,486
+Saat input.setText dipanggil dengan teks Hello Mediator, dan tombol di-click, seluruh interaksi mengalir lewat mediator.
+
+5
+00:00:23,486 --> 00:00:28,000
+Inilah inti dari pola ini, yaitu memusatkan komunikasi.
+

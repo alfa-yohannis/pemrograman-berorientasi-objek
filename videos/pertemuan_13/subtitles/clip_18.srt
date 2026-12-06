@@ -1,0 +1,20 @@
+1
+00:00:00,000 --> 00:00:04,414
+Diagram Observer memperlihatkan subject sebagai pusat perubahan.
+
+2
+00:00:04,414 --> 00:00:10,277
+Subject menyediakan operasi untuk mendaftarkan, menghapus, dan memberi tahu observer.
+
+3
+00:00:10,277 --> 00:00:12,692
+Observer menyediakan metode update.
+
+4
+00:00:12,692 --> 00:00:20,003
+Concrete subject menyimpan data aktual, sedangkan concrete observer menentukan respons terhadap perubahan.
+
+5
+00:00:20,003 --> 00:00:26,280
+Dengan struktur ini, hubungan antar objek menjadi lebih longgar tetapi tetap terkoordinasi.
+

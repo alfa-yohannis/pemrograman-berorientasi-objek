@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:04,935
+PaidState menunjukkan bahwa pembayaran dan pemilihan tujuan sudah selesai.
+
+2
+00:00:04,935 --> 00:00:12,470
+Pada status ini, memasukkan uang atau memilih tujuan lagi tidak mengubah proses, karena keduanya sudah dilakukan.
+
+3
+00:00:12,470 --> 00:00:14,804
+Aksi pentingnya adalah printTicket.
+
+4
+00:00:14,804 --> 00:00:21,072
+Setelah tiket dicetak, mesin dikembalikan ke IdleState agar siap memulai transaksi berikutnya.
+

@@ -1,0 +1,760 @@
+1
+00:00:00,000 --> 00:00:08,033
+Selamat datang pada pertemuan tentang behavioral patterns bagian pertama dalam mata kuliah Pemrograman Berorientasi Objek.
+
+2
+00:00:08,033 --> 00:00:17,514
+Pada sesi ini kita membahas cara objek saling berinteraksi, berbagi tanggung jawab, dan mengubah perilaku tanpa membuat kode utama menjadi kaku.
+
+3
+00:00:17,514 --> 00:00:22,584
+Fokus kita ada pada empat pola: Interpreter, Observer, Strategy, dan Command.
+
+4
+00:00:22,584 --> 00:00:29,141
+Alur pembahasan dimulai dari gambaran umum pola desain perilaku, lalu masuk ke empat pola utama.
+
+5
+00:00:29,141 --> 00:00:33,512
+Kita mulai dari Interpreter untuk ekspresi dan bahasa sederhana.
+
+6
+00:00:33,512 --> 00:00:37,268
+Setelah itu Observer untuk notifikasi perubahan status.
+
+7
+00:00:37,268 --> 00:00:41,434
+Berikutnya Strategy untuk memilih algoritma secara fleksibel.
+
+8
+00:00:41,434 --> 00:00:48,264
+Terakhir Command untuk membungkus aksi sebagai objek yang bisa dieksekusi, dicatat, atau dibatalkan.
+
+9
+00:00:48,264 --> 00:00:54,298
+Pola desain perilaku menekankan komunikasi antar objek dan pembagian tanggung jawab.
+
+10
+00:00:54,298 --> 00:01:01,912
+Tujuannya bukan sekadar membuat kelas, tetapi membuat kerja sama antar kelas lebih jelas dan mudah diubah.
+
+11
+00:01:01,912 --> 00:01:04,786
+Interpreter menangani evaluasi ekspresi.
+
+12
+00:01:04,786 --> 00:01:07,659
+Observer menangani penyebaran perubahan.
+
+13
+00:01:07,659 --> 00:01:10,317
+Strategy menangani variasi algoritma.
+
+14
+00:01:10,317 --> 00:01:12,975
+Command menangani aksi sebagai objek.
+
+15
+00:01:12,975 --> 00:01:19,296
+Keempatnya membantu menjaga sistem tetap modular, fleksibel, dan lebih mudah dipelihara.
+
+16
+00:01:19,296 --> 00:01:21,602
+Kita mulai dengan pola Interpreter.
+
+17
+00:01:21,602 --> 00:01:33,069
+Pola ini berguna ketika sebuah program perlu memahami ekspresi sederhana, misalnya rumus matematika, aturan logika, atau bahasa mini yang dibuat khusus untuk domain tertentu.
+
+18
+00:01:33,069 --> 00:01:39,000
+Bayangkan program tidak hanya menyimpan data, tetapi juga membaca dan mengevaluasi aturan.
+
+19
+00:01:39,000 --> 00:01:47,619
+Interpreter mendefinisikan grammar, lalu menyediakan cara untuk mengevaluasi kalimat atau ekspresi berdasarkan grammar tersebut.
+
+20
+00:01:47,619 --> 00:01:53,141
+Pola ini cocok ketika struktur bahasanya stabil, sederhana, dan sering dievaluasi.
+
+21
+00:01:53,141 --> 00:01:59,336
+Biasanya ada abstract expression, terminal expression, non terminal expression, dan context.
+
+22
+00:01:59,336 --> 00:02:07,416
+Namun untuk grammar besar atau berubah-ubah, pola ini bisa menghasilkan terlalu banyak kelas dan menjadi sulit dikelola.
+
+23
+00:02:07,416 --> 00:02:11,097
+Contoh penggunaan Interpreter cukup mudah ditemukan.
+
+24
+00:02:11,097 --> 00:02:15,556
+Kalkulator ekspresi dapat memecah rumus menjadi pohon evaluasi.
+
+25
+00:02:15,556 --> 00:02:22,634
+Filter data dapat membaca kondisi seperti nama sama dengan Alice dan umur lebih dari dua puluh lima.
+
+26
+00:02:22,634 --> 00:02:25,678
+DSL kecil dapat mengeksekusi aturan bisnis.
+
+27
+00:02:25,678 --> 00:02:31,906
+Game juga dapat mengevaluasi kondisi seperti musuh dalam jangkauan dan amunisi tersedia.
+
+28
+00:02:31,906 --> 00:02:35,304
+Intinya, ekspresi dipresentasikan sebagai objek.
+
+29
+00:02:35,304 --> 00:02:41,263
+Kelebihan Interpreter adalah strukturnya eksplisit dan mudah diperluas untuk bahasa kecil.
+
+30
+00:02:41,263 --> 00:02:47,024
+Setiap jenis ekspresi punya kelas sendiri, sehingga logika evaluasi terpisah dari data.
+
+31
+00:02:47,024 --> 00:02:49,871
+Kekurangannya muncul saat grammar membesar.
+
+32
+00:02:49,871 --> 00:02:57,883
+Jumlah kelas dapat bertambah cepat, debugging ekspresi yang dalam menjadi sulit, dan optimasi menyeluruh tidak sederhana.
+
+33
+00:02:57,883 --> 00:03:03,048
+Karena itu, gunakan Interpreter untuk evaluator kecil dan grammar yang stabil.
+
+34
+00:03:03,048 --> 00:03:08,883
+Pada struktur Interpreter, client membangun pohon ekspresi dari objek-objek expression.
+
+35
+00:03:08,883 --> 00:03:15,255
+Terminal expression mewakili bagian yang tidak perlu dipecah lagi, seperti angka atau variabel.
+
+36
+00:03:15,255 --> 00:03:21,962
+Non terminal expression menggabungkan beberapa expression lain, misalnya operasi tambah atau kurang.
+
+37
+00:03:21,962 --> 00:03:27,864
+Ketika interpret dipanggil, evaluasi berjalan rekursif dari node atas menuju node bawah.
+
+38
+00:03:27,864 --> 00:03:31,237
+Kode pertama mendefinisikan antarmuka Expression.
+
+39
+00:03:31,237 --> 00:03:38,740
+Kontraknya sederhana, yaitu setiap ekspresi harus memiliki metode interpret yang mengembalikan nilai integer.
+
+40
+00:03:38,740 --> 00:03:46,795
+Dengan antarmuka ini, client tidak perlu tahu apakah objek yang diproses adalah angka, penjumlahan, atau pengurangan.
+
+41
+00:03:46,795 --> 00:03:50,856
+Semua diperlakukan sebagai expression yang bisa dievaluasi.
+
+42
+00:03:50,856 --> 00:03:54,327
+NumberExpression adalah contoh terminal expression.
+
+43
+00:03:54,327 --> 00:04:01,268
+Kelas ini menyimpan sebuah angka, lalu langsung mengembalikan angka tersebut saat interpret dipanggil.
+
+44
+00:04:01,268 --> 00:04:04,535
+Tidak ada sub ekspresi yang perlu dihitung lagi.
+
+45
+00:04:04,535 --> 00:04:11,544
+Dalam pohon ekspresi, objek seperti ini biasanya menjadi daun, yaitu bagian paling dasar dari evaluasi.
+
+46
+00:04:11,544 --> 00:04:18,992
+AddExpression adalah non terminal expression karena bergantung pada dua expression lain, yaitu sisi kiri dan sisi kanan.
+
+47
+00:04:18,992 --> 00:04:25,384
+Ketika interpret dijalankan, kelas ini memanggil interpret pada kedua sisi, lalu menjumlahkan hasilnya.
+
+48
+00:04:25,384 --> 00:04:34,632
+Di sinilah sifat rekursif terlihat: penjumlahan tidak peduli apakah sisi kiri dan kanan berupa angka langsung atau ekspresi lain yang lebih kompleks.
+
+49
+00:04:34,632 --> 00:04:40,074
+SubtractExpression memiliki pola yang sama dengan AddExpression, tetapi operasi akhirnya adalah pengurangan.
+
+50
+00:04:40,074 --> 00:04:45,567
+Ia menyimpan expression kiri dan kanan, mengevaluasi keduanya, lalu mengurangi hasil kiri dengan hasil kanan.
+
+51
+00:04:45,567 --> 00:04:51,312
+Dengan cara ini, operasi baru dapat ditambahkan sebagai kelas baru tanpa mengubah kelas expression yang sudah ada.
+
+52
+00:04:51,312 --> 00:04:57,580
+Pada bagian client, ekspresi sepuluh ditambah lima dikurangi dua dibentuk sebagai pohon objek.
+
+53
+00:04:57,580 --> 00:05:05,182
+AddExpression menjadi akar, NumberExpression sepuluh menjadi sisi kiri, dan SubtractExpression menjadi sisi kanan.
+
+54
+00:05:05,182 --> 00:05:12,050
+Saat interpret dipanggil pada akar, seluruh pohon dihitung secara rekursif dan menghasilkan tiga belas.
+
+55
+00:05:12,050 --> 00:05:16,584
+Ini menunjukkan bagaimana struktur objek mewakili struktur ekspresi.
+
+56
+00:05:16,584 --> 00:05:21,272
+Setelah melihat cara menafsirkan ekspresi, kita beralih ke pola Observer.
+
+57
+00:05:21,272 --> 00:05:22,364
+Fokusnya berbeda.
+
+58
+00:05:22,364 --> 00:05:33,024
+Di sini masalah utamanya adalah bagaimana satu perubahan pada suatu objek dapat diketahui oleh banyak objek lain tanpa membuat semuanya saling bergantung secara kuat.
+
+59
+00:05:33,024 --> 00:05:36,200
+Observer mendefinisikan relasi satu-ke-banyak.
+
+60
+00:05:36,200 --> 00:05:39,237
+Subject menyimpan state dan daftar observer.
+
+61
+00:05:39,237 --> 00:05:44,899
+Ketika state berubah, subject memberi notifikasi ke semua observer yang terdaftar.
+
+62
+00:05:44,899 --> 00:05:52,700
+Pola ini cocok untuk sistem berbasis event, tampilan yang harus sinkron dengan data, atau arsitektur seperti MVC.
+
+63
+00:05:52,700 --> 00:05:59,880
+Manfaat utamanya adalah loose coupling, karena subject tidak perlu tahu detail internal setiap observer.
+
+64
+00:05:59,880 --> 00:06:05,770
+Dalam user interface, Observer memungkinkan view memperbarui tampilan saat model berubah.
+
+65
+00:06:05,770 --> 00:06:10,006
+Pada event handling, tombol memberi tahu listener ketika diklik.
+
+66
+00:06:10,006 --> 00:06:14,639
+Pada monitoring, perubahan status layanan dapat memicu log atau alert.
+
+67
+00:06:14,639 --> 00:06:19,801
+Pada data feed, harga saham dapat dikirim ke banyak penerima secara real time.
+
+68
+00:06:19,801 --> 00:06:26,088
+Pola ini sangat cocok ketika satu sumber data perlu menyebarkan perubahan ke beberapa komponen.
+
+69
+00:06:26,088 --> 00:06:30,034
+Kekuatan Observer ada pada pemisahan subject dan observer.
+
+70
+00:06:30,034 --> 00:06:36,090
+Komponen baru dapat ditambahkan tanpa mengubah subject, dan sistem menjadi lebih reaktif.
+
+71
+00:06:36,090 --> 00:06:38,880
+Namun ada risiko yang perlu diperhatikan.
+
+72
+00:06:38,880 --> 00:06:48,610
+Alur update bisa sulit ditelusuri, performa dapat turun jika observer terlalu banyak, dan memory leak bisa terjadi bila observer tidak dilepas.
+
+73
+00:06:48,610 --> 00:06:52,488
+Urutan notifikasi juga tidak selalu menjamin konsistensi.
+
+74
+00:06:52,488 --> 00:06:56,902
+Diagram Observer memperlihatkan subject sebagai pusat perubahan.
+
+75
+00:06:56,902 --> 00:07:02,765
+Subject menyediakan operasi untuk mendaftarkan, menghapus, dan memberi tahu observer.
+
+76
+00:07:02,765 --> 00:07:05,180
+Observer menyediakan metode update.
+
+77
+00:07:05,180 --> 00:07:12,491
+Concrete subject menyimpan data aktual, sedangkan concrete observer menentukan respons terhadap perubahan.
+
+78
+00:07:12,491 --> 00:07:18,768
+Dengan struktur ini, hubungan antar objek menjadi lebih longgar tetapi tetap terkoordinasi.
+
+79
+00:07:18,768 --> 00:07:20,531
+Ada dua antarmuka utama.
+
+80
+00:07:20,531 --> 00:07:26,554
+Observer memiliki metode update yang menerima temperature, humidity, dan pressure.
+
+81
+00:07:26,554 --> 00:07:31,990
+Subject memiliki register observer, remove observer, dan notify observers.
+
+82
+00:07:31,990 --> 00:07:39,923
+Pemisahan kontrak ini penting karena subject hanya berkomunikasi lewat antarmuka, bukan lewat kelas konkret.
+
+83
+00:07:39,923 --> 00:07:45,432
+Hasilnya, observer baru dapat dibuat tanpa mengganggu implementasi subject.
+
+84
+00:07:45,432 --> 00:07:49,134
+WeatherStation bertindak sebagai concrete subject.
+
+85
+00:07:49,134 --> 00:07:52,983
+Ia menyimpan daftar observer dan data cuaca terbaru.
+
+86
+00:07:52,983 --> 00:07:57,277
+Saat registerObserver dipanggil, observer masuk ke daftar.
+
+87
+00:07:57,277 --> 00:08:00,831
+Saat removeObserver dipanggil, observer dihapus.
+
+88
+00:08:00,831 --> 00:08:13,416
+Ketika setMeasurements menerima data baru, nilai temperature, humidity, dan pressure diperbarui, lalu notifyObservers memanggil update pada semua observer yang terdaftar.
+
+89
+00:08:13,416 --> 00:08:16,954
+CurrentConditionsDisplay adalah concrete observer.
+
+90
+00:08:16,954 --> 00:08:23,394
+Kelas ini mengimplementasikan metode update dan merespons data terbaru dari WeatherStation.
+
+91
+00:08:23,394 --> 00:08:28,842
+Dalam contoh, responsnya sederhana: mencetak kondisi cuaca saat ini ke layar.
+
+92
+00:08:28,842 --> 00:08:36,768
+Pada aplikasi nyata, observer seperti ini bisa memperbarui komponen UI, menyimpan log, atau mengirim notifikasi.
+
+93
+00:08:36,768 --> 00:08:44,106
+Pada client, WeatherStation dibuat sebagai subject, lalu CurrentConditionsDisplay dibuat sebagai observer.
+
+94
+00:08:44,106 --> 00:08:49,229
+Display didaftarkan ke station, kemudian station menerima pengukuran baru.
+
+95
+00:08:49,229 --> 00:08:53,867
+Begitu setMeasurements dipanggil, display otomatis menerima update.
+
+96
+00:08:53,867 --> 00:09:00,720
+Client hanya mengatur hubungan awal, sedangkan mekanisme notifikasi berjalan melalui pola Observer.
+
+97
+00:09:00,720 --> 00:09:03,182
+Berikutnya kita masuk ke pola Strategy.
+
+98
+00:09:03,182 --> 00:09:11,958
+Jika Interpreter berfokus pada evaluasi ekspresi dan Observer berfokus pada notifikasi perubahan, Strategy berfokus pada pilihan algoritma.
+
+99
+00:09:11,958 --> 00:09:20,544
+Masalah yang ingin diselesaikan adalah bagaimana mengganti cara kerja suatu proses tanpa memenuhi kode utama dengan percabangan if-else.
+
+100
+00:09:20,544 --> 00:09:24,786
+Strategy memisahkan algoritma dari objek yang menggunakannya.
+
+101
+00:09:24,786 --> 00:09:31,113
+Setiap algoritma dibungkus dalam kelas strategi, lalu context memilih strategi yang sesuai.
+
+102
+00:09:31,113 --> 00:09:39,805
+Pola ini cocok ketika banyak algoritma serupa perlu dikelola, perilaku sering berubah, atau pemilihan dilakukan saat runtime.
+
+103
+00:09:39,805 --> 00:09:45,576
+Contohnya metode pembayaran, kompresi file, biaya pengiriman, atau strategi diskon.
+
+104
+00:09:45,576 --> 00:09:48,729
+Contoh penggunaan Strategy sangat luas.
+
+105
+00:09:48,729 --> 00:09:56,571
+Pada pembayaran online, kartu kredit, e-wallet, dan transfer bank dapat menjadi strategi berbeda.
+
+106
+00:09:56,571 --> 00:10:02,635
+Pada kompresi file, ZIP, RAR, dan tujuh zip dapat dipilih sesuai kebutuhan.
+
+107
+00:10:02,635 --> 00:10:08,860
+Pada sorting, data dapat diurutkan berdasarkan nama, tanggal, atau prioritas.
+
+108
+00:10:08,860 --> 00:10:16,056
+Dalam game, karakter dapat berganti antara strategi menyerang, bertahan, atau eksplorasi.
+
+109
+00:10:16,056 --> 00:10:20,362
+Kelebihan Strategy adalah perilaku terpisah dari context utama.
+
+110
+00:10:20,362 --> 00:10:27,266
+Kode lebih mudah diuji, variasi algoritma lebih rapi, dan prinsip open closed lebih mudah diterapkan.
+
+111
+00:10:27,266 --> 00:10:37,315
+Kekurangannya, jumlah kelas bisa bertambah, konfigurasi strategi dapat menjadi kompleks, dan tidak semua algoritma benar-benar cocok dipertukarkan.
+
+112
+00:10:37,315 --> 00:10:42,168
+Untuk logika yang sangat sederhana, Strategy mungkin terasa berlebihan.
+
+113
+00:10:42,168 --> 00:10:48,906
+Pada struktur Strategy, context bergantung pada antarmuka Strategy, bukan pada implementasi konkret.
+
+114
+00:10:48,906 --> 00:10:52,140
+Concrete strategy menyediakan variasi algoritma.
+
+115
+00:10:52,140 --> 00:10:56,586
+Client dapat menentukan strategi mana yang digunakan oleh context.
+
+116
+00:10:56,586 --> 00:11:04,200
+Karena context hanya memanggil metode pada antarmuka, strategi dapat diganti tanpa mengubah cara context bekerja.
+
+117
+00:11:04,200 --> 00:11:11,036
+Antarmuka DiscountStrategy mendefinisikan satu metode, yaitu calculate, dengan parameter totalAmount.
+
+118
+00:11:11,036 --> 00:11:14,420
+Semua strategi diskon harus mengikuti kontrak ini.
+
+119
+00:11:14,420 --> 00:11:22,272
+Dengan kontrak yang sama, Checkout dapat menghitung harga akhir tanpa mengetahui detail rumus diskon yang digunakan.
+
+120
+00:11:22,272 --> 00:11:26,822
+PercentageDiscount adalah concrete strategy untuk diskon persentase.
+
+121
+00:11:26,822 --> 00:11:34,317
+Kelas ini menyimpan nilai percentage, lalu calculate mengembalikan totalAmount dikali satu dikurangi percentage.
+
+122
+00:11:34,317 --> 00:11:38,666
+Misalnya percentage nol koma dua berarti diskon dua puluh persen.
+
+123
+00:11:38,666 --> 00:11:43,752
+Strategi ini cocok ketika besar potongan mengikuti proporsi total transaksi.
+
+124
+00:11:43,752 --> 00:11:46,727
+FixedDiscount adalah concrete strategy lain.
+
+125
+00:11:46,727 --> 00:11:52,271
+Berbeda dari diskon persentase, strategi ini mengurangi total dengan jumlah tetap.
+
+126
+00:11:52,271 --> 00:11:58,423
+Jika amount lima belas, maka total dikurangi lima belas berapa pun nilai transaksi awalnya.
+
+127
+00:11:58,423 --> 00:12:05,184
+Karena tetap mengikuti antarmuka DiscountStrategy, strategi ini bisa dipakai oleh context yang sama.
+
+128
+00:12:05,184 --> 00:12:07,432
+Checkout berperan sebagai context.
+
+129
+00:12:07,432 --> 00:12:13,053
+Ia menerima DiscountStrategy melalui constructor dan menyimpannya sebagai dependency.
+
+130
+00:12:13,053 --> 00:12:18,675
+Ketika getFinalAmount dipanggil, Checkout mendelegasikan perhitungan kepada strategi.
+
+131
+00:12:18,675 --> 00:12:26,544
+Ini membuat Checkout fokus pada proses checkout, sementara variasi rumus diskon berada di kelas strategi masing-masing.
+
+132
+00:12:26,544 --> 00:12:30,326
+Pada client, total belanja disiapkan sebesar seratus.
+
+133
+00:12:30,326 --> 00:12:35,534
+Pertama, client membuat PercentageDiscount dan memasukkannya ke Checkout.
+
+134
+00:12:35,534 --> 00:12:40,957
+Setelah itu client membuat FixedDiscount dan memasukkannya ke Checkout lain.
+
+135
+00:12:40,957 --> 00:12:45,238
+Kode utama tidak perlu memiliki if-else untuk memilih rumus.
+
+136
+00:12:45,238 --> 00:12:50,232
+Cukup ganti objek strateginya, maka perilaku perhitungan ikut berubah.
+
+137
+00:12:50,232 --> 00:12:53,651
+Pola terakhir pada pertemuan ini adalah Command.
+
+138
+00:12:53,651 --> 00:13:00,134
+Di sini aksi tidak langsung dipanggil sebagai metode biasa, tetapi dibungkus menjadi objek.
+
+139
+00:13:00,134 --> 00:13:08,184
+Pendekatan ini berguna ketika perintah perlu disimpan, diantrikan, dijadwalkan, dicatat, atau dibatalkan kembali.
+
+140
+00:13:08,184 --> 00:13:16,166
+Command memisahkan invoker, yaitu pemicu perintah, dari receiver, yaitu objek yang benar-benar menjalankan aksi.
+
+141
+00:13:16,166 --> 00:13:19,017
+Concrete command menghubungkan keduanya.
+
+142
+00:13:19,017 --> 00:13:24,932
+Pola ini cocok untuk undo dan redo, logging, makro, job scheduler, atau tombol GUI.
+
+143
+00:13:24,932 --> 00:13:33,912
+Dengan membungkus permintaan sebagai objek, sistem menjadi lebih fleksibel dalam mengatur kapan dan bagaimana aksi dieksekusi.
+
+144
+00:13:33,912 --> 00:13:39,739
+Dalam aplikasi GUI, tombol Save atau Undo dapat dihubungkan dengan objek command.
+
+145
+00:13:39,739 --> 00:13:46,069
+Pada remote control, setiap tombol dapat memicu perintah untuk menyalakan lampu atau AC.
+
+146
+00:13:46,069 --> 00:13:50,457
+Dalam game, aksi move dan attack dapat disimpan untuk replay.
+
+147
+00:13:50,457 --> 00:13:53,766
+Pada job queue, tugas dijalankan dari antrean.
+
+148
+00:13:53,766 --> 00:14:00,312
+Pada sistem terdistribusi, command juga dapat membantu pencatatan dan kompensasi transaksi.
+
+149
+00:14:00,312 --> 00:14:05,412
+Command mendukung modularitas karena invoker tidak perlu tahu detail receiver.
+
+150
+00:14:05,412 --> 00:14:09,530
+Undo dan redo lebih mudah dibuat jika riwayat command disimpan.
+
+151
+00:14:09,530 --> 00:14:14,172
+Command juga bisa diantrikan, dijadwalkan, atau digabung menjadi makro.
+
+152
+00:14:14,172 --> 00:14:24,960
+Kekurangannya, jumlah kelas bisa bertambah, undo sering membutuhkan penyimpanan state lama, dan debugging dapat lebih sulit karena alur aksi melewati beberapa objek.
+
+153
+00:14:24,960 --> 00:14:28,449
+Diagram Command memperlihatkan lima peran utama.
+
+154
+00:14:28,449 --> 00:14:31,138
+Client menyusun hubungan antar objek.
+
+155
+00:14:31,138 --> 00:14:33,828
+Invoker menyimpan dan memicu command.
+
+156
+00:14:33,828 --> 00:14:36,880
+Command mendefinisikan antarmuka eksekusi.
+
+157
+00:14:36,880 --> 00:14:41,896
+Concrete command mengimplementasikan perintah dan memanggil receiver.
+
+158
+00:14:41,896 --> 00:14:44,367
+Receiver berisi logika aksi nyata.
+
+159
+00:14:44,367 --> 00:14:50,400
+Pemisahan ini membuat pemicu aksi tidak bergantung langsung pada implementasi aksi.
+
+160
+00:14:50,400 --> 00:14:53,671
+Antarmuka Command hanya memiliki metode execute.
+
+161
+00:14:53,671 --> 00:15:00,623
+Kontraknya sengaja dibuat sederhana agar berbagai jenis perintah dapat diperlakukan sama oleh invoker.
+
+162
+00:15:00,623 --> 00:15:08,256
+Baik perintah menyalakan lampu, menyimpan dokumen, maupun menjalankan job, semuanya bisa dipicu melalui execute.
+
+163
+00:15:08,256 --> 00:15:09,887
+Light adalah receiver.
+
+164
+00:15:09,887 --> 00:15:15,668
+Kelas ini berisi aksi nyata yang ingin dikendalikan, yaitu turnOn dan turnOff.
+
+165
+00:15:15,668 --> 00:15:18,632
+Saat turnOn dipanggil, lampu dinyalakan.
+
+166
+00:15:18,632 --> 00:15:21,597
+Saat turnOff dipanggil, lampu dimatikan.
+
+167
+00:15:21,597 --> 00:15:30,120
+Receiver tidak perlu tahu siapa yang memicu aksi tersebut, karena hubungan dengan invoker akan diatur oleh command.
+
+168
+00:15:30,120 --> 00:15:34,228
+TurnOnCommand adalah concrete command untuk menyalakan lampu.
+
+169
+00:15:34,228 --> 00:15:37,259
+Kelas ini menyimpan referensi ke objek Light.
+
+170
+00:15:37,259 --> 00:15:42,108
+Ketika execute dipanggil, TurnOnCommand meneruskan aksi ke light.turnOn.
+
+171
+00:15:42,108 --> 00:15:49,920
+Dengan demikian, invoker cukup memanggil execute tanpa perlu mengetahui bahwa aksi akhirnya adalah menyalakan lampu.
+
+172
+00:15:49,920 --> 00:15:55,948
+TurnOffCommand bekerja dengan prinsip yang sama, tetapi aksi yang dipanggil adalah light.turnOff.
+
+173
+00:15:55,948 --> 00:15:58,683
+Kelas ini juga menyimpan referensi ke Light.
+
+174
+00:15:58,683 --> 00:16:07,632
+Karena TurnOnCommand dan TurnOffCommand sama-sama mengikuti antarmuka Command, keduanya dapat dipasang secara bergantian pada invoker yang sama.
+
+175
+00:16:07,632 --> 00:16:09,795
+RemoteControl adalah invoker.
+
+176
+00:16:09,795 --> 00:16:13,599
+Ia menyimpan satu command aktif melalui setCommand.
+
+177
+00:16:13,599 --> 00:16:18,447
+Ketika pressButton dipanggil, remote menjalankan command.execute.
+
+178
+00:16:18,447 --> 00:16:26,055
+Remote tidak tahu apakah command tersebut menyalakan lampu, mematikan lampu, atau melakukan aksi lain.
+
+179
+00:16:26,055 --> 00:16:29,784
+Inilah inti pemisahan antara pemicu dan pelaksana.
+
+180
+00:16:29,784 --> 00:16:33,264
+Pada client, objek Light dibuat terlebih dahulu.
+
+181
+00:16:33,264 --> 00:16:37,397
+Lalu dibuat command untuk menyalakan dan mematikan lampu.
+
+182
+00:16:37,397 --> 00:16:42,400
+RemoteControl menerima command on, tombol ditekan, dan lampu menyala.
+
+183
+00:16:42,400 --> 00:16:47,983
+Setelah itu command diganti menjadi off, tombol ditekan lagi, dan lampu mati.
+
+184
+00:16:47,983 --> 00:16:53,856
+Perubahan perilaku terjadi dengan mengganti objek command, bukan mengubah remote.
+
+185
+00:16:53,856 --> 00:17:00,138
+Sebagai penutup, keempat pola ini menyelesaikan masalah perilaku dari sudut yang berbeda.
+
+186
+00:17:00,138 --> 00:17:04,514
+Interpreter membantu mengevaluasi ekspresi atau DSL sederhana.
+
+187
+00:17:04,514 --> 00:17:08,255
+Observer menyebarkan perubahan state ke banyak objek.
+
+188
+00:17:08,255 --> 00:17:12,773
+Strategy memisahkan algoritma agar dapat dipilih secara dinamis.
+
+189
+00:17:12,773 --> 00:17:16,867
+Command membungkus aksi sebagai objek yang dapat dikelola.
+
+190
+00:17:16,867 --> 00:17:23,784
+Dengan memilih pola yang tepat, desain OOP menjadi lebih fleksibel, modular, dan mudah dipelihara.
+

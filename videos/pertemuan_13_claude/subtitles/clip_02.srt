@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:04,206
+Materi kita kali ini terbagi menjadi lima bagian utama.
+
+2
+00:00:04,156 --> 00:00:09,750
+Pertama, kita akan mengenal terlebih dahulu apa itu pola desain perilaku secara umum.
+
+3
+00:00:09,750 --> 00:00:18,763
+Kemudian kita lanjutkan dengan empat pola spesifik, yaitu pola Interpreter, pola Observer, pola Strategy, dan terakhir pola Command.
+
+4
+00:00:18,763 --> 00:00:21,800
+Mari kita mulai dari konsep dasarnya.
+

@@ -1,0 +1,1 @@
+Sekarang kita masuk ke pembahasan pertama, yaitu pola Interpreter.

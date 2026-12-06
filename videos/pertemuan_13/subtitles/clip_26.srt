@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:04,306
+Kelebihan Strategy adalah perilaku terpisah dari context utama.
+
+2
+00:00:04,306 --> 00:00:11,210
+Kode lebih mudah diuji, variasi algoritma lebih rapi, dan prinsip open closed lebih mudah diterapkan.
+
+3
+00:00:11,210 --> 00:00:21,259
+Kekurangannya, jumlah kelas bisa bertambah, konfigurasi strategi dapat menjadi kompleks, dan tidak semua algoritma benar-benar cocok dipertukarkan.
+
+4
+00:00:21,259 --> 00:00:26,112
+Untuk logika yang sangat sederhana, Strategy mungkin terasa berlebihan.
+

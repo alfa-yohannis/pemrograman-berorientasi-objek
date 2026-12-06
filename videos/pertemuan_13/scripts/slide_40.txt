@@ -1,0 +1,1 @@
+TurnOnCommand adalah concrete command untuk menyalakan lampu. Kelas ini menyimpan referensi ke objek Light. Ketika execute dipanggil, TurnOnCommand meneruskan aksi ke light.turnOn. Dengan demikian, invoker cukup memanggil execute tanpa perlu mengetahui bahwa aksi akhirnya adalah menyalakan lampu.

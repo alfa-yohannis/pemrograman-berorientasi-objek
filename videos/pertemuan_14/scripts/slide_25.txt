@@ -1,0 +1,1 @@
+Chain of Responsibility memisahkan pengirim permintaan dari penerimanya. Client cukup mengirim permintaan ke awal rantai, lalu setiap handler memutuskan apakah akan menangani atau meneruskan. Pola ini membantu mengurangi if-else kompleks, memudahkan perubahan urutan handler, dan cocok untuk validasi bertingkat, logging, approval, serta middleware web.

@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,443
+Mari kita lihat beberapa contoh penerapan nyata dari pola Mediator.
+
+2
+00:00:04,393 --> 00:00:12,421
+Pada formulir dinamis, satu input bisa memengaruhi kolom lain, misalnya kolom NPWP yang muncul saat akun bisnis dipilih.
+
+3
+00:00:12,421 --> 00:00:18,578
+Pada dialog antarmuka grafis, tombol dan input berinteraksi melalui DialogBoxMediator.
+
+4
+00:00:18,578 --> 00:00:25,026
+Pada chat room, mediator mengelola pesan, histori, dan validasi antar pengguna.
+
+5
+00:00:25,026 --> 00:00:29,406
+Bidang avionik menggunakan mediator untuk autopilot dan sensor.
+
+6
+00:00:29,406 --> 00:00:34,288
+Dalam game, mediator mengatur interaksi dan efek global antar unit.
+
+7
+00:00:34,288 --> 00:00:39,828
+Sedangkan pada Smart Home, perangkat otomatis dikoordinasi oleh SmartHomeMediator.
+

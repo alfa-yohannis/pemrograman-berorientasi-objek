@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:06,936
+Kode client membuat objek Tea dan Coffee sebagai Beverage, lalu memanggil prepareRecipe pada masing-masing objek.
+
+2
+00:00:06,936 --> 00:00:12,275
+Client tidak perlu tahu bagaimana teh diseduh atau bagaimana kopi menentukan pelengkap.
+
+3
+00:00:12,275 --> 00:00:18,720
+Detail tersebut disediakan oleh subclass, sementara urutan proses tetap dikendalikan oleh kelas Beverage.
+

@@ -1,0 +1,1 @@
+NumberExpression adalah contoh terminal expression. Kelas ini menyimpan sebuah angka, lalu langsung mengembalikan angka tersebut saat interpret dipanggil. Tidak ada sub ekspresi yang perlu dihitung lagi. Dalam pohon ekspresi, objek seperti ini biasanya menjadi daun, yaitu bagian paling dasar dari evaluasi.

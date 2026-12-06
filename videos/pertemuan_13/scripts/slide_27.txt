@@ -1,0 +1,1 @@
+Pada struktur Strategy, context bergantung pada antarmuka Strategy, bukan pada implementasi konkret. Concrete strategy menyediakan variasi algoritma. Client dapat menentukan strategi mana yang digunakan oleh context. Karena context hanya memanggil metode pada antarmuka, strategi dapat diganti tanpa mengubah cara context bekerja.

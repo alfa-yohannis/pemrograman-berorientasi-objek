@@ -1,0 +1,1 @@
+Pembahasan pertama kita akan masuk ke pola Mediator.

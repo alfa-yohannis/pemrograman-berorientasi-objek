@@ -1,0 +1,1 @@
+Diagram Command memperlihatkan lima peran utama. Client menyusun hubungan antar objek. Invoker menyimpan dan memicu command. Command mendefinisikan antarmuka eksekusi. Concrete command mengimplementasikan perintah dan memanggil receiver. Receiver berisi logika aksi nyata. Pemisahan ini membuat pemicu aksi tidak bergantung langsung pada implementasi aksi.

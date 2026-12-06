@@ -1,0 +1,20 @@
+1
+00:00:00,000 --> 00:00:05,827
+Dalam aplikasi GUI, tombol Save atau Undo dapat dihubungkan dengan objek command.
+
+2
+00:00:05,827 --> 00:00:12,157
+Pada remote control, setiap tombol dapat memicu perintah untuk menyalakan lampu atau AC.
+
+3
+00:00:12,157 --> 00:00:16,545
+Dalam game, aksi move dan attack dapat disimpan untuk replay.
+
+4
+00:00:16,545 --> 00:00:19,854
+Pada job queue, tugas dijalankan dari antrean.
+
+5
+00:00:19,854 --> 00:00:26,400
+Pada sistem terdistribusi, command juga dapat membantu pencatatan dan kompensasi transaksi.
+

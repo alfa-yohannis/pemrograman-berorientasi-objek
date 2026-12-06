@@ -1,0 +1,1 @@
+Berikutnya adalah BillingSupportHandler. Strukturnya mirip dengan handler teknis, namun kali ini memproses permintaan dengan jenis Billing. Jika cocok, ditangani oleh tim penagihan. Jika tidak, diteruskan ke handler berikutnya. Setiap handler hanya peduli pada bidangnya, sesuai dengan prinsip tanggung jawab tunggal.

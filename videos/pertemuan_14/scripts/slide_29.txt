@@ -1,0 +1,1 @@
+SupportHandler adalah kelas abstrak yang menjadi dasar rantai. Di dalamnya ada referensi next untuk menunjuk handler berikutnya, serta metode setNext untuk menyusun urutan rantai. Metode handleRequest dibuat abstrak, sehingga setiap handler konkret wajib menentukan sendiri cara menangani atau meneruskan permintaan.

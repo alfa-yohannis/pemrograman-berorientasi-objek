@@ -1,0 +1,1 @@
+Setelah memahami konsepnya, kita masuk ke contoh implementasi Mediator dalam Java. Contoh ini menggunakan komponen sederhana seperti text box dan button, lalu menempatkan logika interaksi di satu mediator konkret. Dengan begitu, alur komunikasi dapat terlihat jelas dari struktur kodenya.

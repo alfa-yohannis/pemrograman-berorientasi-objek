@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:03,732
+Bagian ini menampilkan implementasi PaidState.
+
+2
+00:00:03,682 --> 00:00:09,840
+Saat pengguna mencoba memasukkan uang lagi, sistem memberi pesan bahwa pembayaran sudah dilakukan.
+
+3
+00:00:09,840 --> 00:00:13,459
+Pemilihan tujuan juga sudah dilakukan sebelumnya.
+
+4
+00:00:13,459 --> 00:00:20,026
+Method printTicket akhirnya menampilkan pesan mencetak tiket, lalu memindahkan status kembali ke IdleState.
+
+5
+00:00:20,026 --> 00:00:25,801
+Dengan demikian, siklus mesin penjual tiket lengkap dan transisi statusnya eksplisit.
+

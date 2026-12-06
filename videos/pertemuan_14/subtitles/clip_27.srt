@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:03,784
+Kekuatan Chain of Responsibility ada pada fleksibilitasnya.
+
+2
+00:00:03,784 --> 00:00:12,187
+Handler baru mudah ditambahkan, pengirim tidak terikat langsung pada penerima, dan tanggung jawab tiap handler menjadi lebih jelas.
+
+3
+00:00:12,187 --> 00:00:19,884
+Kekurangannya, alur penanganan bisa sulit dilacak, debugging lebih kompleks, dan rantai panjang dapat menambah overhead.
+
+4
+00:00:19,884 --> 00:00:25,464
+Permintaan juga bisa berhenti tanpa penanganan jika rantai tidak dirancang dengan baik.
+

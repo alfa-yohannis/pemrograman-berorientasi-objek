@@ -1,0 +1,12 @@
+1
+00:00:00,100 --> 00:00:06,443
+Selamat datang di mata kuliah Pemrograman Berorientasi Objek dengan kode IF dua dua nol tiga nol tiga.
+
+2
+00:00:06,393 --> 00:00:13,565
+Pada pertemuan kali ini, kita akan membahas bagian pertama dari pola desain perilaku, atau behavioral patterns.
+
+3
+00:00:13,565 --> 00:00:20,710
+Saya Alfa Yohannis, dan kita akan menyelami empat pola penting yang sangat sering ditemui dalam pengembangan perangkat lunak modern.
+

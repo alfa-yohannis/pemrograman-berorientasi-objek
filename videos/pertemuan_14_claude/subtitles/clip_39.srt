@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:03,982
+Pada bagian ini kita melihat kelas abstrak Beverage.
+
+2
+00:00:03,932 --> 00:00:09,327
+Method prepareRecipe ditandai final sehingga subclass tidak bisa mengubah urutannya.
+
+3
+00:00:09,327 --> 00:00:18,855
+Di dalamnya secara berurutan dipanggil boilWater, brew, pourInCup, dan jika pelanggan menginginkan tambahan, addCondiments juga dipanggil.
+
+4
+00:00:18,855 --> 00:00:23,090
+Method boilWater dan pourInCup sudah diimplementasi langsung.
+
+5
+00:00:23,090 --> 00:00:27,998
+Sedangkan brew dan addCondiments dibuat abstrak agar subclass mengisinya.
+
+6
+00:00:27,998 --> 00:00:32,761
+Method customerWantsCondiments adalah hook method yang dapat di-override.
+

@@ -1,0 +1,1 @@
+Setelah State, kita masuk ke Chain of Responsibility. Pola ini digunakan ketika sebuah permintaan tidak langsung ditangani oleh satu objek tertentu, melainkan diteruskan melalui rangkaian handler. Setiap handler punya kesempatan untuk menangani permintaan atau menyerahkannya ke handler berikutnya.

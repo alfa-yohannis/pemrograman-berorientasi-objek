@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:04,902
+Kelebihan utama Mediator adalah objek tidak perlu saling mengenal langsung.
+
+2
+00:00:04,902 --> 00:00:11,766
+Komunikasi menjadi terpusat, aturan interaksi lebih jelas, dan komponen bisa fokus pada tugasnya sendiri.
+
+3
+00:00:11,766 --> 00:00:17,453
+Namun, mediator dapat berubah menjadi terlalu besar jika semua logika ditumpuk di sana.
+
+4
+00:00:17,453 --> 00:00:24,120
+Alur kontrol juga bisa lebih sulit ditelusuri, terutama jika sistem kecil diberi abstraksi berlebihan.
+

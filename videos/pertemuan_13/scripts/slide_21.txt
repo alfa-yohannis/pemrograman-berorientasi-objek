@@ -1,0 +1,1 @@
+CurrentConditionsDisplay adalah concrete observer. Kelas ini mengimplementasikan metode update dan merespons data terbaru dari WeatherStation. Dalam contoh, responsnya sederhana: mencetak kondisi cuaca saat ini ke layar. Pada aplikasi nyata, observer seperti ini bisa memperbarui komponen UI, menyimpan log, atau mengirim notifikasi.

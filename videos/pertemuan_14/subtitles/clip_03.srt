@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:07,822
+Pola perilaku lanjutan berfokus pada cara objek berkomunikasi dan bagaimana alur kendali dibentuk dalam sistem yang kompleks.
+
+2
+00:00:07,822 --> 00:00:20,400
+Mediator menyederhanakan komunikasi, State mengubah perilaku berdasarkan status, Chain of Responsibility meneruskan permintaan melalui rantai handler, dan Template Method menetapkan kerangka algoritma.
+
+3
+00:00:20,400 --> 00:00:25,344
+Tujuannya adalah membuat desain lebih modular, fleksibel, dan mudah dipelihara.
+

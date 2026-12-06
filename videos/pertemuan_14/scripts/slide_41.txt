@@ -1,0 +1,1 @@
+Kelas Coffee juga mengisi langkah brew dan addCondiments, tetapi dengan perilaku yang sesuai kopi. Penyeduhan dilakukan melalui filter, lalu pelengkap berupa gula dan susu didefinisikan. Namun, Coffee mengoverride customerWantsCondiments dan mengembalikan false, sehingga saat prepareRecipe berjalan, langkah penambahan pelengkap dilewati.

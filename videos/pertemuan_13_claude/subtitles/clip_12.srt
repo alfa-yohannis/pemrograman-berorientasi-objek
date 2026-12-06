@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,732
+Selain penjumlahan, kita juga membutuhkan operasi pengurangan.
+
+2
+00:00:04,682 --> 00:00:08,643
+Untuk itu, kita buat kelas SubtractExpression.
+
+3
+00:00:08,643 --> 00:00:12,301
+Strukturnya hampir identik dengan AddExpression.
+
+4
+00:00:12,301 --> 00:00:17,130
+Kelas ini juga menyimpan dua ekspresi anak, yaitu left dan right.
+
+5
+00:00:17,130 --> 00:00:23,644
+Perbedaannya hanya pada metode interpret, di mana hasil ekspresi kanan dikurangkan dari hasil ekspresi kiri.
+
+6
+00:00:23,644 --> 00:00:30,314
+SubtractExpression mengimplementasikan operasi pengurangan sebagai bagian dari struktur pohon ekspresi yang sama.
+
+7
+00:00:30,314 --> 00:00:37,460
+Pola ini bisa terus diperluas untuk operasi lain seperti perkalian, pembagian, atau bahkan operasi logika.
+

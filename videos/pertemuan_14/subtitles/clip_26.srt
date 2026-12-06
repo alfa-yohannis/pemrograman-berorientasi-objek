@@ -1,0 +1,20 @@
+1
+00:00:00,000 --> 00:00:03,343
+Penggunaan pola ini terlihat pada proses berlapis.
+
+2
+00:00:03,343 --> 00:00:08,291
+Middleware web dapat menjalankan autentikasi dan logging secara berurutan.
+
+3
+00:00:08,291 --> 00:00:11,968
+Sistem logging memilih handler berdasarkan level pesan.
+
+4
+00:00:11,968 --> 00:00:16,314
+Approval dapat bergerak dari supervisor ke manajer lalu direktur.
+
+5
+00:00:16,314 --> 00:00:25,608
+Validasi form, chatbot, dan error handling juga cocok karena setiap handler menangani bagian tertentu dalam urutan yang dapat diatur ulang.
+

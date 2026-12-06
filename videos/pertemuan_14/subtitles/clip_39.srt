@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:04,465
+Kelas Beverage menunjukkan template method melalui prepareRecipe.
+
+2
+00:00:04,465 --> 00:00:12,572
+Urutannya tetap: merebus air, menyeduh, menuang ke cangkir, lalu menambahkan pelengkap jika pelanggan menginginkannya.
+
+3
+00:00:12,572 --> 00:00:19,167
+boilWater dan pourInCup sudah disediakan, sedangkan brew dan addCondiments harus diisi subclass.
+
+4
+00:00:19,167 --> 00:00:23,976
+Metode customerWantsCondiments menjadi hook dengan nilai default true.
+

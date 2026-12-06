@@ -1,0 +1,1 @@
+Kelas Main berperan sebagai client yang merakit objek. Pertama dibuat FormMediator, lalu TextBox dan Button diberi mediator yang sama. Setelah komponen didaftarkan ke mediator, client mengubah teks dan menekan tombol. Dari alur ini terlihat bahwa interaksi berjalan melalui mediator, bukan melalui pemanggilan langsung antar komponen.

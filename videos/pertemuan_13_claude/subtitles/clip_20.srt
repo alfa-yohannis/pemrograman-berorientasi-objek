@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,589
+Sekarang kita lihat implementasi konkret dari Subject, yaitu kelas WeatherStation atau stasiun cuaca.
+
+2
+00:00:06,539 --> 00:00:12,353
+Kelas ini bertindak sebagai pusat data yang memberitahu semua observer ketika data cuaca berubah.
+
+3
+00:00:12,353 --> 00:00:22,407
+Di dalamnya kita menyimpan sebuah daftar observer menggunakan ArrayList, serta tiga atribut data cuaca, yaitu temperature, humidity, dan pressure.
+
+4
+00:00:22,407 --> 00:00:29,223
+Metode registerObserver menambahkan observer ke dalam daftar, sementara removeObserver menghapusnya.
+
+5
+00:00:29,223 --> 00:00:36,538
+Metode notifyObservers melakukan iterasi atas semua observer dan memanggil metode update mereka dengan data cuaca terkini.
+
+6
+00:00:36,538 --> 00:00:47,500
+Yang menarik adalah metode setMeasurements, di mana setiap kali nilai pengukuran diperbarui, notifyObservers akan langsung dipanggil sehingga semua observer otomatis mendapat data terbaru.
+

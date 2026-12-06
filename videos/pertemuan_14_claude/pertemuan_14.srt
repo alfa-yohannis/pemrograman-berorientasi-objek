@@ -1,0 +1,783 @@
+1
+00:00:00,100 --> 00:00:05,167
+Selamat datang di sesi pembelajaran mata kuliah Pemrograman Berorientasi Objek.
+
+2
+00:00:05,167 --> 00:00:12,223
+Pada pertemuan ini kita akan membahas kelanjutan dari pola desain perilaku, yaitu Behavioral Patterns bagian kedua.
+
+3
+00:00:12,388 --> 00:00:17,745
+Sebelum masuk ke materi inti, mari kita lihat terlebih dahulu peta pembahasan kita.
+
+4
+00:00:17,745 --> 00:00:29,064
+Kita akan mengulas kembali pola perilaku lanjutan secara umum, kemudian mempelajari empat pola penting, yaitu Mediator, State, Chain of Responsibility, dan Template Method.
+
+5
+00:00:29,236 --> 00:00:39,921
+Pola desain perilaku lanjutan merupakan kelanjutan dari pendekatan berorientasi objek yang berfokus pada bagaimana objek saling berinteraksi serta bagaimana alur kendali dibentuk dalam sistem yang kompleks.
+
+6
+00:00:39,921 --> 00:00:43,463
+Dalam bab ini kita akan membahas empat pola penting.
+
+7
+00:00:43,463 --> 00:00:48,358
+Mediator menyederhanakan komunikasi antar objek melalui perantara terpusat.
+
+8
+00:00:48,358 --> 00:00:53,029
+State mengelola perilaku objek berdasarkan perubahan status internal.
+
+9
+00:00:53,029 --> 00:00:58,476
+Chain of Responsibility mendistribusikan penanganan permintaan melalui rantai handler.
+
+10
+00:00:58,476 --> 00:01:04,345
+Sedangkan Template Method menetapkan kerangka algoritma dengan fleksibilitas pada langkah tertentu.
+
+11
+00:01:04,345 --> 00:01:12,412
+Dengan memahami pola-pola ini, kita dapat menciptakan arsitektur sistem yang modular, fleksibel, dan mudah dipelihara.
+
+12
+00:01:12,580 --> 00:01:16,200
+Pembahasan pertama kita akan masuk ke pola Mediator.
+
+13
+00:01:16,300 --> 00:01:24,130
+Pola Mediator menyederhanakan komunikasi antar objek dengan menambahkan satu objek pusat bernama Mediator yang mengatur seluruh interaksi.
+
+14
+00:01:24,130 --> 00:01:36,410
+Pola ini digunakan ketika interaksi antar objek mulai kompleks, ketika kita ingin mengurangi kopling antar komponen, atau ketika kita butuh pusat koordinasi interaksi, misalnya pada antarmuka pengguna yang saling memengaruhi.
+
+15
+00:01:36,410 --> 00:01:48,673
+Secara struktur, pola ini terdiri atas Mediator sebagai antarmuka komunikasi, ConcreteMediator sebagai implementasi pengatur interaksi, dan Colleague sebagai komponen yang berkomunikasi melalui mediator.
+
+16
+00:01:48,673 --> 00:01:53,553
+Dengan begitu, sistem menjadi lebih modular dan mudah dipelihara.
+
+17
+00:01:53,692 --> 00:01:58,035
+Mari kita lihat beberapa contoh penerapan nyata dari pola Mediator.
+
+18
+00:01:58,035 --> 00:02:06,013
+Pada formulir dinamis, satu input bisa memengaruhi kolom lain, misalnya kolom NPWP yang muncul saat akun bisnis dipilih.
+
+19
+00:02:06,013 --> 00:02:12,170
+Pada dialog antarmuka grafis, tombol dan input berinteraksi melalui DialogBoxMediator.
+
+20
+00:02:12,170 --> 00:02:18,618
+Pada chat room, mediator mengelola pesan, histori, dan validasi antar pengguna.
+
+21
+00:02:18,618 --> 00:02:22,998
+Bidang avionik menggunakan mediator untuk autopilot dan sensor.
+
+22
+00:02:22,998 --> 00:02:27,880
+Dalam game, mediator mengatur interaksi dan efek global antar unit.
+
+23
+00:02:27,880 --> 00:02:33,420
+Sedangkan pada Smart Home, perangkat otomatis dikoordinasi oleh SmartHomeMediator.
+
+24
+00:02:33,580 --> 00:02:37,818
+Setiap pola desain tentu memiliki sisi positif dan negatif.
+
+25
+00:02:37,818 --> 00:02:50,782
+Kelebihan pola Mediator antara lain objek tidak saling mengenal langsung, komunikasi menjadi terpusat dan mudah diubah, aturan interaksi lebih jelas, komponen lebih fokus pada fungsinya, dan pengujian unit menjadi lebih mudah.
+
+26
+00:02:50,782 --> 00:02:54,083
+Namun pola ini juga memiliki kekurangan.
+
+27
+00:02:54,083 --> 00:03:07,427
+Mediator bisa menjadi terlalu besar, alur kontrol sulit ditelusuri, abstraksi bisa berlebihan untuk sistem kecil, ketergantungan terhadap mediator menjadi tinggi, dan ada potensi logika duplikat jika mediator terlalu banyak.
+
+28
+00:03:07,588 --> 00:03:13,681
+Sekarang mari kita lihat struktur implementasi pola Mediator dalam bahasa Java melalui diagram kelas.
+
+29
+00:03:13,681 --> 00:03:24,330
+Di sini kita memiliki antarmuka DialogMediator, kelas abstrak Component sebagai dasar bagi Button dan TextBox, serta FormMediator sebagai implementasi konkret dari mediator.
+
+30
+00:03:24,330 --> 00:03:32,290
+Komponen seperti Button dan TextBox tidak saling memanggil secara langsung, melainkan melalui FormMediator yang mengelola seluruh interaksi.
+
+31
+00:03:32,452 --> 00:03:39,428
+Pada bagian ini kita melihat dua elemen dasar, yaitu antarmuka DialogMediator dan kelas abstrak Component.
+
+32
+00:03:39,428 --> 00:03:46,338
+Antarmuka DialogMediator memiliki satu method bernama notify, yang menjadi cara komunikasi antar komponen.
+
+33
+00:03:46,338 --> 00:03:51,666
+Sementara kelas Component menyimpan referensi ke objek mediator melalui konstruktor.
+
+34
+00:03:51,666 --> 00:03:58,680
+Dengan pola ini, setiap komponen tidak perlu mengenal komponen lain secara langsung, cukup memberitahu mediator.
+
+35
+00:03:58,852 --> 00:04:03,854
+Berikutnya kita lihat dua komponen konkret, yaitu TextBox dan Button.
+
+36
+00:04:03,854 --> 00:04:09,842
+TextBox menyimpan teks dan akan memanggil notify dengan event textChanged setiap kali nilainya berubah.
+
+37
+00:04:09,842 --> 00:04:14,040
+Button memiliki method click yang memanggil notify dengan event click.
+
+38
+00:04:14,040 --> 00:04:18,513
+Perhatikan bahwa kedua komponen ini sama sekali tidak saling mengenal.
+
+39
+00:04:18,513 --> 00:04:25,344
+Mereka hanya berkomunikasi melalui mediator, sehingga sistem menjadi jauh lebih longgar dan mudah dikembangkan.
+
+40
+00:04:25,516 --> 00:04:31,650
+Pada bagian ini kita melihat implementasi konkret dari mediator, yaitu kelas FormMediator.
+
+41
+00:04:31,650 --> 00:04:35,809
+Kelas ini menyimpan referensi ke submit button dan input field.
+
+42
+00:04:35,809 --> 00:04:41,402
+Logika utamanya ada pada method notify, yang membedakan event berdasarkan pengirim.
+
+43
+00:04:41,402 --> 00:04:47,098
+Jika pengirim adalah input field dengan event textChanged, mediator mencetak isi field.
+
+44
+00:04:47,098 --> 00:04:52,863
+Jika pengirim adalah submit button dengan event click, mediator menjalankan proses submit.
+
+45
+00:04:52,863 --> 00:04:57,651
+Dengan demikian, seluruh logika interaksi disatukan di mediator.
+
+46
+00:04:57,796 --> 00:05:02,034
+Bagian client menunjukkan bagaimana semua bagian disatukan.
+
+47
+00:05:02,034 --> 00:05:08,485
+Kelas Main membuat FormMediator, lalu membuat TextBox dan Button dengan referensi ke mediator tersebut.
+
+48
+00:05:08,485 --> 00:05:13,392
+Setelah itu, komponen dipasang ke mediator melalui setComponents.
+
+49
+00:05:13,392 --> 00:05:21,182
+Saat input.setText dipanggil dengan teks Hello Mediator, dan tombol di-click, seluruh interaksi mengalir lewat mediator.
+
+50
+00:05:21,182 --> 00:05:25,696
+Inilah inti dari pola ini, yaitu memusatkan komunikasi.
+
+51
+00:05:25,852 --> 00:05:31,999
+Setelah memahami pola Mediator, mari kita lanjutkan ke pola berikutnya, yaitu pola State.
+
+52
+00:05:32,116 --> 00:05:37,143
+Pola State memungkinkan sebuah objek mengubah perilakunya saat statusnya berubah.
+
+53
+00:05:37,143 --> 00:05:45,042
+Setiap status diwakili oleh kelasnya tersendiri, sehingga sistem menjadi lebih modular, terstruktur, dan mudah diuji.
+
+54
+00:05:45,042 --> 00:05:53,581
+Tujuannya antara lain menghindari if-else yang kompleks, memisahkan logika per status, serta menambah status baru tanpa mengubah kelas utama.
+
+55
+00:05:53,581 --> 00:06:03,621
+Pola ini cocok digunakan ketika perilaku objek sangat tergantung pada status, ketika dibutuhkan transisi status yang eksplisit, atau ketika struktur kondisi sulit dikelola.
+
+56
+00:06:03,621 --> 00:06:17,371
+Contohnya ada pada dokumen yang berpindah dari Draft ke Approved, mesin penjual otomatis dengan status Idle dan Dispensing, karakter game dengan status Idle, Attack, dan Dead, atau koneksi jaringan dengan status Connected dan Retry.
+
+57
+00:06:17,524 --> 00:06:21,512
+Beberapa contoh penerapan pola State sangat umum kita temui.
+
+58
+00:06:21,512 --> 00:06:29,055
+Pada mesin penjual otomatis, status Idle, HasMoney, dan Dispensing menentukan respons terhadap input.
+
+59
+00:06:29,055 --> 00:06:35,937
+Pada workflow dokumen, kita memiliki transisi dari Draft ke Submitted, lalu ke Approved atau Rejected.
+
+60
+00:06:35,937 --> 00:06:42,818
+Pada karakter game, status seperti Idle, Attacking, dan Dead menentukan aksi dan animasi.
+
+61
+00:06:42,818 --> 00:06:49,081
+Pada jaringan, status Connecting, Connected, dan Reconnecting mengatur kejadian.
+
+62
+00:06:49,081 --> 00:06:55,937
+Pada mesin ATM, status NoCard, HasCard, dan Authenticated membatasi aksi pengguna.
+
+63
+00:06:55,937 --> 00:07:03,752
+Sedangkan pada formulir antarmuka, status Empty, Complete, dan Submitted mengatur validasi dan navigasi.
+
+64
+00:07:03,916 --> 00:07:08,904
+Seperti pola sebelumnya, pola State juga memiliki sisi terang dan gelap.
+
+65
+00:07:08,904 --> 00:07:23,184
+Kelebihannya antara lain memisahkan logika berdasarkan status, menghindari if-else atau switch yang kompleks, memudahkan penambahan status tanpa mengganggu kode lain, transisi status menjadi eksplisit, dan struktur kode yang modular serta mudah diuji.
+
+66
+00:07:23,184 --> 00:07:25,813
+Namun ada juga kekurangan.
+
+67
+00:07:25,813 --> 00:07:37,842
+Jumlah kelas bisa membengkak, transisi sulit dilacak tanpa dokumentasi, butuh pemetaan transisi yang jelas, kurang efisien untuk sistem sederhana, dan berbagi data antar status bisa menjadi rumit.
+
+68
+00:07:37,842 --> 00:07:46,605
+Karena itu, pola ini cocok untuk sistem dengan status yang dinamis dan kompleks, namun perlu pertimbangan skala agar tidak menambah beban desain.
+
+69
+00:07:46,780 --> 00:07:50,926
+Sekarang mari kita perhatikan struktur pola State secara visual.
+
+70
+00:07:50,926 --> 00:08:01,430
+Kita memiliki antarmuka State sebagai kontrak umum, dan kelas konteks TicketMachine yang menyimpan referensi ke berbagai status seperti IdleState, SelectingState, dan PaidState.
+
+71
+00:08:01,430 --> 00:08:09,074
+Setiap status konkret memiliki implementasi sendiri untuk method insertMoney, selectDestination, dan printTicket.
+
+72
+00:08:09,074 --> 00:08:13,718
+Konteks akan mendelegasikan panggilan ke objek state yang sedang aktif.
+
+73
+00:08:13,852 --> 00:08:22,696
+Antarmuka State berisi tiga method dasar yang menggambarkan perilaku sistem, yaitu insertMoney, selectDestination, dan printTicket.
+
+74
+00:08:22,696 --> 00:08:28,882
+Setiap status konkret nantinya akan mengimplementasikan ketiga method ini sesuai konteks status tersebut.
+
+75
+00:08:29,020 --> 00:08:33,100
+Pada bagian ini kita melihat implementasi IdleState.
+
+76
+00:08:33,100 --> 00:08:36,958
+Kelas ini mewakili status mesin saat belum menerima uang.
+
+77
+00:08:36,958 --> 00:08:43,748
+Saat insertMoney dipanggil, sistem menampilkan pesan uang diterima, lalu berpindah ke SelectingState.
+
+78
+00:08:43,748 --> 00:08:52,920
+Sebaliknya, jika selectDestination atau printTicket dipanggil pada status ini, sistem memberi pesan bahwa pengguna harus memasukkan uang terlebih dahulu.
+
+79
+00:08:52,920 --> 00:08:57,155
+Logika ini jauh lebih bersih dibandingkan if-else panjang.
+
+80
+00:08:57,292 --> 00:09:00,872
+Selanjutnya adalah implementasi SelectingState.
+
+81
+00:09:00,872 --> 00:09:08,113
+Pada status ini, mesin sudah menerima uang, sehingga insertMoney hanya memberi tahu bahwa uang sudah dimasukkan.
+
+82
+00:09:08,113 --> 00:09:14,322
+Method selectDestination akan menampilkan pesan tujuan dipilih, kemudian berpindah ke PaidState.
+
+83
+00:09:14,322 --> 00:09:18,861
+Sementara printTicket tetap menolak karena tujuan belum tentu sudah diatur.
+
+84
+00:09:18,861 --> 00:09:23,388
+Setiap status memiliki tanggung jawab yang jelas dan terlokalisasi.
+
+85
+00:09:23,524 --> 00:09:27,156
+Bagian ini menampilkan implementasi PaidState.
+
+86
+00:09:27,156 --> 00:09:33,264
+Saat pengguna mencoba memasukkan uang lagi, sistem memberi pesan bahwa pembayaran sudah dilakukan.
+
+87
+00:09:33,264 --> 00:09:36,883
+Pemilihan tujuan juga sudah dilakukan sebelumnya.
+
+88
+00:09:36,883 --> 00:09:43,450
+Method printTicket akhirnya menampilkan pesan mencetak tiket, lalu memindahkan status kembali ke IdleState.
+
+89
+00:09:43,450 --> 00:09:49,225
+Dengan demikian, siklus mesin penjual tiket lengkap dan transisi statusnya eksplisit.
+
+90
+00:09:49,372 --> 00:09:53,820
+Selanjutnya kita lihat kelas konteks, yaitu TicketMachine.
+
+91
+00:09:53,820 --> 00:10:00,864
+Kelas ini menyimpan referensi ke seluruh objek status, lalu menentukan status saat ini melalui atribut currentState.
+
+92
+00:10:00,864 --> 00:10:05,218
+Method setState memungkinkan perpindahan status secara dinamis.
+
+93
+00:10:05,218 --> 00:10:15,758
+Method insertMoney, selectDestination, dan printTicket di sini tidak berisi logika kondisional, melainkan hanya mendelegasikan aksi ke objek status yang sedang aktif.
+
+94
+00:10:15,758 --> 00:10:18,336
+Inilah inti dari pola State.
+
+95
+00:10:18,484 --> 00:10:23,170
+Pada bagian client, kita melihat bagaimana pola ini dijalankan.
+
+96
+00:10:23,170 --> 00:10:26,790
+Pertama, sebuah TicketMachine dibuat.
+
+97
+00:10:26,790 --> 00:10:31,844
+Lalu insertMoney dipanggil, yang akan memindahkan status ke SelectingState.
+
+98
+00:10:31,844 --> 00:10:36,660
+Setelah itu selectDestination dipanggil, memindahkan ke PaidState.
+
+99
+00:10:36,660 --> 00:10:40,974
+Lalu printTicket mencetak tiket dan mengembalikan status ke Idle.
+
+100
+00:10:40,974 --> 00:10:48,002
+Bagian akhir menunjukkan jalur tidak valid, ketika printTicket dan selectDestination dipanggil sebelum insertMoney.
+
+101
+00:10:48,002 --> 00:10:54,028
+Sistem tidak akan memberi respons salah, karena status saat ini sudah menanganinya secara eksplisit.
+
+102
+00:10:54,196 --> 00:10:59,422
+Mari kita lanjutkan ke pola berikutnya, yaitu pola Chain of Responsibility.
+
+103
+00:10:59,524 --> 00:11:06,235
+Pola Chain of Responsibility memisahkan pengirim dan penerima permintaan dengan meneruskannya melalui rantai objek.
+
+104
+00:11:06,235 --> 00:11:11,462
+Setiap handler memutuskan apakah akan menangani permintaan tersebut atau meneruskannya.
+
+105
+00:11:11,462 --> 00:11:18,989
+Tujuannya untuk menghindari keterikatan langsung, mengurangi if-else yang kompleks, dan memudahkan perubahan urutan handler.
+
+106
+00:11:18,989 --> 00:11:28,516
+Struktur dasarnya terdiri atas Handler sebagai antarmuka umum, ConcreteHandler yang menangani atau meneruskan, serta Client yang mengirim permintaan ke awal rantai.
+
+107
+00:11:28,516 --> 00:11:38,068
+Pola ini digunakan ketika permintaan bisa ditangani lebih dari satu objek, klien tidak tahu siapa penerimanya, atau handler bisa ditambahkan tanpa mengubah klien.
+
+108
+00:11:38,068 --> 00:11:44,845
+Contohnya validasi bertingkat, logging bertahap, approval multi level, dan middleware web.
+
+109
+00:11:45,004 --> 00:11:50,031
+Pola Chain of Responsibility cocok untuk sistem dengan pemrosesan berlapis.
+
+110
+00:11:50,031 --> 00:11:57,785
+Pada middleware web, autentikasi dan logging diproses berurutan di framework seperti Spring, Express, atau Phoenix.
+
+111
+00:11:57,785 --> 00:12:04,206
+Pada logging, pesan ditangani sesuai level seperti DEBUG, INFO, atau ERROR.
+
+112
+00:12:04,206 --> 00:12:10,904
+Pada approval, permintaan diproses berjenjang dari supervisor, manajer, hingga direktur.
+
+113
+00:12:10,904 --> 00:12:17,732
+Pada validasi formulir, email, password, dan konfirmasi dicek oleh validator berurutan.
+
+114
+00:12:17,732 --> 00:12:24,904
+Pada chatbot, setiap topik seperti lokasi, harga, dan jadwal ditangani oleh handler khusus.
+
+115
+00:12:24,904 --> 00:12:32,680
+Pada penanganan error, error diproses oleh handler sesuai jenisnya seperti parsing, jaringan, atau database.
+
+116
+00:12:32,680 --> 00:12:38,442
+Pola ini menyederhanakan logika bercabang dan mendukung urutan proses yang dapat diatur ulang.
+
+117
+00:12:38,596 --> 00:12:43,874
+Pola ini fleksibel untuk sistem berlapis, namun tetap memiliki keterbatasan.
+
+118
+00:12:43,874 --> 00:12:58,390
+Kelebihannya antara lain handler baru mudah ditambahkan sesuai prinsip Open Closed, ada loose coupling antara pengirim dan penerima, tanggung jawab tiap handler menjadi lebih jelas, urutan handler bisa diubah secara dinamis, dan logika if-else menjadi minim.
+
+119
+00:12:58,390 --> 00:13:12,693
+Namun kekurangannya antara lain sulit melacak siapa yang menangani permintaan, debugging lebih kompleks, ada overhead saat rantai panjang, potensi ketergantungan antar handler, dan permintaan bisa terhenti secara diam-diam jika tidak ada handler yang cocok.
+
+120
+00:13:12,844 --> 00:13:17,976
+Pada struktur ini kita melihat bagaimana pola Chain of Responsibility disusun.
+
+121
+00:13:17,976 --> 00:13:23,032
+Terdapat kelas abstrak SupportHandler dengan method setNext dan handleRequest.
+
+122
+00:13:23,032 --> 00:13:31,322
+Tiga handler konkret yaitu TechnicalSupportHandler, BillingSupportHandler, dan GeneralSupportHandler diturunkan dari SupportHandler.
+
+123
+00:13:31,322 --> 00:13:36,361
+Klien menggunakan rantai handler ini untuk memproses permintaan secara berurutan.
+
+124
+00:13:36,508 --> 00:13:40,825
+Antarmuka handler diwakili oleh kelas abstrak SupportHandler.
+
+125
+00:13:40,825 --> 00:13:47,513
+Kelas ini menyimpan referensi ke handler berikutnya melalui atribut next, dengan method setNext untuk merangkainya.
+
+126
+00:13:47,513 --> 00:13:54,222
+Method handleRequest didefinisikan abstrak, sehingga setiap subclass wajib menyediakan implementasinya.
+
+127
+00:13:54,222 --> 00:13:57,406
+Inilah pondasi rantai yang akan dibangun.
+
+128
+00:13:57,556 --> 00:14:01,319
+Bagian ini menampilkan TechnicalSupportHandler.
+
+129
+00:14:01,319 --> 00:14:06,678
+Logikanya sederhana, yaitu mengecek apakah jenis permintaan adalah Technical.
+
+130
+00:14:06,678 --> 00:14:11,138
+Jika ya, sistem mencetak pesan ditangani oleh tim teknis.
+
+131
+00:14:11,138 --> 00:14:17,284
+Jika tidak dan handler berikutnya ada, permintaan diteruskan melalui next.handleRequest.
+
+132
+00:14:17,284 --> 00:14:21,428
+Pola ini membuat alur sangat eksplisit dan mudah diperluas.
+
+133
+00:14:21,580 --> 00:14:24,791
+Berikutnya adalah BillingSupportHandler.
+
+134
+00:14:24,791 --> 00:14:30,741
+Strukturnya mirip dengan handler teknis, namun kali ini memproses permintaan dengan jenis Billing.
+
+135
+00:14:30,741 --> 00:14:34,465
+Jika cocok, ditangani oleh tim penagihan.
+
+136
+00:14:34,465 --> 00:14:38,189
+Jika tidak, diteruskan ke handler berikutnya.
+
+137
+00:14:38,189 --> 00:14:43,808
+Setiap handler hanya peduli pada bidangnya, sesuai dengan prinsip tanggung jawab tunggal.
+
+138
+00:14:43,972 --> 00:14:48,631
+Sebagai handler default, kita memiliki GeneralSupportHandler.
+
+139
+00:14:48,631 --> 00:14:55,214
+Handler ini tidak melakukan pengecekan tipe, melainkan langsung menerima semua permintaan yang sampai padanya.
+
+140
+00:14:55,214 --> 00:14:58,897
+Pesan yang ditampilkan adalah ditangani oleh tim umum.
+
+141
+00:14:58,897 --> 00:15:03,515
+Handler ini biasanya diletakkan di akhir rantai sebagai jaring pengaman.
+
+142
+00:15:03,652 --> 00:15:07,891
+Pada sisi klien, kelas Main bertugas membentuk rantai.
+
+143
+00:15:07,891 --> 00:15:12,458
+Tiga handler dibuat yaitu tech, billing, dan general.
+
+144
+00:15:12,458 --> 00:15:17,841
+Lalu tech.setNext dipasang ke billing, dan billing.setNext dipasang ke general.
+
+145
+00:15:17,841 --> 00:15:22,104
+Permintaan kemudian dikirim ke handler pertama, yaitu tech.
+
+146
+00:15:22,104 --> 00:15:26,669
+Saat menerima permintaan Billing, tech akan meneruskannya ke billing.
+
+147
+00:15:26,669 --> 00:15:30,037
+Permintaan Technical ditangani langsung oleh tech.
+
+148
+00:15:30,037 --> 00:15:34,471
+Sedangkan Feedback yang tidak dikenali akan diteruskan hingga ke general.
+
+149
+00:15:34,612 --> 00:15:39,600
+Pola terakhir yang akan kita bahas pada pertemuan ini adalah pola Template Method.
+
+150
+00:15:39,700 --> 00:15:48,860
+Pola Template Method mendefinisikan kerangka algoritma di kelas superclass, sementara subclass menentukan detail langkah-langkah tertentu tanpa mengubah struktur utamanya.
+
+151
+00:15:48,860 --> 00:15:57,652
+Tujuannya untuk memusatkan alur proses di superclass, memisahkan bagian tetap dan bagian yang bisa diubah, serta menghindari duplikasi proses.
+
+152
+00:15:57,652 --> 00:16:04,402
+Strukturnya terdiri atas AbstractClass yang berisi template method, dan ConcreteClass yang menimpa langkah tertentu.
+
+153
+00:16:04,402 --> 00:16:13,507
+Pola ini digunakan ketika urutan proses tetap namun detail fleksibel, ketika alur dikendalikan oleh superclass, dan cocok untuk workflow serta pipeline.
+
+154
+00:16:13,507 --> 00:16:20,231
+Prinsipnya dikenal sebagai Hollywood Principle, yaitu jangan panggil kami, kami yang akan memanggil Anda.
+
+155
+00:16:20,404 --> 00:16:24,484
+Beberapa contoh penerapan pola Template Method sangat luas.
+
+156
+00:16:24,484 --> 00:16:33,461
+Pada login dan autentikasi, alur login tetap namun mekanismenya bisa disesuaikan, misalnya password, OTP, atau OAuth.
+
+157
+00:16:33,461 --> 00:16:40,685
+Pada workflow dokumen, alur approval konsisten, hanya detail langkahnya yang berbeda berdasarkan jenis dokumen.
+
+158
+00:16:40,685 --> 00:16:49,027
+Pada siklus game loop, urutan update, logic, dan render ditetapkan superclass, sedangkan detail diisi subclass.
+
+159
+00:16:49,027 --> 00:16:56,961
+Pada ekspor laporan, proses sama tetapi format file ditentukan subclass seperti PDF, Excel, atau CSV.
+
+160
+00:16:56,961 --> 00:17:03,119
+Pada framework unit test, struktur test sudah tersedia, isi pengujian dibuat di subclass.
+
+161
+00:17:03,119 --> 00:17:09,869
+Pada transaksi pembayaran, langkah validasi hingga eksekusi tetap, hanya metode bayar yang berbeda.
+
+162
+00:17:10,036 --> 00:17:23,736
+Kelebihan pola ini antara lain memungkinkan reuse struktur algoritma di superclass, subclass fokus pada detail langkah, perubahan cukup dilakukan di superclass, cocok untuk framework atau library, dan menambah perilaku tanpa modifikasi besar.
+
+163
+00:17:23,736 --> 00:17:26,314
+Namun ada juga kekurangan.
+
+164
+00:17:26,314 --> 00:17:39,278
+Subclass memiliki ketergantungan pada superclass, hierarki yang dalam menyulitkan debugging, kurang fleksibel untuk pergantian saat runtime, subclass bisa berisi method kosong, dan kurang ideal untuk proses yang sangat dinamis.
+
+165
+00:17:39,436 --> 00:17:43,161
+Mari kita lihat struktur umum pola Template Method.
+
+166
+00:17:43,161 --> 00:17:49,374
+Di sini kita memiliki kelas abstrak Beverage yang berisi method prepareRecipe sebagai template method.
+
+167
+00:17:49,374 --> 00:17:56,941
+Method ini menggunakan boilWater, pourInCup, brew, addCondiments, dan customerWantsCondiments.
+
+168
+00:17:56,941 --> 00:18:03,163
+Subclass seperti Tea dan Coffee mengimplementasikan langkah brew dan addCondiments sesuai jenis minuman.
+
+169
+00:18:03,163 --> 00:18:08,755
+Dengan pola ini, kerangka pembuatan minuman tetap, sedangkan detailnya berbeda.
+
+170
+00:18:08,884 --> 00:18:12,766
+Pada bagian ini kita melihat kelas abstrak Beverage.
+
+171
+00:18:12,766 --> 00:18:18,111
+Method prepareRecipe ditandai final sehingga subclass tidak bisa mengubah urutannya.
+
+172
+00:18:18,111 --> 00:18:27,639
+Di dalamnya secara berurutan dipanggil boilWater, brew, pourInCup, dan jika pelanggan menginginkan tambahan, addCondiments juga dipanggil.
+
+173
+00:18:27,639 --> 00:18:31,874
+Method boilWater dan pourInCup sudah diimplementasi langsung.
+
+174
+00:18:31,874 --> 00:18:36,782
+Sedangkan brew dan addCondiments dibuat abstrak agar subclass mengisinya.
+
+175
+00:18:36,782 --> 00:18:41,545
+Method customerWantsCondiments adalah hook method yang dapat di-override.
+
+176
+00:18:41,692 --> 00:18:44,824
+Berikutnya kita lihat subclass untuk Teh.
+
+177
+00:18:44,824 --> 00:18:52,631
+Kelas Tea mewarisi Beverage dan hanya mengisi dua langkah, yaitu brew yang menyeduh teh, dan addCondiments yang menambahkan lemon.
+
+178
+00:18:52,631 --> 00:18:56,669
+Sisanya menggunakan implementasi default dari kelas induk.
+
+179
+00:18:56,669 --> 00:19:02,736
+Inilah keuntungan pola Template Method, yaitu subclass cukup fokus pada hal yang berbeda saja.
+
+180
+00:19:02,908 --> 00:19:05,829
+Subclass berikutnya adalah Coffee.
+
+181
+00:19:05,829 --> 00:19:11,900
+Method brew diisi dengan menyaring kopi, sedangkan addCondiments menambahkan gula dan susu.
+
+182
+00:19:11,900 --> 00:19:19,873
+Yang menarik, kelas ini juga mengoverride customerWantsCondiments dan mengembalikan false, sehingga tambahan tidak akan ditanyakan.
+
+183
+00:19:19,873 --> 00:19:25,977
+Ini adalah contoh pemakaian hook method untuk mengubah perilaku tanpa mengubah struktur utama algoritma.
+
+184
+00:19:26,116 --> 00:19:31,039
+Pada kode klien, kita melihat betapa sederhananya pemakaian pola ini.
+
+185
+00:19:31,039 --> 00:19:34,988
+Kita cukup membuat objek Tea dan memanggil prepareRecipe.
+
+186
+00:19:34,988 --> 00:19:39,146
+Lalu membuat objek Coffee dan memanggil prepareRecipe juga.
+
+187
+00:19:39,146 --> 00:19:43,909
+Klien sama sekali tidak perlu tahu detail bagaimana setiap minuman dibuat.
+
+188
+00:19:43,909 --> 00:19:49,133
+Seluruh alur ada di superclass, dan subclass menentukan langkah spesifiknya.
+
+189
+00:19:49,276 --> 00:19:57,265
+Sebagai penutup, empat pola perilaku lanjutan yang telah kita bahas memberikan struktur yang efisien untuk sistem perangkat lunak yang kompleks.
+
+190
+00:19:57,265 --> 00:20:03,148
+Mediator memusatkan komunikasi objek untuk mengurangi keterikatan dan menyederhanakan interaksi.
+
+191
+00:20:03,148 --> 00:20:08,779
+State mengubah perilaku objek berdasarkan status internal secara modular dan fleksibel.
+
+192
+00:20:08,779 --> 00:20:16,083
+Chain of Responsibility menyusun handler dalam rantai dinamis untuk validasi, middleware, atau approval.
+
+193
+00:20:16,083 --> 00:20:22,293
+Sedangkan Template Method menetapkan urutan tetap dan mengizinkan subclass menyesuaikan langkah tertentu.
+
+194
+00:20:22,293 --> 00:20:26,832
+Penerapan pola-pola ini mendukung desain modular dan mudah diperluas.
+
+195
+00:20:26,832 --> 00:20:32,254
+Pilihlah sesuai kebutuhan, kompleksitas, dan alur logika sistem.
+
+196
+00:20:32,254 --> 00:20:36,951
+Terima kasih atas perhatiannya dan sampai jumpa pada pertemuan berikutnya.

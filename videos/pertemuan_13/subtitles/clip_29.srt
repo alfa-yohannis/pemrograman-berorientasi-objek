@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:04,550
+PercentageDiscount adalah concrete strategy untuk diskon persentase.
+
+2
+00:00:04,550 --> 00:00:12,045
+Kelas ini menyimpan nilai percentage, lalu calculate mengembalikan totalAmount dikali satu dikurangi percentage.
+
+3
+00:00:12,045 --> 00:00:16,394
+Misalnya percentage nol koma dua berarti diskon dua puluh persen.
+
+4
+00:00:16,394 --> 00:00:21,480
+Strategi ini cocok ketika besar potongan mengikuti proporsi total transaksi.
+

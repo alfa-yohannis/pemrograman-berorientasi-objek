@@ -1,0 +1,1 @@
+FixedDiscount adalah concrete strategy lain. Berbeda dari diskon persentase, strategi ini mengurangi total dengan jumlah tetap. Jika amount lima belas, maka total dikurangi lima belas berapa pun nilai transaksi awalnya. Karena tetap mengikuti antarmuka DiscountStrategy, strategi ini bisa dipakai oleh context yang sama.

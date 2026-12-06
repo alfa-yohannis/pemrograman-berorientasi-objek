@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:03,680
+Selanjutnya adalah implementasi SelectingState.
+
+2
+00:00:03,630 --> 00:00:10,921
+Pada status ini, mesin sudah menerima uang, sehingga insertMoney hanya memberi tahu bahwa uang sudah dimasukkan.
+
+3
+00:00:10,921 --> 00:00:17,130
+Method selectDestination akan menampilkan pesan tujuan dipilih, kemudian berpindah ke PaidState.
+
+4
+00:00:17,130 --> 00:00:21,669
+Sementara printTicket tetap menolak karena tujuan belum tentu sudah diatur.
+
+5
+00:00:21,669 --> 00:00:26,196
+Setiap status memiliki tanggung jawab yang jelas dan terlokalisasi.
+

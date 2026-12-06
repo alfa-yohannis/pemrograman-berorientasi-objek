@@ -1,0 +1,1 @@
+RemoteControl adalah invoker. Ia menyimpan satu command aktif melalui setCommand. Ketika pressButton dipanggil, remote menjalankan command.execute. Remote tidak tahu apakah command tersebut menyalakan lampu, mematikan lampu, atau melakukan aksi lain. Inilah inti pemisahan antara pemicu dan pelaksana.

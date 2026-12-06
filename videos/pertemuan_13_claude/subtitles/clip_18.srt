@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:03,640
+Berikut adalah diagram struktur pola Observer.
+
+2
+00:00:03,590 --> 00:00:10,750
+Diagram ini menunjukkan hubungan antara antarmuka Subject dan antarmuka Observer, beserta implementasi konkretnya.
+
+3
+00:00:10,750 --> 00:00:22,407
+Kita bisa melihat bagaimana ConcreteSubject memelihara daftar observer dan memberitahu mereka ketika ada perubahan, sementara ConcreteObserver mengimplementasikan metode update untuk merespons notifikasi yang masuk.
+
+4
+00:00:22,407 --> 00:00:30,250
+Hubungan ini menjaga agar Subject tidak perlu mengetahui detail dari masing-masing Observer, cukup berkomunikasi melalui antarmuka.
+

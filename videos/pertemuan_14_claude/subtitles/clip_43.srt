@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:08,089
+Sebagai penutup, empat pola perilaku lanjutan yang telah kita bahas memberikan struktur yang efisien untuk sistem perangkat lunak yang kompleks.
+
+2
+00:00:08,039 --> 00:00:13,972
+Mediator memusatkan komunikasi objek untuk mengurangi keterikatan dan menyederhanakan interaksi.
+
+3
+00:00:13,972 --> 00:00:19,603
+State mengubah perilaku objek berdasarkan status internal secara modular dan fleksibel.
+
+4
+00:00:19,603 --> 00:00:26,907
+Chain of Responsibility menyusun handler dalam rantai dinamis untuk validasi, middleware, atau approval.
+
+5
+00:00:26,907 --> 00:00:33,117
+Sedangkan Template Method menetapkan urutan tetap dan mengizinkan subclass menyesuaikan langkah tertentu.
+
+6
+00:00:33,117 --> 00:00:37,656
+Penerapan pola-pola ini mendukung desain modular dan mudah diperluas.
+
+7
+00:00:37,656 --> 00:00:43,078
+Pilihlah sesuai kebutuhan, kompleksitas, dan alur logika sistem.
+
+8
+00:00:43,078 --> 00:00:47,775
+Terima kasih atas perhatiannya dan sampai jumpa pada pertemuan berikutnya.
+

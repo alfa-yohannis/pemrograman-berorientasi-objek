@@ -1,0 +1,8 @@
+1
+00:00:00,000 --> 00:00:07,405
+Struktur Template Method terdiri dari kelas abstrak yang menentukan urutan proses dan subclass yang mengisi langkah-langkah detail.
+
+2
+00:00:07,405 --> 00:00:16,392
+Kelas abstrak biasanya menyediakan metode template yang tidak diubah oleh subclass, sementara beberapa langkah dibuat abstrak atau hook agar dapat disesuaikan.
+

@@ -1,0 +1,1 @@
+Command mendukung modularitas karena invoker tidak perlu tahu detail receiver. Undo dan redo lebih mudah dibuat jika riwayat command disimpan. Command juga bisa diantrikan, dijadwalkan, atau digabung menjadi makro. Kekurangannya, jumlah kelas bisa bertambah, undo sering membutuhkan penyimpanan state lama, dan debugging dapat lebih sulit karena alur aksi melewati beberapa objek.

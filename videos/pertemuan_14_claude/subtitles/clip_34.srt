@@ -1,0 +1,4 @@
+1
+00:00:00,100 --> 00:00:05,114
+Pola terakhir yang akan kita bahas pada pertemuan ini adalah pola Template Method.
+

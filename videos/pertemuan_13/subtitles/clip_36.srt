@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:05,100
+Command mendukung modularitas karena invoker tidak perlu tahu detail receiver.
+
+2
+00:00:05,100 --> 00:00:09,218
+Undo dan redo lebih mudah dibuat jika riwayat command disimpan.
+
+3
+00:00:09,218 --> 00:00:13,860
+Command juga bisa diantrikan, dijadwalkan, atau digabung menjadi makro.
+
+4
+00:00:13,860 --> 00:00:24,648
+Kekurangannya, jumlah kelas bisa bertambah, undo sering membutuhkan penyimpanan state lama, dan debugging dapat lebih sulit karena alur aksi melewati beberapa objek.
+

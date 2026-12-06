@@ -1,0 +1,1 @@
+Antarmuka Command hanya memiliki metode execute. Kontraknya sengaja dibuat sederhana agar berbagai jenis perintah dapat diperlakukan sama oleh invoker. Baik perintah menyalakan lampu, menyimpan dokumen, maupun menjalankan job, semuanya bisa dipicu melalui execute.

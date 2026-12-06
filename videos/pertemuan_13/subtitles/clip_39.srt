@@ -1,0 +1,20 @@
+1
+00:00:00,000 --> 00:00:01,631
+Light adalah receiver.
+
+2
+00:00:01,631 --> 00:00:07,412
+Kelas ini berisi aksi nyata yang ingin dikendalikan, yaitu turnOn dan turnOff.
+
+3
+00:00:07,412 --> 00:00:10,376
+Saat turnOn dipanggil, lampu dinyalakan.
+
+4
+00:00:10,376 --> 00:00:13,341
+Saat turnOff dipanggil, lampu dimatikan.
+
+5
+00:00:13,341 --> 00:00:21,864
+Receiver tidak perlu tahu siapa yang memicu aksi tersebut, karena hubungan dengan invoker akan diatur oleh command.
+

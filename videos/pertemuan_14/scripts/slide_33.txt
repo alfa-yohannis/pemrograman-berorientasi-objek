@@ -1,0 +1,1 @@
+Client membuat tiga handler: teknis, penagihan, dan umum. Rantainya disusun dari teknis ke penagihan lalu ke umum. Semua permintaan dikirim melalui handler pertama. Permintaan Billing akan diteruskan sampai handler penagihan, Technical ditangani di awal, dan Feedback akhirnya ditangani oleh handler umum.

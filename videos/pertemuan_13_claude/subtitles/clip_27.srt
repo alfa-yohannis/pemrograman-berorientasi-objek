@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:04,561
+Diagram berikut menunjukkan struktur pola Strategy secara visual.
+
+2
+00:00:04,511 --> 00:00:13,723
+Kita bisa melihat bagaimana kelas Context menggunakan antarmuka Strategy, lalu berinteraksi dengan implementasi konkret yang dapat diganti-ganti sesuai kebutuhan.
+
+3
+00:00:13,723 --> 00:00:23,263
+Context tidak perlu tahu detail dari algoritma di dalamnya, ia hanya tahu bahwa ia memiliki sebuah strategi dengan kontrak tertentu, dan memanggilnya saat dibutuhkan.
+
+4
+00:00:23,263 --> 00:00:27,288
+Inilah yang membuat pola ini sangat fleksibel dan modular.
+

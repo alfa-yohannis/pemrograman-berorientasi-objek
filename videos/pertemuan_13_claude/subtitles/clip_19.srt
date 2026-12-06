@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,443
+Mari kita masuk ke implementasi konkret pola Observer dalam Java.
+
+2
+00:00:04,393 --> 00:00:07,209
+Kita mulai dengan dua antarmuka.
+
+3
+00:00:07,209 --> 00:00:16,407
+Antarmuka pertama adalah Observer, yang memiliki metode update dengan tiga parameter, yaitu suhu, kelembaban, dan tekanan udara.
+
+4
+00:00:16,407 --> 00:00:30,697
+Antarmuka kedua adalah Subject, yang menyediakan tiga metode utama, yaitu registerObserver untuk mendaftarkan observer baru, removeObserver untuk menghapus observer, dan notifyObservers untuk memberitahu semua observer yang terdaftar.
+
+5
+00:00:30,697 --> 00:00:36,972
+Kedua antarmuka ini mendefinisikan kontrak yang jelas antara objek yang mengamati dan objek yang diamati.
+

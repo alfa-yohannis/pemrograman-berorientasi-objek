@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:03,311
+Berikutnya adalah BillingSupportHandler.
+
+2
+00:00:03,261 --> 00:00:09,261
+Strukturnya mirip dengan handler teknis, namun kali ini memproses permintaan dengan jenis Billing.
+
+3
+00:00:09,261 --> 00:00:12,985
+Jika cocok, ditangani oleh tim penagihan.
+
+4
+00:00:12,985 --> 00:00:16,709
+Jika tidak, diteruskan ke handler berikutnya.
+
+5
+00:00:16,709 --> 00:00:22,328
+Setiap handler hanya peduli pada bidangnya, sesuai dengan prinsip tanggung jawab tunggal.
+

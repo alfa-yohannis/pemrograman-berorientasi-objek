@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:04,417
+Antarmuka handler diwakili oleh kelas abstrak SupportHandler.
+
+2
+00:00:04,367 --> 00:00:11,105
+Kelas ini menyimpan referensi ke handler berikutnya melalui atribut next, dengan method setNext untuk merangkainya.
+
+3
+00:00:11,105 --> 00:00:17,814
+Method handleRequest didefinisikan abstrak, sehingga setiap subclass wajib menyediakan implementasinya.
+
+4
+00:00:17,814 --> 00:00:20,998
+Inilah pondasi rantai yang akan dibangun.
+

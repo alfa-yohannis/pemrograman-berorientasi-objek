@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,325
+Implementasi pertama yang kita buat adalah NumberExpression.
+
+2
+00:00:04,275 --> 00:00:08,630
+Kelas ini merupakan ekspresi konstanta atau ekspresi terminal.
+
+3
+00:00:08,630 --> 00:00:13,682
+NumberExpression mewakili nilai konstan sebagai simbol terminal dalam grammar.
+
+4
+00:00:13,682 --> 00:00:21,526
+Konstruktornya menerima sebuah angka, dan metode interpret-nya cukup mengembalikan nilai angka tersebut secara langsung tanpa proses lain.
+
+5
+00:00:21,526 --> 00:00:28,500
+Inilah elemen paling sederhana dari pohon ekspresi kita, yaitu daun dari pohon yang tidak memiliki sub-ekspresi.
+

@@ -1,0 +1,1 @@
+Berikutnya kita beralih ke pola State. Jika Mediator mengatur komunikasi antar objek, State berfokus pada perubahan perilaku sebuah objek ketika status internalnya berubah. Pola ini berguna ketika satu objek memiliki banyak kondisi dan setiap kondisi menentukan respons yang berbeda.

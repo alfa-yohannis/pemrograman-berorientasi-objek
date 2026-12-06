@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:03,373
+Kode pertama mendefinisikan antarmuka Expression.
+
+2
+00:00:03,373 --> 00:00:10,876
+Kontraknya sederhana, yaitu setiap ekspresi harus memiliki metode interpret yang mengembalikan nilai integer.
+
+3
+00:00:10,876 --> 00:00:18,931
+Dengan antarmuka ini, client tidak perlu tahu apakah objek yang diproses adalah angka, penjumlahan, atau pengurangan.
+
+4
+00:00:18,931 --> 00:00:22,992
+Semua diperlakukan sebagai expression yang bisa dievaluasi.
+

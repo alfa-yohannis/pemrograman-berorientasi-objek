@@ -369,38 +369,37 @@ public class Main {
 	\vspace{20pt}
 	The Shape abstract class defines cloneable objects with shared colour properties.
 	
-	\vspace{10pt}
-	\begin{columns}[T]
-		\column{0.5\textwidth}
-		\begin{lstlisting}[style=JavaStyle]
-			public abstract class Shape 
-			implements Cloneable {
-				protected String color;
-				
-				public void setColor(String color) {
-					this.color = color;
-				}
-				
-				public String getColor() {
-					return color;
-				}
-			\end{lstlisting}
-			
-			\column{0.5\textwidth}
-			\begin{lstlisting}[style=JavaStyle, firstnumber=12]
-				public abstract void draw();
-				
-				@Override
-				public Shape clone() {
-					try {
-						return (Shape) super.clone();
-					} catch (CloneNotSupportedException e) {
-						throw new AssertionError();
-					}
-				}
-			}
-		\end{lstlisting}
-	\end{columns}
+\vspace{10pt}
+\begin{columns}[T]
+\column{0.5\textwidth}
+\begin{lstlisting}[style=JavaStyle]
+public abstract class Shape implements Cloneable {
+	protected String color;
+	
+	public void setColor(String color) {
+		this.color = color;
+	}
+	
+	public String getColor() {
+		return color;
+	}
+\end{lstlisting}
+
+\column{0.5\textwidth}
+\begin{lstlisting}[style=JavaStyle, firstnumber=12]
+	public abstract void draw();
+	
+	@Override
+	public Shape clone() {
+		try {
+			return (Shape) super.clone();
+		} catch (CloneNotSupportedException e) {
+			throw new AssertionError();
+		}
+	}
+}
+\end{lstlisting}
+\end{columns}
 \end{frame}
 
 

@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:06,221
+Implementasi konkret pertama adalah PercentageDiscount, yaitu diskon berbasis persentase.
+
+2
+00:00:06,171 --> 00:00:11,248
+Kelas ini memiliki sebuah atribut percentage yang ditetapkan melalui konstruktor.
+
+3
+00:00:11,248 --> 00:00:19,236
+Pada metode calculate, total belanja dikalikan dengan satu dikurangi persentase, sehingga menghasilkan harga setelah diskon.
+
+4
+00:00:19,236 --> 00:00:28,789
+Sebagai contoh, jika persentase diskonnya adalah nol koma dua atau dua puluh persen, dan total belanja seratus, maka hasil akhirnya adalah delapan puluh.
+
+5
+00:00:28,789 --> 00:00:34,340
+Strategi ini cocok digunakan untuk promosi seperti diskon dua puluh persen pada hari libur.
+

@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:07,407
+TechnicalSupportHandler memeriksa apakah requestType bernilai Technical tanpa memperhatikan huruf besar kecil.
+
+2
+00:00:07,407 --> 00:00:10,707
+Jika cocok, permintaan ditangani oleh tim teknis.
+
+3
+00:00:10,707 --> 00:00:16,162
+Jika tidak cocok dan masih ada handler berikutnya, permintaan diteruskan ke next.
+
+4
+00:00:16,162 --> 00:00:20,808
+Dengan pola ini, handler hanya peduli pada tanggung jawabnya sendiri.
+

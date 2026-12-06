@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:06,268
+Pada bagian client, ekspresi sepuluh ditambah lima dikurangi dua dibentuk sebagai pohon objek.
+
+2
+00:00:06,268 --> 00:00:13,870
+AddExpression menjadi akar, NumberExpression sepuluh menjadi sisi kiri, dan SubtractExpression menjadi sisi kanan.
+
+3
+00:00:13,870 --> 00:00:20,738
+Saat interpret dipanggil pada akar, seluruh pohon dihitung secara rekursif dan menghasilkan tiga belas.
+
+4
+00:00:20,738 --> 00:00:25,272
+Ini menunjukkan bagaimana struktur objek mewakili struktur ekspresi.
+

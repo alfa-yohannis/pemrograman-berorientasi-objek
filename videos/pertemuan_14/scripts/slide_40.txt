@@ -1,0 +1,1 @@
+Kelas Tea mengisi detail yang belum ditentukan oleh Beverage. Untuk langkah brew, teh diseduh. Untuk addCondiments, lemon ditambahkan. Karena Tea tidak mengubah hook customerWantsCondiments, nilai default tetap berlaku, sehingga proses prepareRecipe akan menjalankan semua langkah termasuk penambahan pelengkap.

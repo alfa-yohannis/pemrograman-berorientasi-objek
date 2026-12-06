@@ -1,0 +1,1 @@
+State memungkinkan perilaku objek berubah sesuai status tanpa menumpuk banyak if-else di kelas utama. Setiap status direpresentasikan sebagai kelas tersendiri, sehingga logika per status lebih terpisah dan mudah diuji. Pola ini cocok ketika transisi status perlu eksplisit, seperti dokumen dari Draft ke Approved, vending machine, karakter game, atau koneksi jaringan.

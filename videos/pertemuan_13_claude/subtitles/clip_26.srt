@@ -1,0 +1,36 @@
+1
+00:00:00,100 --> 00:00:04,088
+Sekarang kita bahas kelebihan dan kekurangan pola Strategy.
+
+2
+00:00:04,038 --> 00:00:13,473
+Pola ini memisahkan perilaku ke dalam kelas-kelas terpisah yang dapat dipertukarkan, sangat cocok untuk sistem yang butuh fleksibilitas tanpa perlu memodifikasi kode utama.
+
+3
+00:00:13,473 --> 00:00:28,118
+Dari sisi kelebihan, perilaku terpisah dari konteks utama, pola ini mendukung prinsip Open Closed, menghindari duplikasi kode algoritmik, fleksibel karena strategi bisa diganti saat runtime, dan setiap strategi mudah diuji secara terpisah.
+
+4
+00:00:28,118 --> 00:00:31,419
+Namun pola ini juga memiliki kekurangan.
+
+5
+00:00:31,419 --> 00:00:35,590
+Akan ada banyak kelas baru untuk strategi-strategi yang berbeda.
+
+6
+00:00:35,590 --> 00:00:39,590
+Konfigurasi pemilihan strategi bisa menjadi kompleks.
+
+7
+00:00:39,590 --> 00:00:43,419
+Tidak semua strategi selalu cocok untuk saling ditukar.
+
+8
+00:00:43,419 --> 00:00:47,090
+Ada overhead delegasi saat pemanggilan strategi.
+
+9
+00:00:47,090 --> 00:00:53,539
+Dan pola ini bisa terlalu rumit untuk logika yang sangat sederhana, di mana if-else biasa sudah cukup.
+

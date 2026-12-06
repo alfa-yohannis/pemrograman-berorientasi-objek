@@ -1,0 +1,36 @@
+1
+00:00:00,100 --> 00:00:04,088
+Mari kita lihat beberapa contoh kasus penggunaan pola Command.
+
+2
+00:00:04,038 --> 00:00:14,907
+Pola ini membungkus aksi sebagai objek, sehingga memisahkan pemicu dari pelaksana, dan memungkinkan fitur seperti undo, redo, antrian, dan pencatatan.
+
+3
+00:00:14,907 --> 00:00:22,276
+Contoh pertama, pada tombol GUI, aksi seperti Save dan Undo direpresentasikan sebagai objek perintah.
+
+4
+00:00:22,276 --> 00:00:30,065
+Kedua, pada remote control, setiap tombol dikaitkan dengan perintah tertentu, misalnya menyalakan lampu atau AC.
+
+5
+00:00:30,065 --> 00:00:36,815
+Ketiga, dalam game, aksi seperti Move dan Attack disimpan sebagai objek untuk keperluan replay.
+
+6
+00:00:36,815 --> 00:00:42,064
+Keempat, fitur undo dan redo dapat diimplementasikan dengan stack perintah.
+
+7
+00:00:42,064 --> 00:00:47,947
+Kelima, pada job queue, tugas dijalankan satu per satu dari antrean perintah.
+
+8
+00:00:47,947 --> 00:00:55,684
+Keenam, pada Saga Pattern dalam mikroservis, transaksi antar layanan dikemas sebagai perintah dan bisa dikompensasi.
+
+9
+00:00:55,684 --> 00:01:01,446
+Dan ketujuh, untuk keperluan logging dan audit, perintah dicatat secara lengkap.
+

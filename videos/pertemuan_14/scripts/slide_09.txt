@@ -1,0 +1,1 @@
+Kode pertama mendefinisikan antarmuka DialogMediator dengan metode notify. Metode ini menjadi jalur komunikasi ketika sebuah komponen mengirimkan event. Kelas abstrak Component menyimpan referensi ke mediator melalui konstruktor. Artinya, setiap komponen cukup mengenal mediator, bukan komponen lain, sehingga hubungan langsung antar komponen dapat dihindari.

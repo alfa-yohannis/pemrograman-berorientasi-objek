@@ -1,0 +1,1 @@
+Kelebihan Template Method adalah struktur algoritma dapat digunakan ulang di superclass, sehingga subclass cukup fokus pada detail langkah. Perubahan pada alur utama juga bisa dipusatkan. Namun, subclass menjadi bergantung pada superclass, hierarki yang dalam bisa menyulitkan debugging, dan pola ini kurang fleksibel untuk perubahan perilaku secara dinamis saat runtime.

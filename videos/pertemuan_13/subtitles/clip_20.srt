@@ -1,0 +1,20 @@
+1
+00:00:00,000 --> 00:00:03,702
+WeatherStation bertindak sebagai concrete subject.
+
+2
+00:00:03,702 --> 00:00:07,551
+Ia menyimpan daftar observer dan data cuaca terbaru.
+
+3
+00:00:07,551 --> 00:00:11,845
+Saat registerObserver dipanggil, observer masuk ke daftar.
+
+4
+00:00:11,845 --> 00:00:15,399
+Saat removeObserver dipanggil, observer dihapus.
+
+5
+00:00:15,399 --> 00:00:27,984
+Ketika setMeasurements menerima data baru, nilai temperature, humidity, dan pressure diperbarui, lalu notifyObservers memanggil update pada semua observer yang terdaftar.
+

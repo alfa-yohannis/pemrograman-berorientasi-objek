@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:03,556
+GeneralSupportHandler berfungsi sebagai penangan default.
+
+2
+00:00:03,556 --> 00:00:12,539
+Ia tidak lagi memeriksa tipe permintaan, karena posisinya dapat digunakan untuk menangani permintaan yang tidak cocok dengan handler sebelumnya.
+
+3
+00:00:12,539 --> 00:00:18,216
+Dalam rantai dukungan, handler umum seperti ini mencegah permintaan berhenti tanpa respons.
+

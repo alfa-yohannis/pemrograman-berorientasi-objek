@@ -1,0 +1,48 @@
+1
+00:00:00,100 --> 00:00:04,627
+Pola Command juga memiliki kelebihan dan kekurangan yang perlu kita pahami.
+
+2
+00:00:04,577 --> 00:00:12,973
+Pola ini membungkus permintaan sebagai objek, mendukung fitur undo dan redo, logging, makro, dan penjadwalan.
+
+3
+00:00:12,973 --> 00:00:19,500
+Sangat cocok untuk sistem kompleks, namun bisa berlebihan untuk tugas yang sederhana atau sistem kecil.
+
+4
+00:00:19,500 --> 00:00:25,776
+Dari sisi kelebihan, pola ini memisahkan Invoker dan Receiver sehingga mendukung modularitas.
+
+5
+00:00:25,776 --> 00:00:30,130
+Fitur undo dan redo menjadi mudah dengan adanya riwayat perintah.
+
+6
+00:00:30,130 --> 00:00:34,406
+Strategi baru cukup ditambahkan sebagai ConcreteCommand baru.
+
+7
+00:00:34,406 --> 00:00:40,460
+Pola ini juga mendukung makro dan scripting, serta perintah bisa diantrikan atau dijadwalkan.
+
+8
+00:00:40,460 --> 00:00:45,578
+Dari sisi kekurangan, akan ada banyak kelas jika perintah-perintahnya beragam.
+
+9
+00:00:45,578 --> 00:00:49,090
+Pola ini terlalu kompleks untuk aksi sederhana.
+
+10
+00:00:49,090 --> 00:00:52,590
+Fitur undo memerlukan penyimpanan status lama.
+
+11
+00:00:52,590 --> 00:00:57,064
+Klien perlu memetakan secara manual antara invoker dan perintahnya.
+
+12
+00:00:57,064 --> 00:01:03,223
+Dan terakhir, proses debugging serta tracing menjadi lebih sulit karena alur eksekusi tidak langsung.
+

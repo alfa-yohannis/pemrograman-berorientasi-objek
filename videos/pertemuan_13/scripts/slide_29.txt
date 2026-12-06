@@ -1,0 +1,1 @@
+PercentageDiscount adalah concrete strategy untuk diskon persentase. Kelas ini menyimpan nilai percentage, lalu calculate mengembalikan totalAmount dikali satu dikurangi percentage. Misalnya percentage nol koma dua berarti diskon dua puluh persen. Strategi ini cocok ketika besar potongan mengikuti proporsi total transaksi.

@@ -1,0 +1,12 @@
+1
+00:00:00,100 --> 00:00:13,800
+Kelebihan pola ini antara lain memungkinkan reuse struktur algoritma di superclass, subclass fokus pada detail langkah, perubahan cukup dilakukan di superclass, cocok untuk framework atau library, dan menambah perilaku tanpa modifikasi besar.
+
+2
+00:00:13,750 --> 00:00:16,378
+Namun ada juga kekurangan.
+
+3
+00:00:16,378 --> 00:00:29,342
+Subclass memiliki ketergantungan pada superclass, hierarki yang dalam menyulitkan debugging, kurang fleksibel untuk pergantian saat runtime, subclass bisa berisi method kosong, dan kurang ideal untuk proses yang sangat dinamis.
+

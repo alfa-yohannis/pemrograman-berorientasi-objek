@@ -1,0 +1,1 @@
+Kita mulai dengan pola Interpreter. Pola ini berguna ketika sebuah program perlu memahami ekspresi sederhana, misalnya rumus matematika, aturan logika, atau bahasa mini yang dibuat khusus untuk domain tertentu. Bayangkan program tidak hanya menyimpan data, tetapi juga membaca dan mengevaluasi aturan.

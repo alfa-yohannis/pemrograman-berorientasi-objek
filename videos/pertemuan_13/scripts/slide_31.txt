@@ -1,0 +1,1 @@
+Checkout berperan sebagai context. Ia menerima DiscountStrategy melalui constructor dan menyimpannya sebagai dependency. Ketika getFinalAmount dipanggil, Checkout mendelegasikan perhitungan kepada strategi. Ini membuat Checkout fokus pada proses checkout, sementara variasi rumus diskon berada di kelas strategi masing-masing.

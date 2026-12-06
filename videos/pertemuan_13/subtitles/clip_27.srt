@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:06,738
+Pada struktur Strategy, context bergantung pada antarmuka Strategy, bukan pada implementasi konkret.
+
+2
+00:00:06,738 --> 00:00:09,972
+Concrete strategy menyediakan variasi algoritma.
+
+3
+00:00:09,972 --> 00:00:14,418
+Client dapat menentukan strategi mana yang digunakan oleh context.
+
+4
+00:00:14,418 --> 00:00:22,032
+Karena context hanya memanggil metode pada antarmuka, strategi dapat diganti tanpa mengubah cara context bekerja.
+

@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:05,395
+Setelah memahami konsepnya, kita masuk ke contoh implementasi Mediator dalam Java.
+
+2
+00:00:05,395 --> 00:00:13,948
+Contoh ini menggunakan komponen sederhana seperti text box dan button, lalu menempatkan logika interaksi di satu mediator konkret.
+
+3
+00:00:13,948 --> 00:00:18,816
+Dengan begitu, alur komunikasi dapat terlihat jelas dari struktur kodenya.
+

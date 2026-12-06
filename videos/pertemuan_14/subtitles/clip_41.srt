@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:06,323
+Kelas Coffee juga mengisi langkah brew dan addCondiments, tetapi dengan perilaku yang sesuai kopi.
+
+2
+00:00:06,323 --> 00:00:11,937
+Penyeduhan dilakukan melalui filter, lalu pelengkap berupa gula dan susu didefinisikan.
+
+3
+00:00:11,937 --> 00:00:21,744
+Namun, Coffee mengoverride customerWantsCondiments dan mengembalikan false, sehingga saat prepareRecipe berjalan, langkah penambahan pelengkap dilewati.
+

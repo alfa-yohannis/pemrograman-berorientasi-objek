@@ -1,0 +1,1 @@
+WeatherStation bertindak sebagai concrete subject. Ia menyimpan daftar observer dan data cuaca terbaru. Saat registerObserver dipanggil, observer masuk ke daftar. Saat removeObserver dipanggil, observer dihapus. Ketika setMeasurements menerima data baru, nilai temperature, humidity, dan pressure diperbarui, lalu notifyObservers memanggil update pada semua observer yang terdaftar.

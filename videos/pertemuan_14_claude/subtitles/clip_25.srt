@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,811
+Pola Chain of Responsibility memisahkan pengirim dan penerima permintaan dengan meneruskannya melalui rantai objek.
+
+2
+00:00:06,761 --> 00:00:12,038
+Setiap handler memutuskan apakah akan menangani permintaan tersebut atau meneruskannya.
+
+3
+00:00:12,038 --> 00:00:19,565
+Tujuannya untuk menghindari keterikatan langsung, mengurangi if-else yang kompleks, dan memudahkan perubahan urutan handler.
+
+4
+00:00:19,565 --> 00:00:29,092
+Struktur dasarnya terdiri atas Handler sebagai antarmuka umum, ConcreteHandler yang menangani atau meneruskan, serta Client yang mengirim permintaan ke awal rantai.
+
+5
+00:00:29,092 --> 00:00:38,644
+Pola ini digunakan ketika permintaan bisa ditangani lebih dari satu objek, klien tidak tahu siapa penerimanya, atau handler bisa ditambahkan tanpa mengubah klien.
+
+6
+00:00:38,644 --> 00:00:45,421
+Contohnya validasi bertingkat, logging bertahap, approval multi level, dan middleware web.
+

@@ -1,0 +1,1 @@
+Contoh State muncul pada sistem yang perilakunya sangat dipengaruhi status internal. Vending machine merespons input berbeda saat Idle, HasMoney, atau Dispensing. Workflow dokumen berpindah dari Draft ke Submitted lalu Approved atau Rejected. Karakter game, koneksi jaringan, ATM, dan form UI juga dapat memisahkan perilaku berdasarkan status agar struktur logikanya lebih modular.

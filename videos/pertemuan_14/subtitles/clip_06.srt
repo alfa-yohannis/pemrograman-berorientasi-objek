@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:06,638
+Contoh penggunaan Mediator banyak ditemukan pada sistem yang memiliki komponen saling memengaruhi.
+
+2
+00:00:06,638 --> 00:00:11,312
+Pada form dinamis, pilihan tertentu dapat menampilkan kolom tambahan.
+
+3
+00:00:11,312 --> 00:00:16,053
+Pada dialog GUI, tombol dan input dapat dikoordinasikan oleh mediator.
+
+4
+00:00:16,053 --> 00:00:25,536
+Prinsip yang sama juga muncul pada chat room, avionik, game, dan smart home, yaitu memusatkan logika komunikasi agar komponen tetap modular.
+

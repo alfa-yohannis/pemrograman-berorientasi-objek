@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:06,431
+State memungkinkan perilaku objek berubah sesuai status tanpa menumpuk banyak if-else di kelas utama.
+
+2
+00:00:06,431 --> 00:00:13,817
+Setiap status direpresentasikan sebagai kelas tersendiri, sehingga logika per status lebih terpisah dan mudah diuji.
+
+3
+00:00:13,817 --> 00:00:23,304
+Pola ini cocok ketika transisi status perlu eksplisit, seperti dokumen dari Draft ke Approved, vending machine, karakter game, atau koneksi jaringan.
+

@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,786
+Pada bagian client, kita melihat bagaimana pola ini dijalankan.
+
+2
+00:00:04,736 --> 00:00:08,406
+Pertama, sebuah TicketMachine dibuat.
+
+3
+00:00:08,406 --> 00:00:13,460
+Lalu insertMoney dipanggil, yang akan memindahkan status ke SelectingState.
+
+4
+00:00:13,460 --> 00:00:18,276
+Setelah itu selectDestination dipanggil, memindahkan ke PaidState.
+
+5
+00:00:18,276 --> 00:00:22,590
+Lalu printTicket mencetak tiket dan mengembalikan status ke Idle.
+
+6
+00:00:22,590 --> 00:00:29,618
+Bagian akhir menunjukkan jalur tidak valid, ketika printTicket dan selectDestination dipanggil sebelum insertMoney.
+
+7
+00:00:29,618 --> 00:00:35,644
+Sistem tidak akan memberi respons salah, karena status saat ini sudah menanganinya secara eksplisit.
+

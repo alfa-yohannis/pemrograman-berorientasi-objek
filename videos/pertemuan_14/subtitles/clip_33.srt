@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:04,000
+Client membuat tiga handler: teknis, penagihan, dan umum.
+
+2
+00:00:04,000 --> 00:00:07,929
+Rantainya disusun dari teknis ke penagihan lalu ke umum.
+
+3
+00:00:07,929 --> 00:00:11,368
+Semua permintaan dikirim melalui handler pertama.
+
+4
+00:00:11,368 --> 00:00:21,192
+Permintaan Billing akan diteruskan sampai handler penagihan, Technical ditangani di awal, dan Feedback akhirnya ditangani oleh handler umum.
+

@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:07,338
+Pada client, WeatherStation dibuat sebagai subject, lalu CurrentConditionsDisplay dibuat sebagai observer.
+
+2
+00:00:07,338 --> 00:00:12,461
+Display didaftarkan ke station, kemudian station menerima pengukuran baru.
+
+3
+00:00:12,461 --> 00:00:17,099
+Begitu setMeasurements dipanggil, display otomatis menerima update.
+
+4
+00:00:17,099 --> 00:00:23,952
+Client hanya mengatur hubungan awal, sedangkan mekanisme notifikasi berjalan melalui pola Observer.
+

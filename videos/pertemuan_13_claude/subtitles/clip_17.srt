@@ -1,0 +1,48 @@
+1
+00:00:00,100 --> 00:00:05,127
+Seperti pola lainnya, Observer juga memiliki kelebihan dan kekurangan.
+
+2
+00:00:05,077 --> 00:00:13,500
+Dari sisi kelebihan, pola ini memberikan dekopling antara Subject dan Observer, sehingga meningkatkan modularitas dan fleksibilitas.
+
+3
+00:00:13,500 --> 00:00:18,064
+Notifikasi otomatisnya membuat data dan tampilan selalu sinkron.
+
+4
+00:00:18,064 --> 00:00:23,750
+Sistem juga mudah diperluas, kita bisa menambah observer baru tanpa mengubah subject.
+
+5
+00:00:23,750 --> 00:00:32,631
+Pola ini juga reaktif dan event-driven, sangat cocok untuk sistem real-time, dan dukungannya luas pada bahasa-bahasa seperti Java dan C sharp.
+
+6
+00:00:32,631 --> 00:00:35,365
+Namun ada juga kekurangannya.
+
+7
+00:00:35,365 --> 00:00:40,603
+Alur update bisa sulit ditelusuri dan diuji karena tersebar di banyak observer.
+
+8
+00:00:40,603 --> 00:00:45,498
+Performa bisa menurun jika observer sangat banyak atau memiliki proses berat.
+
+9
+00:00:45,498 --> 00:00:49,998
+Ada potensi keterkaitan implisit yang menyebabkan efek tak terduga.
+
+10
+00:00:49,998 --> 00:00:55,011
+Memory leak juga bisa terjadi jika observer tidak dihapus secara eksplisit.
+
+11
+00:00:55,011 --> 00:01:01,118
+Dan urutan update antar observer tidak terjamin, yang dapat menyebabkan inkonsistensi.
+
+12
+00:01:01,118 --> 00:01:08,736
+Intinya, pola ini sangat efektif untuk sistem modular dan reaktif, tapi tetap perlu pengelolaan agar tetap skalabel.
+

@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,180
+Pada bagian ini kita melihat implementasi IdleState.
+
+2
+00:00:04,130 --> 00:00:08,038
+Kelas ini mewakili status mesin saat belum menerima uang.
+
+3
+00:00:08,038 --> 00:00:14,828
+Saat insertMoney dipanggil, sistem menampilkan pesan uang diterima, lalu berpindah ke SelectingState.
+
+4
+00:00:14,828 --> 00:00:24,000
+Sebaliknya, jika selectDestination atau printTicket dipanggil pada status ini, sistem memberi pesan bahwa pengguna harus memasukkan uang terlebih dahulu.
+
+5
+00:00:24,000 --> 00:00:28,235
+Logika ini jauh lebih bersih dibandingkan if-else panjang.
+

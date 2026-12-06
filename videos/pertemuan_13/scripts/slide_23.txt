@@ -1,0 +1,1 @@
+Berikutnya kita masuk ke pola Strategy. Jika Interpreter berfokus pada evaluasi ekspresi dan Observer berfokus pada notifikasi perubahan, Strategy berfokus pada pilihan algoritma. Masalah yang ingin diselesaikan adalah bagaimana mengganti cara kerja suatu proses tanpa memenuhi kode utama dengan percabangan if-else.

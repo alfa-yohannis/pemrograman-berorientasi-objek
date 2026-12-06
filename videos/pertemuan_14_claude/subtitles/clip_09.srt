@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:07,076
+Pada bagian ini kita melihat dua elemen dasar, yaitu antarmuka DialogMediator dan kelas abstrak Component.
+
+2
+00:00:07,026 --> 00:00:13,986
+Antarmuka DialogMediator memiliki satu method bernama notify, yang menjadi cara komunikasi antar komponen.
+
+3
+00:00:13,986 --> 00:00:19,314
+Sementara kelas Component menyimpan referensi ke objek mediator melalui konstruktor.
+
+4
+00:00:19,314 --> 00:00:26,328
+Dengan pola ini, setiap komponen tidak perlu mengenal komponen lain secara langsung, cukup memberitahu mediator.
+

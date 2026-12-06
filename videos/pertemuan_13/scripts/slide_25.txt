@@ -1,0 +1,1 @@
+Contoh penggunaan Strategy sangat luas. Pada pembayaran online, kartu kredit, e-wallet, dan transfer bank dapat menjadi strategi berbeda. Pada kompresi file, ZIP, RAR, dan tujuh zip dapat dipilih sesuai kebutuhan. Pada sorting, data dapat diurutkan berdasarkan nama, tanggal, atau prioritas. Dalam game, karakter dapat berganti antara strategi menyerang, bertahan, atau eksplorasi.

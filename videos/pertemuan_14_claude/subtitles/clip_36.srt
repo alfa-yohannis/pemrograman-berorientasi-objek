@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,180
+Beberapa contoh penerapan pola Template Method sangat luas.
+
+2
+00:00:04,130 --> 00:00:13,157
+Pada login dan autentikasi, alur login tetap namun mekanismenya bisa disesuaikan, misalnya password, OTP, atau OAuth.
+
+3
+00:00:13,157 --> 00:00:20,381
+Pada workflow dokumen, alur approval konsisten, hanya detail langkahnya yang berbeda berdasarkan jenis dokumen.
+
+4
+00:00:20,381 --> 00:00:28,723
+Pada siklus game loop, urutan update, logic, dan render ditetapkan superclass, sedangkan detail diisi subclass.
+
+5
+00:00:28,723 --> 00:00:36,657
+Pada ekspor laporan, proses sama tetapi format file ditentukan subclass seperti PDF, Excel, atau CSV.
+
+6
+00:00:36,657 --> 00:00:42,815
+Pada framework unit test, struktur test sudah tersedia, isi pengujian dibuat di subclass.
+
+7
+00:00:42,815 --> 00:00:49,565
+Pada transaksi pembayaran, langkah validasi hingga eksekusi tetap, hanya metode bayar yang berbeda.
+

@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:06,076
+Sekarang kita lihat implementasi dari Observer-nya, yaitu kelas CurrentConditionsDisplay.
+
+2
+00:00:06,026 --> 00:00:11,261
+Kelas ini mengimplementasikan antarmuka Observer dengan menyediakan metode update.
+
+3
+00:00:11,261 --> 00:00:20,197
+Setiap kali metode ini dipanggil, ia akan mencetak data cuaca terbaru ke layar, mulai dari suhu, kelembaban, hingga tekanan udara.
+
+4
+00:00:20,197 --> 00:00:30,394
+Dengan cara ini, CurrentConditionsDisplay secara otomatis menampilkan data terbaru begitu menerima notifikasi dari WeatherStation, tanpa perlu meminta data secara aktif.
+

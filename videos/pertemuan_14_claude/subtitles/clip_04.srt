@@ -1,0 +1,4 @@
+1
+00:00:00,100 --> 00:00:03,732
+Pembahasan pertama kita akan masuk ke pola Mediator.
+

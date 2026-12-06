@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:03,563
+Kelas Main berperan sebagai client yang merakit objek.
+
+2
+00:00:03,563 --> 00:00:08,776
+Pertama dibuat FormMediator, lalu TextBox dan Button diberi mediator yang sama.
+
+3
+00:00:08,776 --> 00:00:14,186
+Setelah komponen didaftarkan ke mediator, client mengubah teks dan menekan tombol.
+
+4
+00:00:14,186 --> 00:00:21,840
+Dari alur ini terlihat bahwa interaksi berjalan melalui mediator, bukan melalui pemanggilan langsung antar komponen.
+

@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:08,489
+Kelebihan Template Method adalah struktur algoritma dapat digunakan ulang di superclass, sehingga subclass cukup fokus pada detail langkah.
+
+2
+00:00:08,489 --> 00:00:11,360
+Perubahan pada alur utama juga bisa dipusatkan.
+
+3
+00:00:11,360 --> 00:00:22,536
+Namun, subclass menjadi bergantung pada superclass, hierarki yang dalam bisa menyulitkan debugging, dan pola ini kurang fleksibel untuk perubahan perilaku secara dinamis saat runtime.
+

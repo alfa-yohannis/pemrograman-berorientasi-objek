@@ -1,0 +1,1 @@
+Pada client, total belanja disiapkan sebesar seratus. Pertama, client membuat PercentageDiscount dan memasukkannya ke Checkout. Setelah itu client membuat FixedDiscount dan memasukkannya ke Checkout lain. Kode utama tidak perlu memiliki if-else untuk memilih rumus. Cukup ganti objek strateginya, maka perilaku perhitungan ikut berubah.

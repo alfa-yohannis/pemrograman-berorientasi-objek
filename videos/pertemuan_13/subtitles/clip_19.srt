@@ -1,0 +1,20 @@
+1
+00:00:00,000 --> 00:00:01,763
+Ada dua antarmuka utama.
+
+2
+00:00:01,763 --> 00:00:07,786
+Observer memiliki metode update yang menerima temperature, humidity, dan pressure.
+
+3
+00:00:07,786 --> 00:00:13,222
+Subject memiliki register observer, remove observer, dan notify observers.
+
+4
+00:00:13,222 --> 00:00:21,155
+Pemisahan kontrak ini penting karena subject hanya berkomunikasi lewat antarmuka, bukan lewat kelas konkret.
+
+5
+00:00:21,155 --> 00:00:26,664
+Hasilnya, observer baru dapat dibuat tanpa mengganggu implementasi subject.
+

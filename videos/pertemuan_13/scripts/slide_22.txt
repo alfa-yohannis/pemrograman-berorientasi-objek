@@ -1,0 +1,1 @@
+Pada client, WeatherStation dibuat sebagai subject, lalu CurrentConditionsDisplay dibuat sebagai observer. Display didaftarkan ke station, kemudian station menerima pengukuran baru. Begitu setMeasurements dipanggil, display otomatis menerima update. Client hanya mengatur hubungan awal, sedangkan mekanisme notifikasi berjalan melalui pola Observer.
